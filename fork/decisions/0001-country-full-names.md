@@ -55,6 +55,6 @@ These go beyond a literal reading of the approved list; each can be reversed by 
 - **Editing upstream localisation files**: every upstream update would conflict.
 - **Script changes** (new cosmetic tags for kingdom/republic splits, dropping a cosmetic on a socialist victory): out of scope; listed in the backlog.
 - **"Imperial State of Iran"** for the Iranian monarchy: "Sublime State of Iran/Persia" matches the Qajar-era form the mod already uses.
-- **"Mittelafrika Colonial Federation"** and **"Deutsch-Mittelafrika"**: replaced by the English "German Central Africa", which the mod's own lore uses.
+- **"Mittelafrika Colonial Federation"** and **"Deutsch-Mittelafrika"**: replaced by the English "German Central Africa", which the mod's own lore uses. Later replaced by "Federated Protectorates of Africa" (decision 0004).
 - **"Socialist Federation of Yugoslavia"**: the existing `_DEF` "Socialist Federal Republic of Yugoslavia" was kept.
 - **Keeping "X Clique"** for warlords: a clique is a faction, not a state; the provincial-government form also reads correctly in subject mode.

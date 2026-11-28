@@ -13,7 +13,7 @@ Living rules for country names shown on the map and in text. Decision record: `f
 ## Rules
 
 1. **Full official name on the map.** The map name carries a government-form word (Republic, Kingdom, State, Federation, …), not just the short country name.
-2. **Name and `_DEF` move together.** `_DEF` = "the " + name, unless the name takes no article (e.g. "German Central Africa", "Portuguese Angola").
+2. **Name and `_DEF` move together.** `_DEF` = "the " + name, unless the name takes no article (e.g. "German South West Africa", "Portuguese Angola").
 3. **Sources, in order:** the mod's own text (an existing `_DEF`, lore, other keys of the same tag), then history, then the scheme below. Existing mod names that already carry a form word stay, unless they are a bug or a status descriptor.
 4. **Scheme where the mod gives no lore:**
    - democratic ideologies: "Republic of X";

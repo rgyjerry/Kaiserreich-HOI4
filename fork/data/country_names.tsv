@@ -1589,26 +1589,28 @@ ALG_national_populist	Dzayir	Algerian State	"judgement: rule 4; as SYR_national_
 ALG_national_populist_DEF	Dzayir	the Algerian State	"judgement: rule 4; as SYR_national_populist ""Syrian State""; decision 0004"	low	no
 AFG_social_democrat_DEF	the Republican State of Afghanistan	the Republic of Afghanistan	mod: AFG_social_democrat (AFG - Afghanistan l_english.yml:122)	high	no
 AFG_aryana_DEF	the Republican State of Aryana	the Republic of Aryana	mod: AFG_aryana (AFG - Afghanistan l_english.yml:137)	high	no
-MAF	Mittelafrika	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
-MAF_DEF	Mittelafrika	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
-MAF_social_democrat	Mittelafrika	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
-MAF_social_democrat_DEF	the Mittelafrika Colonial Federation	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
-MAF_social_liberal	Mittelafrika	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
-MAF_social_liberal_DEF	the Mittelafrika Colonial Federation	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
-MAF_market_liberal	Mittelafrika	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
-MAF_market_liberal_DEF	the Mittelafrika Colonial Federation	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
-MAF_social_conservative	Mittelafrika	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
-MAF_social_conservative_DEF	the Mittelafrika Colonial Federation	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
-MAF_authoritarian_democrat	Mittelafrika	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
-MAF_authoritarian_democrat_DEF	the Mittelafrika Colonial Federation	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
-MAF_paternal_autocrat	Mittelafrika	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
-MAF_paternal_autocrat_DEF	the Mittelafrika Colonial Federation	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
-MAF_national_populist	Mittelafrika	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
-MAF_national_populist_DEF	the Mittelafrika Colonial Federation	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
+MAF	Mittelafrika	Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
+MAF_DEF	Mittelafrika	the Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
+MAF_social_democrat	Mittelafrika	Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
+MAF_social_democrat_DEF	the Mittelafrika Colonial Federation	the Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
+MAF_social_liberal	Mittelafrika	Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
+MAF_social_liberal_DEF	the Mittelafrika Colonial Federation	the Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
+MAF_market_liberal	Mittelafrika	Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
+MAF_market_liberal_DEF	the Mittelafrika Colonial Federation	the Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
+MAF_social_conservative	Mittelafrika	Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
+MAF_social_conservative_DEF	the Mittelafrika Colonial Federation	the Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
+MAF_authoritarian_democrat	Mittelafrika	Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
+MAF_authoritarian_democrat_DEF	the Mittelafrika Colonial Federation	the Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
+MAF_paternal_autocrat	Mittelafrika	Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
+MAF_paternal_autocrat_DEF	the Mittelafrika Colonial Federation	the Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
+MAF_national_populist	Mittelafrika	Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
+MAF_national_populist_DEF	the Mittelafrika Colonial Federation	the Federated Protectorates of Africa	decision 0004: composed from Schutzgebiet (protectorate) and the mod's colonial federation and Bundesrat	medium	no
 MAF_SWA	South West Africa	German South West Africa	history	high	no
 MAF_SWA_DEF	South West Africa	German South West Africa	history	high	no
 MAF_free_germany	Free Germany	Provisional Government of Germany	mod: MAF_free_germany_paternal_autocrat (MAF - Mittelafrika l_english.yml:34)	high	no
 MAF_free_germany_DEF	Free Germany	the Provisional Government of Germany	mod: MAF_free_germany_paternal_autocrat (MAF - Mittelafrika l_english.yml:34)	high	no
+GEA	German East Asia	Government-General of Further India and the South Seas	decision 0004: composed from Generalgouvernement, Hinterindien (Further India) and Südsee; admiralty-run jurisdiction in the mod	medium	no
+GEA_DEF	German East Asia	the Government-General of Further India and the South Seas	decision 0004: composed from Generalgouvernement, Hinterindien (Further India) and Südsee; admiralty-run jurisdiction in the mod	medium	no
 ETH	Ethiopia	Ethiopian Empire	history	high	no
 ETH_DEF	Ethiopia	the Ethiopian Empire	history	high	no
 SOM	Somalia	Kingdom of Somalia	judgement	medium	no

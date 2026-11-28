@@ -48,7 +48,6 @@ On 2026-11-28 the user played with the branch and reported no problems; which of
 
 ## Unresolved questions
 
-- German colonies `MAF` and `GEA`: new names under discussion (decision 0004, last section).
 - Small gaps found in the 0004 research: `MDR_DRAV` ("Dravida Nadu") has no form word; `HEJ_personal_union` has only a bare "Hejaz"; `NFA_state` and `SPA_carlists_kingdom` have no socialist keys.
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.
-- The audit lists 118 name keys (as of decision 0004) that still lack a government-form word; most are the cases above, descriptors kept on purpose, or minor cosmetics (run `python3 -I fork/tools/audit_country_names.py --short`).
+- The audit lists 115 name keys (as of decision 0004) that still lack a government-form word; most are the cases above, descriptors kept on purpose, or minor cosmetics (run `python3 -I fork/tools/audit_country_names.py --short`).
