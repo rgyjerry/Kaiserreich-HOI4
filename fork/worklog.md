@@ -2,6 +2,15 @@
 
 One entry per session, newest first.
 
+## 2026-11-28 — Socialist name form, Bhutan, noreply email
+
+- The user tested the branch in game and reported no problems.
+- Rewrote the branch's first four commits to use the GitHub noreply address as author and committer, before the first push; this repository's `user.email` is now that address.
+- Decision record `fork/decisions/0002-socialist-name-form.md`: scheme socialist names become "Socialist Republic of X" (186 keys including `_DEF`); the mod's own socialist names stay. Rule 4 in `fork/conventions/naming.md` updated.
+- Bhutan: "Kingdom of Bhutan", socialist keys, and "Druk Empire" as the base of `BHU_DRUK` (0001 judgement call 17); removed from the backlog.
+- Corrected the `.mod` facts in `AGENTS.md`.
+- Commits: `7cb283f9` (socialist form), `ca5c3b12` (Bhutan), and the commit that adds this entry.
+
 ## 2026-11-28 — Full official country names
 
 - Created branch `country-full-names` from tag `1.7.2`.

@@ -37,6 +37,8 @@ Keys shared by situations that need different names. Rule 8 of `fork/conventions
 
 ## In-game tests
 
+On 2026-11-28 the user played with the branch and reported no problems; which of the checks below that covered was not recorded.
+
 1. **Override precedence.** Does `localisation/replace/` override KR's own keys, not only vanilla ones? Start a game and check Sweden ("Kingdom of Sweden"), Yunnan ("Yunnan Provincial Government") and Mittelafrika ("German Central Africa") on the map and in the diplomacy screen.
 2. **Cosmetic fallback.** For a cosmetic with no keys, does the engine fall back to the owner tag's names (the assumption behind the `$TAG_*$` keys)? Check Portugal at start (`POR_monarchy`, "Kingdom of Portugal") and Persia (`PER_monarchy`, "Sublime State of Persia").
 3. **Swiss flag cosmetics** (`SWI_cross`, `SWI_shield`, `SWI_sunburst`, `SWI_tricolour`, `SWI_tricolour_gear`): the name still reads "Swiss Confederation" after a flag change.

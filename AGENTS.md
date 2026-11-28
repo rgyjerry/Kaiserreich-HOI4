@@ -17,7 +17,7 @@ A personal fork of the Kaiserreich mod for Hearts of Iron IV, used as a long-ter
 ## Repository facts
 
 - Remotes: `origin` is the public fork (`rgyjerry/Kaiserreich-HOI4`), `upstream` is `Kaiserreich/Kaiserreich-HOI4`. The clone started shallow at tag `1.7.2`.
-- The launcher reads `../Kaiserreich-HOI4.mod`, outside this repository. It keeps `name = "Kaiserreich"` so existing saves still match, and it has no `remote_file_id`.
+- The launcher reads `../Kaiserreich-HOI4.mod`, outside this repository. It keeps `name = "Kaiserreich"` so existing saves still match. The launcher rewrites this file: on 2026-11-28 it set an absolute `path` and added back `remote_file_id = "1521695605"` (the value in `descriptor.mod`), yet still lists the mod as local.
 - The base game lives at `~/Library/Application Support/Steam/steamapps/common/Hearts of Iron IV/`. A file in this mod with the same path wins; otherwise the base-game file applies.
 - As of 1.7.2, Kaiserreich overrides plane airframes (`plane_airframes.txt`), ship hulls, MIO organisations, technologies, doctrines and localisation. It leaves plane and ship modules (`00_plane_modules.txt`, `00_ship_modules.txt`) and most defines (`00_defines.lua`) to the base game, adding only `KR_defines.lua`. Kaiserreich-specific rules: medium airframes cannot take the Close Air Support role, and the modern hulls have their own slot layouts. Re-check after an upstream update.
 
