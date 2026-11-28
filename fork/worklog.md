@@ -2,6 +2,16 @@
 
 One entry per session, newest first.
 
+## 2026-11-28 — Backlog: socialist gaps, open names, German colonies
+
+- Branch `backlog-names` from `master`.
+- Decision 0003: socialist names for 45 renamed republics (262 keys).
+- Decision 0004: the open name questions, researched read-only in three regions and approved by the user; 264 keys changed or added, the rest left with reasons. The German colonies became "Federated Protectorates of Africa" (`MAF`) and "Government-General of Further India and the South Seas" (`GEA`).
+- Audit tool: plural and "Realm" form words accepted; names without a form word went from 196 to 115.
+- Backlog: four small gaps added; dead keys marked as left on purpose.
+- Not tested in game. Script-level cases (group C) are next.
+- Commits: `3a709255` (0003), `c6fef9f5` (0004), `6db7dbaf` (audit), `197940e3` (German colonies), and the commit that adds this entry.
+
 ## 2026-11-28 — Socialist name form, Bhutan, noreply email
 
 - The user tested the branch in game and reported no problems.
