@@ -4,36 +4,20 @@ Open work for the fork. Each item says what is unresolved and what would settle 
 
 ## Script-level cases (country names)
 
-Keys shared by situations that need different names. Rule 8 of `fork/conventions/naming.md` applied; a real fix needs a script change (usually a new or dropped cosmetic tag).
+Decision 0005 (`fork/decisions/0005-script-level-names.md`) settled group C:
+- **Fork cosmetics set by script:** SWE, DEN, NOR, HOL, BEL, PRE, WAL (republics); IRQ, SKM, YEM, ALB (monarchies).
+- **Localisation only:** TUN, PTH, BRI, CAT, BAS, TUS, LOM, GAL, `LOM_duchy`, `GEO_TCU`, `BRA_empire`, `ALB_kingdom`, `GEO_kingdom`, `MDR_DRAV`, `HEJ_personal_union`, `NFA_state`, `SPA_carlists_kingdom`, `PUE_paternal_autocrat`.
+- **Left on purpose:** `SAF_socialist_civil_war`, `SIA_Royalist`, `SIA_Parliament`, `USA_ACW`, POR, `NOR_greater_norway`, HAW, `OTT_client`. The decision record gives the reason for each.
 
-| Tag / key | Situations sharing the key | Current handling |
+Still open:
+
+| Tag / key | Situation | Why it is open |
 |---|---|---|
-| SWE base | monarchy (default) and the junta window | "Kingdom of Sweden"; the junta shows it too |
-| POR base / `POR_monarchy` | monarchy (start cosmetic) and a post-monarchy or recreated Portugal | Kingdom on the cosmetic, "Portuguese Republic" on the base; check that every monarchy path sets the cosmetic |
-| DEN base | monarchy and a post-monarchy gap | "Kingdom of Denmark" |
-| NOR base, `NOR_greater_norway` | monarchy and a possible monarchy removal | "Kingdom of Norway" |
-| HOL base | kingdom, republic and the VNH dictatorship | unchanged ("Netherlands") |
-| BEL base | kingdom and Belgian Republic | unchanged ("Belgium") |
-| ALB base | Republic of Albania and the principality (Wied / Kyril) | "Republic of Albania" |
-| YEM, `YEM_kingdom` | Imamate and Mutawakkilite Kingdom; `YEM_kingdom` has no keys | unchanged |
-| GEO_TCU | Transcaucasian Federation and the Georgian kingdom | unchanged ("Transcaucasia") |
-| BAY, NGF | monarchy (Rupprecht) and republic; would need `BAY_monarchy`, `NGF_monarchy` | unchanged |
-| PRE base | Kingdom of Prussia and a possible republic | "Kingdom of Prussia" |
-| IRQ | kingdom and republic | unchanged |
-| TUN | Beylik and republic | unchanged |
-| SKM | kingdom and republic release options | unchanged |
-| PTH | republic and the kingdom path (paternal autocrat, national populist) | base "Republic of Pathanistan"; kingdom keys not added |
-| BUK base | emirate and the republic branch | "Emirate of Bukhara" |
-| SIA_Royalist / SIA_Parliament | civil-war sides and later Thailand variants | unchanged |
-| USA_ACW / USA_ACW_macarthur | civil-war government and a permanent ceasefire | unchanged; a ceasefire leaves "United States Federal Government" |
-| SAF_socialist_civil_war | the Second Rand Revolt and the socialist state after victory | "Provisional Revolutionary Government"; the cosmetic should be dropped on victory |
-| VOL, IVO, SIE, BOT, UGA, MLW, EQG `paternal_autocrat` | colonial administration and an independent state | paternal autocrat keeps the short name |
-| FLA, WAL, BRI, CAT, BAS, TUS, LOM | monarchy and republic share ideologies | unchanged |
-| GAL (non-Habsburg) | kingdom and republic | unchanged; only `GAL_habsburg` is a kingdom |
-| NIC syndicalist | starting revolutionary government and a later socialist state | "Socialist Republic of Nicaragua" |
-| HAW, PUE `paternal_autocrat` | independent government and US territory | no territory name added |
-| OTT_client | used by both Oman and Sudan | no keys; would need a per-tag cosmetic |
-| BRA_empire, ALB_kingdom, GEO_kingdom | no base or socialist keys | unchanged; check what the engine shows |
+| IRQ under the monarchy, authoritarian democrat | al-Gaylani leads, so `is_monarchy` is false and the map shows "Iraqi Republic" | no reliable script marker for the Iraqi monarchy was found |
+| BEL with KR's `BEL` cosmetic | an annexation integration can give BEL that cosmetic, which keeps "Kingdom of Belgium" in a republic | the safety rules forbid replacing a KR cosmetic |
+| BAY, NGF | monarchy (Rupprecht) and republic | player-only branches; Rupprecht has no `monarch` variable |
+| FLA, BUK, NIC | monarchy/republic or revolution/state share keys | player-only or no name source |
+| VOL, IVO, SIE, BOT, UGA, MLW, EQG `paternal_autocrat` | short name kept for a colonial situation that does not exist (KR allows colonial autonomy only for DEI, GEA, MAF) | could take rule 4 names in a separate decision |
 
 ## In-game tests
 
@@ -45,9 +29,9 @@ On 2026-11-28 the user played with the branch and reported no problems; which of
 4. **Subject mode.** A Chinese warlord as a subject shows "<Region> Provincial Government".
 5. **Spot checks on the map:** Brazil, Bulgaria ("Tsardom of Bulgaria"), Mongolia ("Bogd Khanate of Mongolia"), Tibet ("Ganden Phodrang"), Greece ("Hellenic Republic"), Serbia ("Serbian Republic"), the German military administration in France.
 6. **`_DEF` in sentences.** Read a few event and news texts that use `[GetNameDef]`, including names without an article ("German Central Africa").
+7. **Fork cosmetics (decision 0005).** `error.log` has no lines about `zz_fork_*` files, `fork_*` triggers or effects, or `*_fork_*` flags. At start, Sweden, Denmark and Norway still read as kingdoms, and the Netherlands as "Kingdom of the Netherlands". The assumptions listed in decision 0005 (retired characters, `has_cosmetic_tag = BEL`, cosmetic flags and colours, `on_weekly_<TAG>`) still need a test; a console `set_cosmetic_tag` or a republic path would show them.
 
 ## Unresolved questions
 
-- Small gaps found in the 0004 research: `MDR_DRAV` ("Dravida Nadu") has no form word; `HEJ_personal_union` has only a bare "Hejaz"; `NFA_state` and `SPA_carlists_kingdom` have no socialist keys.
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.
-- The audit lists 115 name keys (as of decision 0004) that still lack a government-form word; most are the cases above, descriptors kept on purpose, or minor cosmetics (run `python3 -I fork/tools/audit_country_names.py --short`).
+- The audit lists 95 name keys (as of decision 0005) that still lack a government-form word; most are the cases above, descriptors kept on purpose, or minor cosmetics (run `python3 -I fork/tools/audit_country_names.py --short`).

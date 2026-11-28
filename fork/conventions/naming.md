@@ -1,6 +1,6 @@
 # Country naming conventions
 
-Living rules for country names shown on the map and in text. Decision record: `fork/decisions/0001-country-full-names.md`.
+Living rules for country names shown on the map and in text. Decision records: `fork/decisions/0001-country-full-names.md` and later (0005 covers the script-level cosmetics).
 
 ## How the game picks a name
 
@@ -26,3 +26,4 @@ Living rules for country names shown on the map and in text. Decision record: `f
 7. **Monarchic names must not leak.** When a base or cosmetic name is monarchic, give the socialist ideologies their own keys, so a socialist government is not shown as a kingdom.
 8. **Shared keys (no script changes).** When one key serves situations that need different names: if the other situation is a rare branch, use the name right for the default situation; if they are comparably likely, leave the key unchanged. Record each case in `fork/backlog.md`.
 9. **Cosmetic tags with no keys** get explicit keys equal to the current fallback (`$TAG_<ideology>$`, `$TAG$`), so the display does not change and later renames follow.
+10. **Script-level fixes use fork cosmetics.** Where a shared key cannot be fixed by localisation alone, a fork cosmetic `<TAG>_fork_<x>` is set by script (decision 0005). It is set only when the country has no cosmetic at all and is not socialist, and the script drops only its own cosmetic. It never replaces a KR cosmetic. Run `python3 -I fork/tools/check_fork_cosmetics.py` after any change or upstream update.

@@ -13,6 +13,7 @@ A personal fork of the Kaiserreich mod for Hearts of Iron IV, used as a long-ter
   - `fork/worklog.md`: one entry per session.
   - `fork/tools/`: re-runnable scripts. Run them with `python3 -I`.
 - Fork overrides: `localisation/replace/zz_fork_*_l_english.yml`.
+- Fork scripts (new files only, never edits to upstream scripts): `common/scripted_triggers/zz_fork_*.txt`, `common/scripted_effects/zz_fork_*.txt`, `common/on_actions/zz_fork_*.txt`, plus fork cosmetic flags `gfx/flags/**/<TAG>_fork_*.tga`. Script files are plain ASCII with CRLF line ends, like KR's.
 
 ## Repository facts
 
@@ -27,7 +28,7 @@ Leave upstream files untouched whenever an override can do the job, so upstream 
 
 ## Country names
 
-Rules live in `fork/conventions/naming.md`; the current list of overrides is `fork/data/country_names.tsv`. After any upstream update, re-run `python3 -I fork/tools/audit_country_names.py` and check its output against `fork/backlog.md`.
+Rules live in `fork/conventions/naming.md`; the current list of overrides is `fork/data/country_names.tsv`. After any upstream update, re-run `python3 -I fork/tools/audit_country_names.py` and `python3 -I fork/tools/check_fork_cosmetics.py` (the second fails when KR's list of cosmetic tags changes; `--kr-cosmetic-trigger` prints the new list), and check their output against `fork/backlog.md`.
 
 ## Workflow
 
