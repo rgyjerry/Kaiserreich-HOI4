@@ -3143,3 +3143,427 @@ BUK_RUS_syndicalist		$BUK_syndicalist$	fallback: equals the name the game curren
 BUK_RUS_syndicalist_DEF		$BUK_syndicalist_DEF$	fallback: equals the name the game currently falls back to	high	yes
 BUK_RUS_radical_socialist		$BUK_radical_socialist$	fallback: equals the name the game currently falls back to	high	yes
 BUK_RUS_radical_socialist_DEF		$BUK_radical_socialist_DEF$	fallback: equals the name the game currently falls back to	high	yes
+ALB_kingdom		Kingdom of Albania	mod: ALB_kingdom ideology keys; decision 0005	high	yes
+ALB_kingdom_DEF		the Kingdom of Albania	mod: ALB_kingdom ideology keys; decision 0005	high	yes
+ALB_kingdom_ADJ		$ALB_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
+ALB_kingdom_totalist		$ALB_totalist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+ALB_kingdom_totalist_DEF		$ALB_totalist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+ALB_kingdom_syndicalist		$ALB_syndicalist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+ALB_kingdom_syndicalist_DEF		$ALB_syndicalist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+ALB_kingdom_radical_socialist		$ALB_radical_socialist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+ALB_kingdom_radical_socialist_DEF		$ALB_radical_socialist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+BRA_empire		Empire of Brazil	mod: BRA_empire ideology keys; decision 0005	high	yes
+BRA_empire_DEF		the Empire of Brazil	mod: BRA_empire ideology keys; decision 0005	high	yes
+BRA_empire_ADJ		$BRA_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
+BRA_empire_totalist		$BRA_totalist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+BRA_empire_totalist_DEF		$BRA_totalist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+BRA_empire_syndicalist		$BRA_syndicalist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+BRA_empire_syndicalist_DEF		$BRA_syndicalist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+BRA_empire_radical_socialist		$BRA_radical_socialist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+BRA_empire_radical_socialist_DEF		$BRA_radical_socialist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+GEO_kingdom		Kingdom of Georgia	mod: GEO_kingdom ideology keys; decision 0005	high	yes
+GEO_kingdom_DEF		the Kingdom of Georgia	mod: GEO_kingdom ideology keys; decision 0005	high	yes
+GEO_kingdom_ADJ		$GEO_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
+GEO_kingdom_totalist		$GEO_totalist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+GEO_kingdom_totalist_DEF		$GEO_totalist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+GEO_kingdom_syndicalist		$GEO_syndicalist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+GEO_kingdom_syndicalist_DEF		$GEO_syndicalist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+GEO_kingdom_radical_socialist		$GEO_radical_socialist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+GEO_kingdom_radical_socialist_DEF		$GEO_radical_socialist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+SKM	Sikkim	Republic of Sikkim	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+SKM_DEF	Sikkim	the Republic of Sikkim	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+SKM_totalist		Socialist Republic of Sikkim	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+SKM_totalist_DEF		the Socialist Republic of Sikkim	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+SKM_syndicalist		Socialist Republic of Sikkim	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+SKM_syndicalist_DEF		the Socialist Republic of Sikkim	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+SKM_radical_socialist		Socialist Republic of Sikkim	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+SKM_radical_socialist_DEF		the Socialist Republic of Sikkim	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+IRQ	Iraq	Iraqi Republic	mod: iraq_events.2.t (IRQ - Iraq l_english.yml:284); decision 0005	high	no
+IRQ_DEF	Iraq	the Iraqi Republic	mod: iraq_events.2.t (IRQ - Iraq l_english.yml:284); decision 0005	high	no
+YEM	Yemen	Imamate of Yemen	mod: YEM_country_intro_header (YEM - Yemen l_english.yml:123); decision 0005	high	no
+YEM_DEF	Yemen	the Imamate of Yemen	mod: YEM_country_intro_header (YEM - Yemen l_english.yml:123); decision 0005	high	no
+TUN	Tunisia	Beylik of Tunis	mod: TUN_moncef_bey_leader_desc (TUN - Tunisia l_english.yml:37); decision 0005	high	no
+TUN_DEF	Tunisia	the Beylik of Tunis	mod: TUN_moncef_bey_leader_desc (TUN - Tunisia l_english.yml:37); decision 0005	high	no
+PTH_paternal_autocrat		Kingdom of Pathanistan	mod: focus PTH_rise_of_kingdom_of_pathanistan (PTH - Pathanistan l_english.yml:93); decision 0005	high	yes
+PTH_paternal_autocrat_DEF		the Kingdom of Pathanistan	mod: focus PTH_rise_of_kingdom_of_pathanistan (PTH - Pathanistan l_english.yml:93); decision 0005	high	yes
+PTH_national_populist		Kingdom of Pathanistan	mod: focus PTH_rise_of_kingdom_of_pathanistan (PTH - Pathanistan l_english.yml:93); decision 0005	high	yes
+PTH_national_populist_DEF		the Kingdom of Pathanistan	mod: focus PTH_rise_of_kingdom_of_pathanistan (PTH - Pathanistan l_english.yml:93); decision 0005	high	yes
+BRI	Brittany	Republic of Brittany	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+BRI_DEF	Brittany	the Republic of Brittany	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+BRI_authoritarian_democrat		Breton State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+BRI_authoritarian_democrat_DEF		the Breton State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+BRI_paternal_autocrat		Breton State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+BRI_paternal_autocrat_DEF		the Breton State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+BRI_national_populist		Breton State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+BRI_national_populist_DEF		the Breton State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+CAT	Catalonia	Republic of Catalonia	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+CAT_DEF	Catalonia	the Republic of Catalonia	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+CAT_authoritarian_democrat		Catalan State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+CAT_authoritarian_democrat_DEF		the Catalan State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+CAT_paternal_autocrat		Catalan State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+CAT_paternal_autocrat_DEF		the Catalan State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+CAT_national_populist		Catalan State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+CAT_national_populist_DEF		the Catalan State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+CAT_totalist		Socialist Republic of Catalonia	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+CAT_totalist_DEF		the Socialist Republic of Catalonia	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+CAT_syndicalist		Socialist Republic of Catalonia	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+CAT_syndicalist_DEF		the Socialist Republic of Catalonia	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+CAT_radical_socialist		Socialist Republic of Catalonia	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+CAT_radical_socialist_DEF		the Socialist Republic of Catalonia	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+BAS	Basque Country	Republic of the Basque Country	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+BAS_DEF	the Basque Country	the Republic of the Basque Country	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+BAS_authoritarian_democrat		Basque State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+BAS_authoritarian_democrat_DEF		the Basque State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+BAS_paternal_autocrat		Basque State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+BAS_paternal_autocrat_DEF		the Basque State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+BAS_national_populist		Basque State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+BAS_national_populist_DEF		the Basque State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+BAS_totalist		Socialist Republic of the Basque Country	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+BAS_totalist_DEF		the Socialist Republic of the Basque Country	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+BAS_syndicalist		Socialist Republic of the Basque Country	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+BAS_syndicalist_DEF		the Socialist Republic of the Basque Country	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+BAS_radical_socialist		Socialist Republic of the Basque Country	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+BAS_radical_socialist_DEF		the Socialist Republic of the Basque Country	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+TUS	Tuscany	Republic of Tuscany	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+TUS_DEF	Tuscany	the Republic of Tuscany	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+TUS_authoritarian_democrat		Tuscan State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+TUS_authoritarian_democrat_DEF		the Tuscan State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+TUS_paternal_autocrat		Tuscan State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+TUS_paternal_autocrat_DEF		the Tuscan State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+TUS_national_populist		Tuscan State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+TUS_national_populist_DEF		the Tuscan State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+TUS_totalist		Socialist Republic of Tuscany	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+TUS_totalist_DEF		the Socialist Republic of Tuscany	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+TUS_syndicalist		Socialist Republic of Tuscany	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+TUS_syndicalist_DEF		the Socialist Republic of Tuscany	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+TUS_radical_socialist		Socialist Republic of Tuscany	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+TUS_radical_socialist_DEF		the Socialist Republic of Tuscany	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+LOM	Lombardy	Republic of Lombardy	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+LOM_DEF	Lombardy	the Republic of Lombardy	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+LOM_authoritarian_democrat		Lombard State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+LOM_authoritarian_democrat_DEF		the Lombard State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+LOM_paternal_autocrat		Lombard State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+LOM_paternal_autocrat_DEF		the Lombard State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+LOM_national_populist		Lombard State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+LOM_national_populist_DEF		the Lombard State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+LOM_totalist		Socialist Republic of Lombardy	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+LOM_totalist_DEF		the Socialist Republic of Lombardy	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+LOM_syndicalist		Socialist Republic of Lombardy	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+LOM_syndicalist_DEF		the Socialist Republic of Lombardy	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+LOM_radical_socialist		Socialist Republic of Lombardy	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+LOM_radical_socialist_DEF		the Socialist Republic of Lombardy	judgement: naming scheme rule 4; socialist gap of a renamed republic (decision 0003); decision 0005	medium	yes
+LOM_duchy_totalist		$LOM_totalist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+LOM_duchy_totalist_DEF		$LOM_totalist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+LOM_duchy_syndicalist		$LOM_syndicalist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+LOM_duchy_syndicalist_DEF		$LOM_syndicalist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+LOM_duchy_radical_socialist		$LOM_radical_socialist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+LOM_duchy_radical_socialist_DEF		$LOM_radical_socialist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+GAL_social_democrat	Galicia and Lodomeria	Republic of Galicia and Lodomeria	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+GAL_social_democrat_DEF	Galicia and Lodomeria	the Republic of Galicia and Lodomeria	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+GAL_social_liberal	Galicia and Lodomeria	Republic of Galicia and Lodomeria	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+GAL_social_liberal_DEF	Galicia and Lodomeria	the Republic of Galicia and Lodomeria	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+GAL_market_liberal	Galicia and Lodomeria	Republic of Galicia and Lodomeria	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+GAL_market_liberal_DEF	Galicia and Lodomeria	the Republic of Galicia and Lodomeria	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+GAL_social_conservative	Galicia and Lodomeria	Republic of Galicia and Lodomeria	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+GAL_social_conservative_DEF	Galicia and Lodomeria	the Republic of Galicia and Lodomeria	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+GAL_authoritarian_democrat	Galicia and Lodomeria	Galician State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+GAL_authoritarian_democrat_DEF	Galicia and Lodomeria	the Galician State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+GAL_paternal_autocrat	Galicia and Lodomeria	Galician State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+GAL_paternal_autocrat_DEF	Galicia and Lodomeria	the Galician State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+GAL_national_populist	Galicia and Lodomeria	Galician State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+GAL_national_populist_DEF	Galicia and Lodomeria	the Galician State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	no
+GEO_TCU	Transcaucasia	Transcaucasian Federation	mod: GEO_KR_gathering_storm_desc (GEO - Georgia l_english.yml:309); decision 0005	high	no
+GEO_TCU_DEF	Transcaucasia	the Transcaucasian Federation	mod: GEO_KR_gathering_storm_desc (GEO - Georgia l_english.yml:309); decision 0005	high	no
+MDR_DRAV	Dravida Nadu	Republic of Dravida Nadu	judgement: rule 4, mod place name MDR_DRAV; decision 0005	medium	no
+MDR_DRAV_DEF	Dravida Nadu	the Republic of Dravida Nadu	judgement: rule 4, mod place name MDR_DRAV; decision 0005	medium	no
+MDR_DRAV_totalist		Socialist Republic of Dravida Nadu	judgement: rule 4, mod place name MDR_DRAV; decision 0005	medium	yes
+MDR_DRAV_totalist_DEF		the Socialist Republic of Dravida Nadu	judgement: rule 4, mod place name MDR_DRAV; decision 0005	medium	yes
+MDR_DRAV_syndicalist		Socialist Republic of Dravida Nadu	judgement: rule 4, mod place name MDR_DRAV; decision 0005	medium	yes
+MDR_DRAV_syndicalist_DEF		the Socialist Republic of Dravida Nadu	judgement: rule 4, mod place name MDR_DRAV; decision 0005	medium	yes
+MDR_DRAV_radical_socialist		Socialist Republic of Dravida Nadu	judgement: rule 4, mod place name MDR_DRAV; decision 0005	medium	yes
+MDR_DRAV_radical_socialist_DEF		the Socialist Republic of Dravida Nadu	judgement: rule 4, mod place name MDR_DRAV; decision 0005	medium	yes
+MDR_DRAV_national_populist		Dravidian State	judgement: rule 4, mod place name MDR_DRAV; decision 0005	medium	yes
+MDR_DRAV_national_populist_DEF		the Dravidian State	judgement: rule 4, mod place name MDR_DRAV; decision 0005	medium	yes
+HEJ_personal_union	Hejaz	Kingdom of Hejaz	mod: HEJ base name; decision 0005	high	no
+HEJ_personal_union_DEF	Hejaz	the Kingdom of Hejaz	mod: HEJ base name; decision 0005	high	no
+HEJ_personal_union_totalist		$HEJ_totalist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+HEJ_personal_union_totalist_DEF		$HEJ_totalist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+HEJ_personal_union_syndicalist		$HEJ_syndicalist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+HEJ_personal_union_syndicalist_DEF		$HEJ_syndicalist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+HEJ_personal_union_radical_socialist		$HEJ_radical_socialist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+HEJ_personal_union_radical_socialist_DEF		$HEJ_radical_socialist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+NFA_state_totalist		$NFA$	fallback: NFA has no socialist keys; decision 0005	high	yes
+NFA_state_totalist_DEF		$NFA_DEF$	fallback: NFA has no socialist keys; decision 0005	high	yes
+NFA_state_syndicalist		$NFA$	fallback: NFA has no socialist keys; decision 0005	high	yes
+NFA_state_syndicalist_DEF		$NFA_DEF$	fallback: NFA has no socialist keys; decision 0005	high	yes
+NFA_state_radical_socialist		$NFA$	fallback: NFA has no socialist keys; decision 0005	high	yes
+NFA_state_radical_socialist_DEF		$NFA_DEF$	fallback: NFA has no socialist keys; decision 0005	high	yes
+NFA_state_ADJ		$NFA_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
+SPA_carlists_kingdom		Kingdom of Spain	mod: SPA_carlists_kingdom ideology keys; decision 0005	high	yes
+SPA_carlists_kingdom_DEF		the Kingdom of Spain	mod: SPA_carlists_kingdom ideology keys; decision 0005	high	yes
+SPA_carlists_kingdom_ADJ		Spanish	mod: SPA_ADJ; decision 0005	high	yes
+SPA_carlists_kingdom_totalist		$SPA_totalist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+SPA_carlists_kingdom_totalist_DEF		$SPA_totalist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+SPA_carlists_kingdom_syndicalist		$SPA_syndicalist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+SPA_carlists_kingdom_syndicalist_DEF		$SPA_syndicalist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+SPA_carlists_kingdom_radical_socialist		$SPA_radical_socialist$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+SPA_carlists_kingdom_radical_socialist_DEF		$SPA_radical_socialist_DEF$	judgement: rule 7, owner tag's socialist names; decision 0005	high	yes
+PUE_paternal_autocrat		American Governorship of Puerto Rico	composed from mod: PUE_paternal_autocrat_party_long "Gobernación Americana (American Governorship)" (PUE - Puerto Rico l_english.yml:41); decision 0005	medium	yes
+PUE_paternal_autocrat_DEF		the American Governorship of Puerto Rico	composed from mod: PUE_paternal_autocrat_party_long "Gobernación Americana (American Governorship)" (PUE - Puerto Rico l_english.yml:41); decision 0005	medium	yes
+HOL	Netherlands	Kingdom of the Netherlands	mod: MAF_jan_cornelius_van_sambeek_advisor_desc (MAF - Mittelafrika l_english.yml:147); decision 0005	high	no
+HOL_DEF	the Netherlands	the Kingdom of the Netherlands	mod: MAF_jan_cornelius_van_sambeek_advisor_desc (MAF - Mittelafrika l_english.yml:147); decision 0005	high	no
+BEL	Belgium	Kingdom of Belgium	mod: flanders_wallonia_events.43.t (BEL - Belgium l_english.yml:1395); decision 0005	high	no
+BEL_DEF	Belgium	the Kingdom of Belgium	mod: flanders_wallonia_events.43.t (BEL - Belgium l_english.yml:1395); decision 0005	high	no
+SWE_fork_republic		Republic of Sweden	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_DEF		the Republic of Sweden	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_social_democrat		Republic of Sweden	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_social_democrat_DEF		the Republic of Sweden	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_social_liberal		Republic of Sweden	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_social_liberal_DEF		the Republic of Sweden	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_market_liberal		Republic of Sweden	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_market_liberal_DEF		the Republic of Sweden	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_social_conservative		Republic of Sweden	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_social_conservative_DEF		the Republic of Sweden	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_authoritarian_democrat		Swedish State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_authoritarian_democrat_DEF		the Swedish State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_paternal_autocrat		Swedish State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_paternal_autocrat_DEF		the Swedish State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_national_populist		Swedish State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_national_populist_DEF		the Swedish State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+SWE_fork_republic_totalist		$SWE_totalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+SWE_fork_republic_totalist_DEF		$SWE_totalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+SWE_fork_republic_syndicalist		$SWE_syndicalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+SWE_fork_republic_syndicalist_DEF		$SWE_syndicalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+SWE_fork_republic_radical_socialist		$SWE_radical_socialist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+SWE_fork_republic_radical_socialist_DEF		$SWE_radical_socialist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+SWE_fork_republic_ADJ		$SWE_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
+DEN_fork_republic		Republic of Denmark	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_DEF		the Republic of Denmark	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_social_democrat		Republic of Denmark	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_social_democrat_DEF		the Republic of Denmark	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_social_liberal		Republic of Denmark	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_social_liberal_DEF		the Republic of Denmark	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_market_liberal		Republic of Denmark	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_market_liberal_DEF		the Republic of Denmark	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_social_conservative		Republic of Denmark	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_social_conservative_DEF		the Republic of Denmark	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_authoritarian_democrat		Danish State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_authoritarian_democrat_DEF		the Danish State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_paternal_autocrat		Danish State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_paternal_autocrat_DEF		the Danish State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_national_populist		Danish State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_national_populist_DEF		the Danish State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+DEN_fork_republic_totalist		$DEN_totalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+DEN_fork_republic_totalist_DEF		$DEN_totalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+DEN_fork_republic_syndicalist		$DEN_syndicalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+DEN_fork_republic_syndicalist_DEF		$DEN_syndicalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+DEN_fork_republic_radical_socialist		$DEN_radical_socialist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+DEN_fork_republic_radical_socialist_DEF		$DEN_radical_socialist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+DEN_fork_republic_ADJ		$DEN_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
+NOR_fork_republic		Republic of Norway	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_DEF		the Republic of Norway	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_social_democrat		Republic of Norway	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_social_democrat_DEF		the Republic of Norway	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_social_liberal		Republic of Norway	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_social_liberal_DEF		the Republic of Norway	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_market_liberal		Republic of Norway	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_market_liberal_DEF		the Republic of Norway	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_social_conservative		Republic of Norway	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_social_conservative_DEF		the Republic of Norway	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_authoritarian_democrat		Norwegian State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_authoritarian_democrat_DEF		the Norwegian State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_paternal_autocrat		Norwegian State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_paternal_autocrat_DEF		the Norwegian State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_national_populist		Norwegian State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_national_populist_DEF		the Norwegian State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+NOR_fork_republic_totalist		$NOR_totalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+NOR_fork_republic_totalist_DEF		$NOR_totalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+NOR_fork_republic_syndicalist		$NOR_syndicalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+NOR_fork_republic_syndicalist_DEF		$NOR_syndicalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+NOR_fork_republic_radical_socialist		$NOR_radical_socialist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+NOR_fork_republic_radical_socialist_DEF		$NOR_radical_socialist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+NOR_fork_republic_ADJ		$NOR_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
+HOL_fork_republic		Dutch Republic	mod: netherlands_starting_events.9.d (HOL - Netherlands l_english.yml:730); decision 0005	high	yes
+HOL_fork_republic_DEF		the Dutch Republic	mod: netherlands_starting_events.9.d (HOL - Netherlands l_english.yml:730); decision 0005	high	yes
+HOL_fork_republic_social_democrat		Dutch Republic	mod: netherlands_starting_events.9.d (HOL - Netherlands l_english.yml:730); decision 0005	high	yes
+HOL_fork_republic_social_democrat_DEF		the Dutch Republic	mod: netherlands_starting_events.9.d (HOL - Netherlands l_english.yml:730); decision 0005	high	yes
+HOL_fork_republic_social_liberal		Dutch Republic	mod: netherlands_starting_events.9.d (HOL - Netherlands l_english.yml:730); decision 0005	high	yes
+HOL_fork_republic_social_liberal_DEF		the Dutch Republic	mod: netherlands_starting_events.9.d (HOL - Netherlands l_english.yml:730); decision 0005	high	yes
+HOL_fork_republic_market_liberal		Dutch Republic	mod: netherlands_starting_events.9.d (HOL - Netherlands l_english.yml:730); decision 0005	high	yes
+HOL_fork_republic_market_liberal_DEF		the Dutch Republic	mod: netherlands_starting_events.9.d (HOL - Netherlands l_english.yml:730); decision 0005	high	yes
+HOL_fork_republic_social_conservative		Dutch Republic	mod: netherlands_starting_events.9.d (HOL - Netherlands l_english.yml:730); decision 0005	high	yes
+HOL_fork_republic_social_conservative_DEF		the Dutch Republic	mod: netherlands_starting_events.9.d (HOL - Netherlands l_english.yml:730); decision 0005	high	yes
+HOL_fork_republic_authoritarian_democrat		Dutch State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+HOL_fork_republic_authoritarian_democrat_DEF		the Dutch State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+HOL_fork_republic_paternal_autocrat		Dutch State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+HOL_fork_republic_paternal_autocrat_DEF		the Dutch State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+HOL_fork_republic_national_populist		Dutch State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+HOL_fork_republic_national_populist_DEF		the Dutch State	judgement: naming scheme (fork/conventions/naming.md rule 4); decision 0005	medium	yes
+HOL_fork_republic_totalist		$HOL_totalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+HOL_fork_republic_totalist_DEF		$HOL_totalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+HOL_fork_republic_syndicalist		$HOL_syndicalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+HOL_fork_republic_syndicalist_DEF		$HOL_syndicalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+HOL_fork_republic_radical_socialist		$HOL_radical_socialist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+HOL_fork_republic_radical_socialist_DEF		$HOL_radical_socialist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+HOL_fork_republic_ADJ		$HOL_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
+BEL_fork_republic		Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_DEF		the Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_social_democrat		Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_social_democrat_DEF		the Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_social_liberal		Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_social_liberal_DEF		the Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_market_liberal		Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_market_liberal_DEF		the Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_social_conservative		Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_social_conservative_DEF		the Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_authoritarian_democrat		Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_authoritarian_democrat_DEF		the Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_paternal_autocrat		Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_paternal_autocrat_DEF		the Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_national_populist		Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_national_populist_DEF		the Belgian Republic	mod: belgium_events.44.t (BEL - Belgium l_english.yml:950); decision 0005	high	yes
+BEL_fork_republic_totalist		$BEL_totalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+BEL_fork_republic_totalist_DEF		$BEL_totalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+BEL_fork_republic_syndicalist		$BEL_syndicalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+BEL_fork_republic_syndicalist_DEF		$BEL_syndicalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+BEL_fork_republic_radical_socialist		$BEL_radical_socialist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+BEL_fork_republic_radical_socialist_DEF		$BEL_radical_socialist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+BEL_fork_republic_ADJ		$BEL_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
+PRE_fork_republic		Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_DEF		the Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_social_democrat		Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_social_democrat_DEF		the Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_social_liberal		Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_social_liberal_DEF		the Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_market_liberal		Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_market_liberal_DEF		the Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_social_conservative		Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_social_conservative_DEF		the Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_authoritarian_democrat		Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_authoritarian_democrat_DEF		the Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_paternal_autocrat		Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_paternal_autocrat_DEF		the Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_national_populist		Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_national_populist_DEF		the Prussian Republic	mod: annexation_events.1006.b (Annexations l_english.yml:401); decision 0005	high	yes
+PRE_fork_republic_totalist		$PRE_totalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+PRE_fork_republic_totalist_DEF		$PRE_totalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+PRE_fork_republic_syndicalist		$PRE_syndicalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+PRE_fork_republic_syndicalist_DEF		$PRE_syndicalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+PRE_fork_republic_radical_socialist		$PRE_radical_socialist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+PRE_fork_republic_radical_socialist_DEF		$PRE_radical_socialist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+PRE_fork_republic_ADJ		$PRE_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
+WAL_fork_republic		Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_DEF		the Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_social_democrat		Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_social_democrat_DEF		the Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_social_liberal		Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_social_liberal_DEF		the Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_market_liberal		Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_market_liberal_DEF		the Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_social_conservative		Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_social_conservative_DEF		the Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_authoritarian_democrat		Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_authoritarian_democrat_DEF		the Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_paternal_autocrat		Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_paternal_autocrat_DEF		the Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_national_populist		Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_national_populist_DEF		the Walloon Republic	mod: WAL_Reform_Into_A_Republic_desc (WAL - Wallonia l_english.yml:474); decision 0005	high	yes
+WAL_fork_republic_totalist		$WAL_totalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+WAL_fork_republic_totalist_DEF		$WAL_totalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+WAL_fork_republic_syndicalist		$WAL_syndicalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+WAL_fork_republic_syndicalist_DEF		$WAL_syndicalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+WAL_fork_republic_radical_socialist		$WAL_radical_socialist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+WAL_fork_republic_radical_socialist_DEF		$WAL_radical_socialist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+WAL_fork_republic_ADJ		$WAL_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
+IRQ_fork_kingdom		Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_DEF		the Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_social_democrat		Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_social_democrat_DEF		the Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_social_liberal		Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_social_liberal_DEF		the Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_market_liberal		Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_market_liberal_DEF		the Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_social_conservative		Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_social_conservative_DEF		the Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_authoritarian_democrat		Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_authoritarian_democrat_DEF		the Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_paternal_autocrat		Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_paternal_autocrat_DEF		the Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_national_populist		Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_national_populist_DEF		the Kingdom of Iraq	judgement: rule 4, traditional ruler; decision 0005	medium	yes
+IRQ_fork_kingdom_totalist		$IRQ_totalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+IRQ_fork_kingdom_totalist_DEF		$IRQ_totalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+IRQ_fork_kingdom_syndicalist		$IRQ_syndicalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+IRQ_fork_kingdom_syndicalist_DEF		$IRQ_syndicalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+IRQ_fork_kingdom_radical_socialist		$IRQ_radical_socialist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+IRQ_fork_kingdom_radical_socialist_DEF		$IRQ_radical_socialist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+IRQ_fork_kingdom_ADJ		$IRQ_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
+SKM_fork_kingdom		Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_DEF		the Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_social_democrat		Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_social_democrat_DEF		the Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_social_liberal		Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_social_liberal_DEF		the Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_market_liberal		Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_market_liberal_DEF		the Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_social_conservative		Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_social_conservative_DEF		the Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_authoritarian_democrat		Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_authoritarian_democrat_DEF		the Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_paternal_autocrat		Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_paternal_autocrat_DEF		the Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_national_populist		Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_national_populist_DEF		the Kingdom of Sikkim	mod: nepal_events.30.d (NEP - Nepal l_english.yml:125); decision 0005	high	yes
+SKM_fork_kingdom_totalist		$SKM_totalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+SKM_fork_kingdom_totalist_DEF		$SKM_totalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+SKM_fork_kingdom_syndicalist		$SKM_syndicalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+SKM_fork_kingdom_syndicalist_DEF		$SKM_syndicalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+SKM_fork_kingdom_radical_socialist		$SKM_radical_socialist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+SKM_fork_kingdom_radical_socialist_DEF		$SKM_radical_socialist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+SKM_fork_kingdom_ADJ		$SKM_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
+YEM_fork_kingdom		Mutawakkilite Kingdom of Yemen	mod: YEM_proclaim_kingdom (YEM - Yemen l_english.yml:87); decision 0005	high	yes
+YEM_fork_kingdom_DEF		the Mutawakkilite Kingdom of Yemen	mod: YEM_proclaim_kingdom (YEM - Yemen l_english.yml:87); decision 0005	high	yes
+YEM_fork_kingdom_social_conservative		Mutawakkilite Kingdom of Yemen	mod: YEM_proclaim_kingdom (YEM - Yemen l_english.yml:87); decision 0005	high	yes
+YEM_fork_kingdom_social_conservative_DEF		the Mutawakkilite Kingdom of Yemen	mod: YEM_proclaim_kingdom (YEM - Yemen l_english.yml:87); decision 0005	high	yes
+YEM_fork_kingdom_authoritarian_democrat		Mutawakkilite Kingdom of Yemen	mod: YEM_proclaim_kingdom (YEM - Yemen l_english.yml:87); decision 0005	high	yes
+YEM_fork_kingdom_authoritarian_democrat_DEF		the Mutawakkilite Kingdom of Yemen	mod: YEM_proclaim_kingdom (YEM - Yemen l_english.yml:87); decision 0005	high	yes
+YEM_fork_kingdom_paternal_autocrat		Mutawakkilite Kingdom of Yemen	mod: YEM_proclaim_kingdom (YEM - Yemen l_english.yml:87); decision 0005	high	yes
+YEM_fork_kingdom_paternal_autocrat_DEF		the Mutawakkilite Kingdom of Yemen	mod: YEM_proclaim_kingdom (YEM - Yemen l_english.yml:87); decision 0005	high	yes
+YEM_fork_kingdom_national_populist		Mutawakkilite Kingdom of Yemen	mod: YEM_proclaim_kingdom (YEM - Yemen l_english.yml:87); decision 0005	high	yes
+YEM_fork_kingdom_national_populist_DEF		the Mutawakkilite Kingdom of Yemen	mod: YEM_proclaim_kingdom (YEM - Yemen l_english.yml:87); decision 0005	high	yes
+YEM_fork_kingdom_social_democrat		$YEM_social_democrat$	fallback: the effect drops this cosmetic for liberals; decision 0005	high	yes
+YEM_fork_kingdom_social_democrat_DEF		$YEM_social_democrat_DEF$	fallback: the effect drops this cosmetic for liberals; decision 0005	high	yes
+YEM_fork_kingdom_social_liberal		$YEM_social_liberal$	fallback: the effect drops this cosmetic for liberals; decision 0005	high	yes
+YEM_fork_kingdom_social_liberal_DEF		$YEM_social_liberal_DEF$	fallback: the effect drops this cosmetic for liberals; decision 0005	high	yes
+YEM_fork_kingdom_market_liberal		$YEM_market_liberal$	fallback: the effect drops this cosmetic for liberals; decision 0005	high	yes
+YEM_fork_kingdom_market_liberal_DEF		$YEM_market_liberal_DEF$	fallback: the effect drops this cosmetic for liberals; decision 0005	high	yes
+YEM_fork_kingdom_totalist		$YEM_totalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+YEM_fork_kingdom_totalist_DEF		$YEM_totalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+YEM_fork_kingdom_syndicalist		$YEM_syndicalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+YEM_fork_kingdom_syndicalist_DEF		$YEM_syndicalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+YEM_fork_kingdom_radical_socialist		$YEM_radical_socialist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+YEM_fork_kingdom_radical_socialist_DEF		$YEM_radical_socialist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+YEM_fork_kingdom_ADJ		$YEM_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
+ALB_fork_kingdom		$ALB_kingdom$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_DEF		$ALB_kingdom_DEF$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_social_democrat		$ALB_kingdom_social_democrat$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_social_democrat_DEF		$ALB_kingdom_social_democrat_DEF$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_social_liberal		$ALB_kingdom_social_liberal$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_social_liberal_DEF		$ALB_kingdom_social_liberal_DEF$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_market_liberal		$ALB_kingdom_market_liberal$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_market_liberal_DEF		$ALB_kingdom_market_liberal_DEF$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_social_conservative		$ALB_kingdom_social_conservative$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_social_conservative_DEF		$ALB_kingdom_social_conservative_DEF$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_authoritarian_democrat		$ALB_kingdom_authoritarian_democrat$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_authoritarian_democrat_DEF		$ALB_kingdom_authoritarian_democrat_DEF$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_paternal_autocrat		$ALB_kingdom_paternal_autocrat$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_paternal_autocrat_DEF		$ALB_kingdom_paternal_autocrat_DEF$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_national_populist		$ALB_kingdom_national_populist$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_national_populist_DEF		$ALB_kingdom_national_populist_DEF$	mod: points to ALB_kingdom names; decision 0005	high	yes
+ALB_fork_kingdom_totalist		$ALB_totalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+ALB_fork_kingdom_totalist_DEF		$ALB_totalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+ALB_fork_kingdom_syndicalist		$ALB_syndicalist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+ALB_fork_kingdom_syndicalist_DEF		$ALB_syndicalist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+ALB_fork_kingdom_radical_socialist		$ALB_radical_socialist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+ALB_fork_kingdom_radical_socialist_DEF		$ALB_radical_socialist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
+ALB_fork_kingdom_ADJ		$ALB_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
