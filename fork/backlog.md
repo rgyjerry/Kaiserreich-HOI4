@@ -15,7 +15,6 @@ Keys shared by situations that need different names. Rule 8 of `fork/conventions
 | HOL base | kingdom, republic and the VNH dictatorship | unchanged ("Netherlands") |
 | BEL base | kingdom and Belgian Republic | unchanged ("Belgium") |
 | ALB base | Republic of Albania and the principality (Wied / Kyril) | "Republic of Albania" |
-| BHU, `BHU_DRUK` | kingdom and the Zhabdrung state; `BHU_DRUK` lacks base and socialist keys | unchanged; Zhabdrung state name still unknown |
 | YEM, `YEM_kingdom` | Imamate and Mutawakkilite Kingdom; `YEM_kingdom` has no keys | unchanged |
 | GEO_TCU | Transcaucasian Federation and the Georgian kingdom | unchanged ("Transcaucasia") |
 | BAY, NGF | monarchy (Rupprecht) and republic; would need `BAY_monarchy`, `NGF_monarchy` | unchanged |

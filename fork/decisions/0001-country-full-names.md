@@ -48,6 +48,7 @@ These go beyond a literal reading of the approved list; each can be reversed by 
 14. **British India and the Princely Federation under socialism** use the mod's socialist pattern for India (references to `HND_*`, "Bharatiya People's Republic").
 15. **`ZIM_zambesia`**: only the base becomes "Central African Federation" (it clashed with ZAM's "Zambesia"); its ideology names ("Zambesian Federation", "Zambesian Commune") stay.
 16. **Togo.** Base "Togolese Republic" (the mod's `_DEF`), socialist "Socialist Republic of Togo" (scheme).
+17. **Bhutan** (added after the first pass). The base becomes "Kingdom of Bhutan", with "Socialist Republic of Bhutan" for socialist governments. The Zhabdrung state (`BHU_DRUK`, set by a decision) had keys only for three authoritarian ideologies, so every other government fell back to the base. It now has the base "Druk Empire", the mod's own name for it, and its socialist keys point to Bhutan's, as for `PER_monarchy`.
 
 ## Rejected alternatives
 

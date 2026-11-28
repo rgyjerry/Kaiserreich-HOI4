@@ -1678,6 +1678,22 @@ ADA	Adamawa	Republic of Adamawa	judgement: naming scheme (fork/conventions/namin
 ADA_DEF	Adamawa	the Republic of Adamawa	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 KIV_collapse	Kivu Regime	Kivu State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 KIV_collapse_DEF	the Kivu Regime	the Kivu State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
+BHU	Bhutan	Kingdom of Bhutan	history	high	no
+BHU_DEF	Bhutan	the Kingdom of Bhutan	history	high	no
+BHU_totalist		Socialist Republic of Bhutan	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+BHU_totalist_DEF		the Socialist Republic of Bhutan	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+BHU_syndicalist		Socialist Republic of Bhutan	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+BHU_syndicalist_DEF		the Socialist Republic of Bhutan	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+BHU_radical_socialist		Socialist Republic of Bhutan	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+BHU_radical_socialist_DEF		the Socialist Republic of Bhutan	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+BHU_DRUK		Druk Empire	mod: BHU_DRUK_* (BHU - Bhutan l_english.yml:10)	high	yes
+BHU_DRUK_DEF		the Druk Empire	mod: BHU_DRUK_* (BHU - Bhutan l_english.yml:10)	high	yes
+BHU_DRUK_totalist		$BHU_totalist$	judgement: rule 7 (monarchic names must not leak); same pattern as PER_monarchy	high	yes
+BHU_DRUK_totalist_DEF		$BHU_totalist_DEF$	judgement: rule 7 (monarchic names must not leak); same pattern as PER_monarchy	high	yes
+BHU_DRUK_syndicalist		$BHU_syndicalist$	judgement: rule 7 (monarchic names must not leak); same pattern as PER_monarchy	high	yes
+BHU_DRUK_syndicalist_DEF		$BHU_syndicalist_DEF$	judgement: rule 7 (monarchic names must not leak); same pattern as PER_monarchy	high	yes
+BHU_DRUK_radical_socialist		$BHU_radical_socialist$	judgement: rule 7 (monarchic names must not leak); same pattern as PER_monarchy	high	yes
+BHU_DRUK_radical_socialist_DEF		$BHU_radical_socialist_DEF$	judgement: rule 7 (monarchic names must not leak); same pattern as PER_monarchy	high	yes
 NEP	Nepal	Kingdom of Nepal	history	high	no
 NEP_DEF	Nepal	the Kingdom of Nepal	history	high	no
 NEP_totalist		Socialist Republic of Nepal	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
