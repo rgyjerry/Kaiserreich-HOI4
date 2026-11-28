@@ -1,0 +1,541 @@
+# Kaiserreich fork: cosmetic tags that fix shared country-name keys.
+# Decision record: fork/decisions/0005-script-level-names.md
+# Check with: python3 -I fork/tools/check_fork_cosmetics.py
+
+# True when the country carries any cosmetic tag that Kaiserreich itself sets
+# (every literal set_cosmetic_tag outside the fork files; the only templated one is the
+# Chinese [CURRENT_TAG]_KMT). The fork sets its own cosmetic only when this is false.
+# The checker fails when this list no longer matches the Kaiserreich files.
+fork_has_kr_cosmetic_tag = {
+	OR = {
+		has_cosmetic_tag = ACC_ACW
+		has_cosmetic_tag = AFG_PJB_kingdom
+		has_cosmetic_tag = AFG_aryana
+		has_cosmetic_tag = AFG_empire
+		has_cosmetic_tag = AFG_kingdom
+		has_cosmetic_tag = AGJ_government_NPG_cosmetic
+		has_cosmetic_tag = AGJ_government_guangzhou_cosmetic
+		has_cosmetic_tag = AGJ_united_china
+		has_cosmetic_tag = ALB_kingdom
+		has_cosmetic_tag = ANG_colonial
+		has_cosmetic_tag = ANH
+		has_cosmetic_tag = ANQ_government_nanjing
+		has_cosmetic_tag = ANT
+		has_cosmetic_tag = ANT_antilles
+		has_cosmetic_tag = ANT_guyane
+		has_cosmetic_tag = APG_ACW
+		has_cosmetic_tag = APG_compromise_rebels
+		has_cosmetic_tag = ASOS
+		has_cosmetic_tag = AST
+		has_cosmetic_tag = AST_australasia
+		has_cosmetic_tag = AST_australasia_entente
+		has_cosmetic_tag = AST_entente
+		has_cosmetic_tag = ASYD
+		has_cosmetic_tag = ASY_monarchy
+		has_cosmetic_tag = AUS_SGF
+		has_cosmetic_tag = AUS_danubia
+		has_cosmetic_tag = AUS_empire
+		has_cosmetic_tag = AUS_germany
+		has_cosmetic_tag = AUS_united_states
+		has_cosmetic_tag = BAH_REB
+		has_cosmetic_tag = BAT
+		has_cosmetic_tag = BAT_Riga
+		has_cosmetic_tag = BAT_germany
+		has_cosmetic_tag = BAT_rep
+		has_cosmetic_tag = BEL
+		has_cosmetic_tag = BEL_cooperative
+		has_cosmetic_tag = BEL_flanders_wallonia
+		has_cosmetic_tag = BHU_DRUK
+		has_cosmetic_tag = BLR
+		has_cosmetic_tag = BLR_GER
+		has_cosmetic_tag = BLR_KRY
+		has_cosmetic_tag = BLR_LITBEL
+		has_cosmetic_tag = BLR_LITKRY
+		has_cosmetic_tag = BLR_RUS
+		has_cosmetic_tag = BLR_gengov
+		has_cosmetic_tag = BNG_bangladesh
+		has_cosmetic_tag = BOS_habsburg
+		has_cosmetic_tag = BRA
+		has_cosmetic_tag = BRA_empire
+		has_cosmetic_tag = BRM_monarchy
+		has_cosmetic_tag = BUK_RUS
+		has_cosmetic_tag = BUK_turkestan
+		has_cosmetic_tag = BUL_YUG
+		has_cosmetic_tag = BUL_YUG_mon
+		has_cosmetic_tag = BUL_empire
+		has_cosmetic_tag = BUL_rep
+		has_cosmetic_tag = CAM_monarchy
+		has_cosmetic_tag = CAN
+		has_cosmetic_tag = CAN_entente
+		has_cosmetic_tag = CAR_EMR
+		has_cosmetic_tag = CA_united
+		has_cosmetic_tag = CEN_sandino
+		has_cosmetic_tag = CHA_monarchy
+		has_cosmetic_tag = CHI_insurgency
+		has_cosmetic_tag = CHI_pac
+		has_cosmetic_tag = CHI_pac_worker
+		has_cosmetic_tag = CHT
+		has_cosmetic_tag = CHT_state
+		has_cosmetic_tag = CMR
+		has_cosmetic_tag = CMR_GER
+		has_cosmetic_tag = COG_KON
+		has_cosmetic_tag = CRO_illyria
+		has_cosmetic_tag = CRO_illyria_habsburg
+		has_cosmetic_tag = CUB_SYN
+		has_cosmetic_tag = CUR
+		has_cosmetic_tag = CUR_maarten
+		has_cosmetic_tag = CZE_czechoslavakia
+		has_cosmetic_tag = CZE_habsburg
+		has_cosmetic_tag = DEN_statsraad_moderate
+		has_cosmetic_tag = EGY_khedivate
+		has_cosmetic_tag = EGY_kingdom
+		has_cosmetic_tag = EMI_duchy
+		has_cosmetic_tag = EMI_parma
+		has_cosmetic_tag = ENG
+		has_cosmetic_tag = ENG_england
+		has_cosmetic_tag = FER_GU
+		has_cosmetic_tag = FER_RUS_state
+		has_cosmetic_tag = FER_SIB
+		has_cosmetic_tag = FER_army
+		has_cosmetic_tag = FIN_monarchy
+		has_cosmetic_tag = FNG_JAP
+		has_cosmetic_tag = FNG_JAP_united_china
+		has_cosmetic_tag = FNG_government
+		has_cosmetic_tag = FOP_AND
+		has_cosmetic_tag = FOP_AND_subject
+		has_cosmetic_tag = FOP_REP
+		has_cosmetic_tag = FOP_WIN_ARG
+		has_cosmetic_tag = FOP_puppet
+		has_cosmetic_tag = FRA_alternate
+		has_cosmetic_tag = FRA_neosocialist
+		has_cosmetic_tag = FRA_red
+		has_cosmetic_tag = FRA_sorelian
+		has_cosmetic_tag = FRP_military_governorate
+		has_cosmetic_tag = FRP_spa_kingdom
+		has_cosmetic_tag = GAL_habsburg
+		has_cosmetic_tag = GBP
+		has_cosmetic_tag = GBP_england
+		has_cosmetic_tag = GBP_england_military_governorate
+		has_cosmetic_tag = GBP_military_governorate
+		has_cosmetic_tag = GBP_monarchy
+		has_cosmetic_tag = GBP_north_england
+		has_cosmetic_tag = GBP_northumbria
+		has_cosmetic_tag = GBR
+		has_cosmetic_tag = GBR_britain
+		has_cosmetic_tag = GCL
+		has_cosmetic_tag = GEO_TCU
+		has_cosmetic_tag = GEO_kingdom
+		has_cosmetic_tag = GER
+		has_cosmetic_tag = GER_rep
+		has_cosmetic_tag = GER_war
+		has_cosmetic_tag = GHA_ENG
+		has_cosmetic_tag = GNB_colonial
+		has_cosmetic_tag = GOY_REB
+		has_cosmetic_tag = GRE_civil_war
+		has_cosmetic_tag = GRE_civil_war_socialist
+		has_cosmetic_tag = GRE_kingdom
+		has_cosmetic_tag = GRU_al
+		has_cosmetic_tag = GRU_baden
+		has_cosmetic_tag = GRU_brun
+		has_cosmetic_tag = GRU_brunswick
+		has_cosmetic_tag = GRU_empire
+		has_cosmetic_tag = GRU_hansa
+		has_cosmetic_tag = GRU_hesse
+		has_cosmetic_tag = GRU_lux
+		has_cosmetic_tag = GRU_mec
+		has_cosmetic_tag = GRU_nw
+		has_cosmetic_tag = GRU_republic
+		has_cosmetic_tag = GRU_sax
+		has_cosmetic_tag = GRU_socialist
+		has_cosmetic_tag = GRU_thu
+		has_cosmetic_tag = GRU_thur
+		has_cosmetic_tag = GRU_wurt
+		has_cosmetic_tag = GXC_KMT
+		has_cosmetic_tag = GXC_ROC_CPP_cosmetic
+		has_cosmetic_tag = GXC_ROC_CRP_cosmetic
+		has_cosmetic_tag = GXC_ROC_PPP_cosmetic
+		has_cosmetic_tag = GXC_SCPC_KMT
+		has_cosmetic_tag = GXC_SCPC_NPA
+		has_cosmetic_tag = GXC_UPC_warlord_cosmetic
+		has_cosmetic_tag = HAW_kingdom
+		has_cosmetic_tag = HEJ_ARA
+		has_cosmetic_tag = HEJ_personal_union
+		has_cosmetic_tag = HND_civil_war
+		has_cosmetic_tag = HNN_KMT
+		has_cosmetic_tag = HNN_SCPC
+		has_cosmetic_tag = HNN_zhili_monarchy
+		has_cosmetic_tag = HNN_zhili_republic
+		has_cosmetic_tag = HUN_habsburg
+		has_cosmetic_tag = HUN_monarchy
+		has_cosmetic_tag = ICE_DEN
+		has_cosmetic_tag = IFR
+		has_cosmetic_tag = IKH_bijadi
+		has_cosmetic_tag = IKH_bijadi_arabia
+		has_cosmetic_tag = IKH_duwaishi
+		has_cosmetic_tag = IKH_duwaishi_arabia
+		has_cosmetic_tag = IKH_hithlaini_arabia
+		has_cosmetic_tag = IKH_hithlaini_hasa
+		has_cosmetic_tag = IKH_hithlaini_summan
+		has_cosmetic_tag = IKH_nuhairi
+		has_cosmetic_tag = IKH_nuhairi_arabia
+		has_cosmetic_tag = INSULT
+		has_cosmetic_tag = IRE
+		has_cosmetic_tag = IRE_dominion
+		has_cosmetic_tag = IRE_elected_radsocs
+		has_cosmetic_tag = IRE_monarchist
+		has_cosmetic_tag = IRE_monarchist_gael
+		has_cosmetic_tag = IRE_regency
+		has_cosmetic_tag = IRE_regency_gael
+		has_cosmetic_tag = IRE_socialist
+		has_cosmetic_tag = IRE_socialist_starry_plough
+		has_cosmetic_tag = IRQ_federation
+		has_cosmetic_tag = ITA_federation
+		has_cosmetic_tag = ITA_kingdom
+		has_cosmetic_tag = JAP_republic
+		has_cosmetic_tag = JAP_state
+		has_cosmetic_tag = JBS_ARA
+		has_cosmetic_tag = JBS_HEJ
+		has_cosmetic_tag = JBS_subhan
+		has_cosmetic_tag = JBS_subhan_ARA
+		has_cosmetic_tag = KEN_ENG
+		has_cosmetic_tag = KEN_ENT
+		has_cosmetic_tag = KEN_KIK
+		has_cosmetic_tag = KHI_turkestan
+		has_cosmetic_tag = KIV_collapse
+		has_cosmetic_tag = KMT_united_china
+		has_cosmetic_tag = KOR_kingdom
+		has_cosmetic_tag = KTG_kingdom
+		has_cosmetic_tag = KTG_reformist
+		has_cosmetic_tag = KUM_government_yaonan
+		has_cosmetic_tag = KUM_government_zhongying
+		has_cosmetic_tag = KUM_hami
+		has_cosmetic_tag = KUM_kmt
+		has_cosmetic_tag = KUM_uyghur
+		has_cosmetic_tag = KUM_xinjiang
+		has_cosmetic_tag = KUM_zhongying
+		has_cosmetic_tag = KUR_kingdom
+		has_cosmetic_tag = LAT_SOV
+		has_cosmetic_tag = LBA_libya
+		has_cosmetic_tag = LEB_republic
+		has_cosmetic_tag = LEC_china
+		has_cosmetic_tag = LEC_japanese_shanghai_tag
+		has_cosmetic_tag = LEC_shanghai
+		has_cosmetic_tag = LEP_LEP
+		has_cosmetic_tag = LEP_LEP_REP
+		has_cosmetic_tag = LIT_LITBEL
+		has_cosmetic_tag = LIT_LITBEL_monarchy
+		has_cosmetic_tag = LIT_monarchy
+		has_cosmetic_tag = LKT_government_changsha_cosmetic
+		has_cosmetic_tag = LKT_government_guangzhou_cosmetic
+		has_cosmetic_tag = LKT_government_kunming_cosmetic
+		has_cosmetic_tag = LKT_government_nanjing_cosmetic
+		has_cosmetic_tag = LKT_united_china
+		has_cosmetic_tag = LOM_ITA
+		has_cosmetic_tag = LOM_ITA_federation
+		has_cosmetic_tag = LOM_ITA_kingdom
+		has_cosmetic_tag = LOM_duchy
+		has_cosmetic_tag = LOM_kingdom
+		has_cosmetic_tag = LSEP_QIE
+		has_cosmetic_tag = LSEP_REP
+		has_cosmetic_tag = MAC_IMRO
+		has_cosmetic_tag = MAD_kingdom
+		has_cosmetic_tag = MAF
+		has_cosmetic_tag = MAF_SWA
+		has_cosmetic_tag = MAF_free_germany
+		has_cosmetic_tag = MAL_LKMT
+		has_cosmetic_tag = MAL_malaysia
+		has_cosmetic_tag = MDR_DRAV
+		has_cosmetic_tag = MON_sternberg
+		has_cosmetic_tag = MOR_sultanate
+		has_cosmetic_tag = MTN_kingdom
+		has_cosmetic_tag = MZB_colonial
+		has_cosmetic_tag = NEP_asal_hindustan
+		has_cosmetic_tag = NFA_empire
+		has_cosmetic_tag = NFA_kingdom
+		has_cosmetic_tag = NFA_kingdom_mainland
+		has_cosmetic_tag = NFA_mainland
+		has_cosmetic_tag = NFA_state
+		has_cosmetic_tag = NFA_state_mainland
+		has_cosmetic_tag = NGA_BWA
+		has_cosmetic_tag = NGA_ENG
+		has_cosmetic_tag = NMB_ovambo
+		has_cosmetic_tag = NORSOC
+		has_cosmetic_tag = NOR_greater_norway
+		has_cosmetic_tag = NUSCOM
+		has_cosmetic_tag = NZL_entente
+		has_cosmetic_tag = OTT_client
+		has_cosmetic_tag = PAL_suez
+		has_cosmetic_tag = PAP_rome
+		has_cosmetic_tag = PBC
+		has_cosmetic_tag = PER_iran
+		has_cosmetic_tag = PER_iran_monarchy
+		has_cosmetic_tag = PER_monarchy
+		has_cosmetic_tag = PHI_commonwealth_cosmetic
+		has_cosmetic_tag = PHW
+		has_cosmetic_tag = PIR_REB
+		has_cosmetic_tag = PJB_pakistan
+		has_cosmetic_tag = POL_AUS_kingdom
+		has_cosmetic_tag = POL_commonwealth
+		has_cosmetic_tag = POL_gengov
+		has_cosmetic_tag = POL_kingdom
+		has_cosmetic_tag = POL_zapa
+		has_cosmetic_tag = POR_monarchy
+		has_cosmetic_tag = PRE_north_germany
+		has_cosmetic_tag = PRF_civil_war
+		has_cosmetic_tag = PRF_democracy
+		has_cosmetic_tag = PRF_democracy_civil_war
+		has_cosmetic_tag = PRF_empire
+		has_cosmetic_tag = PRU_quechua
+		has_cosmetic_tag = PUE_LARES
+		has_cosmetic_tag = PUE_NAT_DEM
+		has_cosmetic_tag = QIE_government
+		has_cosmetic_tag = QIE_government_manchu
+		has_cosmetic_tag = QIE_government_qing
+		has_cosmetic_tag = RAJ_civil_war
+		has_cosmetic_tag = RAS_ARB
+		has_cosmetic_tag = RKT_government_cosmetic
+		has_cosmetic_tag = RKT_united_china
+		has_cosmetic_tag = ROM_legionary
+		has_cosmetic_tag = RSA_army
+		has_cosmetic_tag = RSA_freerus
+		has_cosmetic_tag = RUS
+		has_cosmetic_tag = RUS_confederation
+		has_cosmetic_tag = RUS_empire
+		has_cosmetic_tag = RUS_maximalist
+		has_cosmetic_tag = RUS_maximalist_union
+		has_cosmetic_tag = RUS_natrep
+		has_cosmetic_tag = RUS_natrep2
+		has_cosmetic_tag = RUS_soc
+		has_cosmetic_tag = RUS_state
+		has_cosmetic_tag = RUS_tsardom
+		has_cosmetic_tag = RUS_tsardom_diterikhs
+		has_cosmetic_tag = RUS_union
+		has_cosmetic_tag = RUS_vst_union
+		has_cosmetic_tag = SAF
+		has_cosmetic_tag = SAF_federation
+		has_cosmetic_tag = SAF_natal
+		has_cosmetic_tag = SAF_republic
+		has_cosmetic_tag = SAF_republic_puppet
+		has_cosmetic_tag = SAF_socialist_civil_war
+		has_cosmetic_tag = SAF_union
+		has_cosmetic_tag = SAF_union_no_brits
+		has_cosmetic_tag = SAR_monarchy
+		has_cosmetic_tag = SAU_ARA
+		has_cosmetic_tag = SAU_JBS
+		has_cosmetic_tag = SER_monarchy
+		has_cosmetic_tag = SER_republic
+		has_cosmetic_tag = SGF
+		has_cosmetic_tag = SHD_LSP
+		has_cosmetic_tag = SHD_REP
+		has_cosmetic_tag = SHD_government_nanjing
+		has_cosmetic_tag = SHX_NCPC
+		has_cosmetic_tag = SHX_NCPC_KMT
+		has_cosmetic_tag = SHX_kmt
+		has_cosmetic_tag = SHX_united_china_feng_flag
+		has_cosmetic_tag = SHX_zhongyuan_gov
+		has_cosmetic_tag = SIA_Parliament
+		has_cosmetic_tag = SIA_REP
+		has_cosmetic_tag = SIA_Royalist
+		has_cosmetic_tag = SIA_default
+		has_cosmetic_tag = SIC_ITA
+		has_cosmetic_tag = SIK_government
+		has_cosmetic_tag = SLO_habsburg
+		has_cosmetic_tag = SLV_habsburg
+		has_cosmetic_tag = SPA_carlists
+		has_cosmetic_tag = SPA_carlists_kingdom
+		has_cosmetic_tag = SPA_kingdom
+		has_cosmetic_tag = SPA_republic
+		has_cosmetic_tag = SPA_socialist
+		has_cosmetic_tag = SPA_socialist_civil_war
+		has_cosmetic_tag = SPA_socialist_iberia_radical_socialist
+		has_cosmetic_tag = SPA_socialist_iberia_syndicalist
+		has_cosmetic_tag = SPA_socialist_radical_socialist
+		has_cosmetic_tag = SPA_socialist_syndicalist
+		has_cosmetic_tag = SPO_REB
+		has_cosmetic_tag = SRD_ITA
+		has_cosmetic_tag = SRD_piedmont
+		has_cosmetic_tag = SRI_italy
+		has_cosmetic_tag = SRI_mussolini_rsi
+		has_cosmetic_tag = SRI_social_republic
+		has_cosmetic_tag = SRI_workers_republic
+		has_cosmetic_tag = SWENOR
+		has_cosmetic_tag = SWI
+		has_cosmetic_tag = SWI_cross
+		has_cosmetic_tag = SWI_shield
+		has_cosmetic_tag = SWI_sunburst
+		has_cosmetic_tag = SWI_tricolour
+		has_cosmetic_tag = SWI_tricolour_gear
+		has_cosmetic_tag = SYR_SSNP
+		has_cosmetic_tag = SYR_kingdom
+		has_cosmetic_tag = SZC_UPC_government_of_national_reconstruction
+		has_cosmetic_tag = SZC_government_chengdu
+		has_cosmetic_tag = SZC_government_chongqing
+		has_cosmetic_tag = SZH_government_guangzhou_cosmetic
+		has_cosmetic_tag = SZH_government_kunming_cosmetic
+		has_cosmetic_tag = SZH_government_nanjing_cosmetic
+		has_cosmetic_tag = SZH_government_nanning_cosmetic
+		has_cosmetic_tag = SZH_united_china
+		has_cosmetic_tag = THI
+		has_cosmetic_tag = THI_REP
+		has_cosmetic_tag = TRK_RUS
+		has_cosmetic_tag = TRK_turkestan
+		has_cosmetic_tag = TRS_habsburg
+		has_cosmetic_tag = TUR
+		has_cosmetic_tag = TUR_ottoman_empire
+		has_cosmetic_tag = TUR_ottoman_federation
+		has_cosmetic_tag = TUR_ottoman_turkey
+		has_cosmetic_tag = TUR_republic
+		has_cosmetic_tag = TUS_monarchy
+		has_cosmetic_tag = TZN_GER
+		has_cosmetic_tag = TZN_fed
+		has_cosmetic_tag = UKR_danylo_hetmanate
+		has_cosmetic_tag = UKR_national_republic
+		has_cosmetic_tag = UKR_republic
+		has_cosmetic_tag = UPC_CDL_government_cosmetic
+		has_cosmetic_tag = UPC_CDL_united_china
+		has_cosmetic_tag = UPC_government_changsha_cosmetic
+		has_cosmetic_tag = UPC_government_cosmetic
+		has_cosmetic_tag = UPC_government_exile_cosmetic
+		has_cosmetic_tag = UPC_government_kunming_cosmetic
+		has_cosmetic_tag = UPC_united_china
+		has_cosmetic_tag = UPC_united_china_five_races
+		has_cosmetic_tag = USA_ACW
+		has_cosmetic_tag = USA_ACW_colourless
+		has_cosmetic_tag = USA_ACW_macarthur
+		has_cosmetic_tag = VIN_DAI
+		has_cosmetic_tag = VIN_VNQDD
+		has_cosmetic_tag = VIN_VNQDD_indochina
+		has_cosmetic_tag = VIN_empire
+		has_cosmetic_tag = VIN_indochina
+		has_cosmetic_tag = VNC_ITA
+		has_cosmetic_tag = WCA
+		has_cosmetic_tag = WCA_ACW
+		has_cosmetic_tag = WCA_iww
+		has_cosmetic_tag = WCA_red
+		has_cosmetic_tag = WCA_united_socialist_states
+		has_cosmetic_tag = WIF_confederation
+		has_cosmetic_tag = WIF_entente
+		has_cosmetic_tag = XSM_government_lanzhou
+		has_cosmetic_tag = XSM_government_yinchuan
+		has_cosmetic_tag = YUG_fed
+		has_cosmetic_tag = YUG_mon
+		has_cosmetic_tag = YUG_rep
+		has_cosmetic_tag = YUN_KMT
+		has_cosmetic_tag = YUN_SCPC_KMT
+		has_cosmetic_tag = YUN_SCPC_UPC
+		has_cosmetic_tag = YUN_cpwdp
+		has_cosmetic_tag = ZAM_ENG
+		has_cosmetic_tag = ZAM_bemba
+		has_cosmetic_tag = ZHL_government_changsha_cosmetic
+		has_cosmetic_tag = ZHL_government_exile_cosmetic
+		has_cosmetic_tag = ZHL_government_guangzhou_cosmetic
+		has_cosmetic_tag = ZHL_government_jinan_cosmetic
+		has_cosmetic_tag = ZHL_government_nanjing_cosmetic
+		has_cosmetic_tag = ZHL_united_china
+		has_cosmetic_tag = ZIM_rhodesia
+		has_cosmetic_tag = ZIM_zambesia
+		has_cosmetic_tag = america
+		has_cosmetic_tag = america_49
+		has_cosmetic_tag = america_49_blue
+		has_cosmetic_tag = america_50
+		has_cosmetic_tag = america_50_blue
+		has_cosmetic_tag = america_51
+		has_cosmetic_tag = america_51_blue
+		has_cosmetic_tag = america_blue
+		has_cosmetic_tag = national_protection_alliance
+		has_cosmetic_tag = on_annex_workaround
+		has_cosmetic_tag = united_china
+		has_cosmetic_tag = united_china_manchu
+		has_cosmetic_tag = united_china_qing
+		has_cosmetic_tag = united_china_yaonan
+		has_cosmetic_tag = united_china_zhongying
+	}
+}
+
+# SWE_fork_republic: no Bernadotte king present (SWE_remove_monarchy, annexation_events.1056.b)
+fork_SWE_fork_republic_state = {
+	NOT = {
+		OR = {
+			has_character = SWE_gustaf_bernadotte
+			has_character = SWE_gustaf_adolf_bernadotte
+			has_character = SWE_gustaf_adolf_bernadotte_jr
+		}
+	}
+}
+
+# DEN_fork_republic: no Glucksborg king present (DEN_remove_monarchy, annexation_events.1052.b)
+fork_DEN_fork_republic_state = {
+	NOT = {
+		OR = {
+			has_character = DEN_christian_af_glucksborg
+			has_character = DEN_frederik_af_glucksborg
+			has_character = DEN_aage_af_glucksborg
+		}
+	}
+}
+
+# NOR_fork_republic: Haakon VII not present (NOR_remove_monarchy, annexation_events.1055.b)
+fork_NOR_fork_republic_state = {
+	NOT = { has_character = NOR_haakon_vii }
+}
+
+# HOL_fork_republic: no Orange-Nassau queen present (HOL_remove_monarchy, annexation_events.1048.a)
+fork_HOL_fork_republic_state = {
+	NOT = {
+		OR = {
+			has_character = HOL_wilhelmina_van_orange_nassau
+			has_character = HOL_juliana_van_orange_nassau
+		}
+	}
+}
+
+# BEL_fork_republic: no Belgian king present (BEL_remove_monarchy; Belgian Republic, belgium_events.44)
+fork_BEL_fork_republic_state = {
+	NOT = {
+		OR = {
+			has_character = BEL_albert_van_belgie
+			has_character = BEL_leopold_van_belgie
+			has_character = BEL_karel_van_vlaanderen
+		}
+	}
+}
+
+# PRE_fork_republic: no monarch leads (annexation_events.1006.b releases a Prussian Republic)
+fork_PRE_fork_republic_state = {
+	is_monarchy = no
+}
+
+# WAL_fork_republic: no monarch leads (Adalbert abdicates, wallonia_events.39)
+fork_WAL_fork_republic_state = {
+	is_monarchy = no
+}
+
+# IRQ_fork_kingdom: a monarch leads (al-Sa'adun, iraq_events.4 and .7)
+fork_IRQ_fork_kingdom_state = {
+	is_monarchy = yes
+}
+
+# SKM_fork_kingdom: a monarch leads (Namgyal, annexation_events.3038 option b)
+fork_SKM_fork_kingdom_state = {
+	is_monarchy = yes
+}
+
+# YEM_fork_kingdom: Free Kingdom proclaimed and a social-conservative or authoritarian government (liberal keys are YEM's own)
+fork_YEM_fork_kingdom_state = {
+	has_completed_focus = YEM_Free_Kingdom
+	OR = {
+		has_government = social_conservative
+		has_government = authoritarian_democrat
+		has_government = paternal_autocrat
+		has_government = national_populist
+	}
+}
+
+# ALB_fork_kingdom: Wied or Kyril leads the principality (annexation_events.1068.b)
+fork_ALB_fork_kingdom_state = {
+	OR = {
+		has_country_leader = { character = ALB_wilhelm_zu_wied }
+		has_country_leader = { character = BUL_kyril_sakskoburggotski }
+	}
+}
+

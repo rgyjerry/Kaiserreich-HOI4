@@ -1,0 +1,309 @@
+# Kaiserreich fork: cosmetic tags that fix shared country-name keys.
+# Decision record: fork/decisions/0005-script-level-names.md
+# Check with: python3 -I fork/tools/check_fork_cosmetics.py
+
+# Dispatcher: called from on_ruling_party_change and on_weekly_<TAG>. ROOT is the country.
+fork_update_name_cosmetic = {
+	if = {
+		limit = { original_tag = SWE }
+		fork_update_name_cosmetic_SWE = yes
+	}
+	else_if = {
+		limit = { original_tag = DEN }
+		fork_update_name_cosmetic_DEN = yes
+	}
+	else_if = {
+		limit = { original_tag = NOR }
+		fork_update_name_cosmetic_NOR = yes
+	}
+	else_if = {
+		limit = { original_tag = HOL }
+		fork_update_name_cosmetic_HOL = yes
+	}
+	else_if = {
+		limit = { original_tag = BEL }
+		fork_update_name_cosmetic_BEL = yes
+	}
+	else_if = {
+		limit = { original_tag = PRE }
+		fork_update_name_cosmetic_PRE = yes
+	}
+	else_if = {
+		limit = { original_tag = WAL }
+		fork_update_name_cosmetic_WAL = yes
+	}
+	else_if = {
+		limit = { original_tag = IRQ }
+		fork_update_name_cosmetic_IRQ = yes
+	}
+	else_if = {
+		limit = { original_tag = SKM }
+		fork_update_name_cosmetic_SKM = yes
+	}
+	else_if = {
+		limit = { original_tag = YEM }
+		fork_update_name_cosmetic_YEM = yes
+	}
+	else_if = {
+		limit = { original_tag = ALB }
+		fork_update_name_cosmetic_ALB = yes
+	}
+}
+
+# Each effect sets the fork cosmetic only when the country has no cosmetic at all and
+# is not socialist, and drops only the fork cosmetic itself; a Kaiserreich cosmetic
+# set later replaces it, and it is never set back while that one is present.
+
+fork_update_name_cosmetic_SWE = {
+	if = {
+		limit = { has_cosmetic_tag = SWE_fork_republic }
+		if = {
+			limit = {
+				OR = {
+					has_socialist_government = yes
+					fork_SWE_fork_republic_state = no
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			has_socialist_government = no
+			fork_SWE_fork_republic_state = yes
+			fork_has_kr_cosmetic_tag = no
+		}
+		set_cosmetic_tag = SWE_fork_republic
+	}
+}
+
+fork_update_name_cosmetic_DEN = {
+	if = {
+		limit = { has_cosmetic_tag = DEN_fork_republic }
+		if = {
+			limit = {
+				OR = {
+					has_socialist_government = yes
+					fork_DEN_fork_republic_state = no
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			has_socialist_government = no
+			fork_DEN_fork_republic_state = yes
+			fork_has_kr_cosmetic_tag = no
+		}
+		set_cosmetic_tag = DEN_fork_republic
+	}
+}
+
+fork_update_name_cosmetic_NOR = {
+	if = {
+		limit = { has_cosmetic_tag = NOR_fork_republic }
+		if = {
+			limit = {
+				OR = {
+					has_socialist_government = yes
+					fork_NOR_fork_republic_state = no
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			has_socialist_government = no
+			fork_NOR_fork_republic_state = yes
+			fork_has_kr_cosmetic_tag = no
+		}
+		set_cosmetic_tag = NOR_fork_republic
+	}
+}
+
+fork_update_name_cosmetic_HOL = {
+	if = {
+		limit = { has_cosmetic_tag = HOL_fork_republic }
+		if = {
+			limit = {
+				OR = {
+					has_socialist_government = yes
+					fork_HOL_fork_republic_state = no
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			has_socialist_government = no
+			fork_HOL_fork_republic_state = yes
+			fork_has_kr_cosmetic_tag = no
+		}
+		set_cosmetic_tag = HOL_fork_republic
+	}
+}
+
+fork_update_name_cosmetic_BEL = {
+	if = {
+		limit = { has_cosmetic_tag = BEL_fork_republic }
+		if = {
+			limit = {
+				OR = {
+					has_socialist_government = yes
+					fork_BEL_fork_republic_state = no
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			has_socialist_government = no
+			fork_BEL_fork_republic_state = yes
+			fork_has_kr_cosmetic_tag = no
+		}
+		set_cosmetic_tag = BEL_fork_republic
+	}
+}
+
+fork_update_name_cosmetic_PRE = {
+	if = {
+		limit = { has_cosmetic_tag = PRE_fork_republic }
+		if = {
+			limit = {
+				OR = {
+					has_socialist_government = yes
+					fork_PRE_fork_republic_state = no
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			has_socialist_government = no
+			fork_PRE_fork_republic_state = yes
+			fork_has_kr_cosmetic_tag = no
+		}
+		set_cosmetic_tag = PRE_fork_republic
+	}
+}
+
+fork_update_name_cosmetic_WAL = {
+	if = {
+		limit = { has_cosmetic_tag = WAL_fork_republic }
+		if = {
+			limit = {
+				OR = {
+					has_socialist_government = yes
+					fork_WAL_fork_republic_state = no
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			has_socialist_government = no
+			fork_WAL_fork_republic_state = yes
+			fork_has_kr_cosmetic_tag = no
+		}
+		set_cosmetic_tag = WAL_fork_republic
+	}
+}
+
+fork_update_name_cosmetic_IRQ = {
+	if = {
+		limit = { has_cosmetic_tag = IRQ_fork_kingdom }
+		if = {
+			limit = {
+				OR = {
+					has_socialist_government = yes
+					fork_IRQ_fork_kingdom_state = no
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			has_socialist_government = no
+			fork_IRQ_fork_kingdom_state = yes
+			fork_has_kr_cosmetic_tag = no
+		}
+		set_cosmetic_tag = IRQ_fork_kingdom
+	}
+}
+
+fork_update_name_cosmetic_SKM = {
+	if = {
+		limit = { has_cosmetic_tag = SKM_fork_kingdom }
+		if = {
+			limit = {
+				OR = {
+					has_socialist_government = yes
+					fork_SKM_fork_kingdom_state = no
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			has_socialist_government = no
+			fork_SKM_fork_kingdom_state = yes
+			fork_has_kr_cosmetic_tag = no
+		}
+		set_cosmetic_tag = SKM_fork_kingdom
+	}
+}
+
+fork_update_name_cosmetic_YEM = {
+	if = {
+		limit = { has_cosmetic_tag = YEM_fork_kingdom }
+		if = {
+			limit = {
+				OR = {
+					has_socialist_government = yes
+					fork_YEM_fork_kingdom_state = no
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			has_socialist_government = no
+			fork_YEM_fork_kingdom_state = yes
+			fork_has_kr_cosmetic_tag = no
+		}
+		set_cosmetic_tag = YEM_fork_kingdom
+	}
+}
+
+fork_update_name_cosmetic_ALB = {
+	if = {
+		limit = { has_cosmetic_tag = ALB_fork_kingdom }
+		if = {
+			limit = {
+				OR = {
+					has_socialist_government = yes
+					fork_ALB_fork_kingdom_state = no
+				}
+			}
+			drop_cosmetic_tag = yes
+		}
+	}
+	else_if = {
+		limit = {
+			has_socialist_government = no
+			fork_ALB_fork_kingdom_state = yes
+			fork_has_kr_cosmetic_tag = no
+		}
+		set_cosmetic_tag = ALB_fork_kingdom
+	}
+}
+

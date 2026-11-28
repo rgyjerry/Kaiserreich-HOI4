@@ -1,0 +1,46 @@
+# Kaiserreich fork: cosmetic tags that fix shared country-name keys.
+# Decision record: fork/decisions/0005-script-level-names.md
+# Check with: python3 -I fork/tools/check_fork_cosmetics.py
+
+# Blocks with the same name in several on_actions files all run.
+on_actions = {
+	on_ruling_party_change = {
+		effect = { fork_update_name_cosmetic = yes }
+	}
+
+	# Weekly, because abdications, releases and annexation choices change the state
+	# without a ruling-party change.
+	on_weekly_SWE = {
+		effect = { fork_update_name_cosmetic = yes }
+	}
+	on_weekly_DEN = {
+		effect = { fork_update_name_cosmetic = yes }
+	}
+	on_weekly_NOR = {
+		effect = { fork_update_name_cosmetic = yes }
+	}
+	on_weekly_HOL = {
+		effect = { fork_update_name_cosmetic = yes }
+	}
+	on_weekly_BEL = {
+		effect = { fork_update_name_cosmetic = yes }
+	}
+	on_weekly_PRE = {
+		effect = { fork_update_name_cosmetic = yes }
+	}
+	on_weekly_WAL = {
+		effect = { fork_update_name_cosmetic = yes }
+	}
+	on_weekly_IRQ = {
+		effect = { fork_update_name_cosmetic = yes }
+	}
+	on_weekly_SKM = {
+		effect = { fork_update_name_cosmetic = yes }
+	}
+	on_weekly_YEM = {
+		effect = { fork_update_name_cosmetic = yes }
+	}
+	on_weekly_ALB = {
+		effect = { fork_update_name_cosmetic = yes }
+	}
+}
