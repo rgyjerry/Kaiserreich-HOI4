@@ -2,6 +2,11 @@
 
 One entry per session, newest first.
 
+## 2026-11-28 — In-game check of group C
+
+- The user started one new game on `country-names-scripts` and ran it to 1 February 1936 without saving. `error.log` had nothing from the fork, and `game.log` used the fork's names; details in `fork/backlog.md`, "In-game tests".
+- Merged `country-names-scripts` into `master` and pushed.
+
 ## 2026-11-28 — Script-level names (group C)
 
 - Branch `country-names-scripts` from `master`.

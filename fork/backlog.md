@@ -23,7 +23,12 @@ Still open:
 
 On 2026-11-28 the user played with the branch and reported no problems; which of the checks below that covered was not recorded.
 
-1. **Override precedence.** Does `localisation/replace/` override KR's own keys, not only vanilla ones? Start a game and check Sweden ("Kingdom of Sweden"), Yunnan ("Yunnan Provincial Government") and Mittelafrika ("German Central Africa") on the map and in the diplomacy screen.
+Second test, 2026-11-28, branch `country-names-scripts`: a new game run to 1 February 1936, read through `logs/`.
+- `error.log` (12 lines) has nothing from the fork; its only entries are Kaiserreich's own deprecated `on_ruling_party_change_immediate` and the usual "GetOccupationLaw" notices.
+- `setup.log` shows the fork's on_actions file loaded with its `on_weekly_<TAG>` blocks.
+- `game.log` names countries with fork names (e.g. "Federated Protectorates of Africa", "Government-General of Further India and the South Seas", "Kingdom of the Netherlands", "Kingdom of Denmark", "MinGan Provisional Government"). So check 1 is confirmed, and the start-state part of check 7.
+
+1. **Override precedence** (confirmed 2026-11-28). Does `localisation/replace/` override KR's own keys, not only vanilla ones? Start a game and check Sweden ("Kingdom of Sweden"), Yunnan ("Yunnan Provincial Government") and Mittelafrika ("German Central Africa") on the map and in the diplomacy screen.
 2. **Cosmetic fallback.** For a cosmetic with no keys, does the engine fall back to the owner tag's names (the assumption behind the `$TAG_*$` keys)? Check Portugal at start (`POR_monarchy`, "Kingdom of Portugal") and Persia (`PER_monarchy`, "Sublime State of Persia").
 3. **Swiss flag cosmetics** (`SWI_cross`, `SWI_shield`, `SWI_sunburst`, `SWI_tricolour`, `SWI_tricolour_gear`): the name still reads "Swiss Confederation" after a flag change.
 4. **Subject mode.** A Chinese warlord as a subject shows "<Region> Provincial Government".
