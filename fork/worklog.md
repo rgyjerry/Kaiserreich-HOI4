@@ -2,6 +2,15 @@
 
 One entry per session, newest first.
 
+## 2026-11-28 — Script-level names (group C)
+
+- Branch `country-names-scripts` from `master`.
+- Decision 0005: eleven fork cosmetics, set by new `zz_fork_` script files for SWE, DEN, NOR, HOL, BEL, PRE, WAL (republics) and IRQ, SKM, YEM, ALB (monarchies). Safety rules: a fork cosmetic is set only when the country has no cosmetic and is not socialist, and only the fork's own cosmetic is ever dropped. Flags were copied (123 files).
+- Localisation: 424 keys (382 new), including the localisation-only group C fixes. Some group C cases were left, with reasons in the decision record. The backlog's script-level table was rewritten; `YEM_kingdom` does not exist.
+- New tool `fork/tools/check_fork_cosmetics.py`: 0 problems. The audit has 0 override problems; names without a form word went from 115 to 95.
+- Not tested in game. The assumptions to confirm are in decision 0005 and in-game test 7 of the backlog.
+- Commits: `29431161` (scripts and flags), `f1816bca` (localisation), `6bd12ab3` (checker), `4714bcda` (records), and the commit that adds this entry.
+
 ## 2026-11-28 — Backlog: socialist gaps, open names, German colonies
 
 - Branch `backlog-names` from `master`.
