@@ -1,6 +1,6 @@
 # 0001 — Full official country names
 
-**Status:** accepted and implemented on branch `country-full-names` (2026-11-28). In-game tests pending (`fork/backlog.md`).
+**Status:** accepted and implemented on branch `country-full-names` (2026-11-28). Tested in game by the user on 2026-11-28 with no problems found. The socialist form in rule 4 was changed by `0002-socialist-name-form.md`.
 
 ## Context
 

@@ -18,7 +18,7 @@ Living rules for country names shown on the map and in text. Decision record: `f
 4. **Scheme where the mod gives no lore:**
    - democratic ideologies: "Republic of X";
    - authoritarian ideologies: "X State";
-   - socialist ideologies: "X Socialist Republic", or the mod's existing socialist pattern for that country;
+   - socialist ideologies: "Socialist Republic of X", where X is the place name, not an adjective ("Socialist Republic of the Congo", not "Congolese Socialist Republic"), or the mod's existing socialist name for that country (see `fork/decisions/0002-socialist-name-form.md`);
    - polities with a traditional ruler: "Kingdom/Sultanate/Emirate of X";
    - colonies: their historical official colonial name.
 5. **Chinese warlords:** "<Region> Provincial Government", with the base key and every ideology key set to the same string, because subject (governorate) mode may show the base key. Distinct regimes inside a warlord tag keep their own name.

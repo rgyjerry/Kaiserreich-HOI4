@@ -278,12 +278,12 @@ VNC	Venice	Serene Republic of Venice	mod: VNC - Venice l_english.yml:8	high	no
 LIL	Walloon Flanders	Protectorate of Walloon Flanders	mod: 01 Western Europe l_english.yml:16	high	no
 PAP_rome	Rome	Kingdom of Rome	judgement	medium	no
 PAP_rome_DEF	Rome	the Kingdom of Rome	judgement	medium	no
-PAP_rome_totalist		Roman Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-PAP_rome_totalist_DEF		the Roman Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-PAP_rome_syndicalist		Roman Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-PAP_rome_syndicalist_DEF		the Roman Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-PAP_rome_radical_socialist		Roman Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-PAP_rome_radical_socialist_DEF		the Roman Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+PAP_rome_totalist		Socialist Republic of Rome	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+PAP_rome_totalist_DEF		the Socialist Republic of Rome	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+PAP_rome_syndicalist		Socialist Republic of Rome	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+PAP_rome_syndicalist_DEF		the Socialist Republic of Rome	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+PAP_rome_radical_socialist		Socialist Republic of Rome	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+PAP_rome_radical_socialist_DEF		the Socialist Republic of Rome	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 EMI	Modena	Duchy of Modena and Parma	judgement	medium	no
 EMI_DEF	Modena	the Duchy of Modena and Parma	judgement	medium	no
 EMI_parma	Parma	Duchy of Parma	history	high	no
@@ -298,18 +298,18 @@ EPR	East Prussia	Free State of East Prussia	history: Free State of Prussia patte
 EPR_DEF	East Prussia	the Free State of East Prussia	history: Free State of Prussia pattern	low	no
 SRI	Socialist Italy	Socialist Republic of Italy	mod: SRI_totalist (SRI - Socialist Republic of Italy l_english.yml:10)	high	no
 SRI_DEF	Socialist Italy	the Socialist Republic of Italy	mod: SRI_totalist (SRI - Socialist Republic of Italy l_english.yml:10)	high	no
-VNC_ITA_totalist		Italian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-VNC_ITA_totalist_DEF		the Italian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-VNC_ITA_syndicalist		Italian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-VNC_ITA_syndicalist_DEF		the Italian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-VNC_ITA_radical_socialist		Italian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-VNC_ITA_radical_socialist_DEF		the Italian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-LOM_ITA_totalist		Italian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-LOM_ITA_totalist_DEF		the Italian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-LOM_ITA_syndicalist		Italian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-LOM_ITA_syndicalist_DEF		the Italian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-LOM_ITA_radical_socialist		Italian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-LOM_ITA_radical_socialist_DEF		the Italian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+VNC_ITA_totalist		Socialist Republic of Italy	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+VNC_ITA_totalist_DEF		the Socialist Republic of Italy	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+VNC_ITA_syndicalist		Socialist Republic of Italy	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+VNC_ITA_syndicalist_DEF		the Socialist Republic of Italy	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+VNC_ITA_radical_socialist		Socialist Republic of Italy	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+VNC_ITA_radical_socialist_DEF		the Socialist Republic of Italy	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+LOM_ITA_totalist		Socialist Republic of Italy	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+LOM_ITA_totalist_DEF		the Socialist Republic of Italy	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+LOM_ITA_syndicalist		Socialist Republic of Italy	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+LOM_ITA_syndicalist_DEF		the Socialist Republic of Italy	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+LOM_ITA_radical_socialist		Socialist Republic of Italy	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+LOM_ITA_radical_socialist_DEF		the Socialist Republic of Italy	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 ENG	Britain	Republic of Britain	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 ENG_DEF	Britain	the Republic of Britain	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 ENG_authoritarian_democrat		British State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
@@ -350,12 +350,12 @@ GLC_paternal_autocrat		Galician State	judgement: naming scheme (fork/conventions
 GLC_paternal_autocrat_DEF		the Galician State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GLC_national_populist		Galician State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GLC_national_populist_DEF		the Galician State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GLC_totalist		Galician Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GLC_totalist_DEF		the Galician Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GLC_syndicalist		Galician Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GLC_syndicalist_DEF		the Galician Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GLC_radical_socialist		Galician Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GLC_radical_socialist_DEF		the Galician Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GLC_totalist		Socialist Republic of Galicia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GLC_totalist_DEF		the Socialist Republic of Galicia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GLC_syndicalist		Socialist Republic of Galicia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GLC_syndicalist_DEF		the Socialist Republic of Galicia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GLC_radical_socialist		Socialist Republic of Galicia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GLC_radical_socialist_DEF		the Socialist Republic of Galicia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 MLT	Malta	Republic of Malta	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 MLT_DEF	Malta	the Republic of Malta	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 MLT_authoritarian_democrat		Maltese State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
@@ -364,12 +364,12 @@ MLT_paternal_autocrat		Maltese State	judgement: naming scheme (fork/conventions/
 MLT_paternal_autocrat_DEF		the Maltese State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 MLT_national_populist		Maltese State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 MLT_national_populist_DEF		the Maltese State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MLT_totalist		Maltese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MLT_totalist_DEF		the Maltese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MLT_syndicalist		Maltese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MLT_syndicalist_DEF		the Maltese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MLT_radical_socialist		Maltese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MLT_radical_socialist_DEF		the Maltese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MLT_totalist		Socialist Republic of Malta	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MLT_totalist_DEF		the Socialist Republic of Malta	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MLT_syndicalist		Socialist Republic of Malta	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MLT_syndicalist_DEF		the Socialist Republic of Malta	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MLT_radical_socialist		Socialist Republic of Malta	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MLT_radical_socialist_DEF		the Socialist Republic of Malta	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GBP	Great Britain	Republic of Great Britain	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 GBP_DEF	Great Britain	the Republic of Great Britain	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 GBP_authoritarian_democrat		British State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
@@ -378,12 +378,12 @@ GBP_paternal_autocrat		British State	judgement: naming scheme (fork/conventions/
 GBP_paternal_autocrat_DEF		the British State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GBP_national_populist		British State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GBP_national_populist_DEF		the British State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_totalist		British Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_totalist_DEF		the British Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_syndicalist		British Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_syndicalist_DEF		the British Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_radical_socialist		British Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_radical_socialist_DEF		the British Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_totalist		Socialist Republic of Great Britain	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_totalist_DEF		the Socialist Republic of Great Britain	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_syndicalist		Socialist Republic of Great Britain	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_syndicalist_DEF		the Socialist Republic of Great Britain	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_radical_socialist		Socialist Republic of Great Britain	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_radical_socialist_DEF		the Socialist Republic of Great Britain	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GBP_england	England	Republic of England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 GBP_england_DEF	England	the Republic of England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 GBP_england_authoritarian_democrat		English State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
@@ -392,12 +392,12 @@ GBP_england_paternal_autocrat		English State	judgement: naming scheme (fork/conv
 GBP_england_paternal_autocrat_DEF		the English State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GBP_england_national_populist		English State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GBP_england_national_populist_DEF		the English State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_england_totalist		English Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_england_totalist_DEF		the English Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_england_syndicalist		English Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_england_syndicalist_DEF		the English Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_england_radical_socialist		English Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_england_radical_socialist_DEF		the English Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_england_totalist		Socialist Republic of England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_england_totalist_DEF		the Socialist Republic of England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_england_syndicalist		Socialist Republic of England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_england_syndicalist_DEF		the Socialist Republic of England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_england_radical_socialist		Socialist Republic of England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_england_radical_socialist_DEF		the Socialist Republic of England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GBP_northumbria	Northumbria	Republic of Northumbria	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 GBP_northumbria_DEF	Northumbria	the Republic of Northumbria	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 GBP_northumbria_authoritarian_democrat		Northumbrian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
@@ -406,12 +406,12 @@ GBP_northumbria_paternal_autocrat		Northumbrian State	judgement: naming scheme (
 GBP_northumbria_paternal_autocrat_DEF		the Northumbrian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GBP_northumbria_national_populist		Northumbrian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GBP_northumbria_national_populist_DEF		the Northumbrian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_northumbria_totalist		Northumbrian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_northumbria_totalist_DEF		the Northumbrian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_northumbria_syndicalist		Northumbrian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_northumbria_syndicalist_DEF		the Northumbrian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_northumbria_radical_socialist		Northumbrian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_northumbria_radical_socialist_DEF		the Northumbrian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_northumbria_totalist		Socialist Republic of Northumbria	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_northumbria_totalist_DEF		the Socialist Republic of Northumbria	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_northumbria_syndicalist		Socialist Republic of Northumbria	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_northumbria_syndicalist_DEF		the Socialist Republic of Northumbria	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_northumbria_radical_socialist		Socialist Republic of Northumbria	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_northumbria_radical_socialist_DEF		the Socialist Republic of Northumbria	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GBP_north_england	North England	Republic of North England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 GBP_north_england_DEF	North England	the Republic of North England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 GBP_north_england_authoritarian_democrat		North English State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
@@ -420,12 +420,12 @@ GBP_north_england_paternal_autocrat		North English State	judgement: naming schem
 GBP_north_england_paternal_autocrat_DEF		the North English State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GBP_north_england_national_populist		North English State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GBP_north_england_national_populist_DEF		the North English State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_north_england_totalist		North English Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_north_england_totalist_DEF		the North English Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_north_england_syndicalist		North English Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_north_england_syndicalist_DEF		the North English Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_north_england_radical_socialist		North English Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GBP_north_england_radical_socialist_DEF		the North English Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_north_england_totalist		Socialist Republic of North England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_north_england_totalist_DEF		the Socialist Republic of North England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_north_england_syndicalist		Socialist Republic of North England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_north_england_syndicalist_DEF		the Socialist Republic of North England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_north_england_radical_socialist		Socialist Republic of North England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GBP_north_england_radical_socialist_DEF		the Socialist Republic of North England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 SPA_socialist_civil_war	Spanish Workers' Front	Spanish Workers' Republic	judgement	low	no
 SPA_socialist_civil_war_DEF	the Spanish Workers' Front	the Spanish Workers' Republic	judgement	low	no
 BEL_flanders_wallonia	Flanders-Wallonia	Kingdom of Flanders-Wallonia	judgement	medium	no
@@ -446,12 +446,12 @@ CZE_habsburg	Bohemia	Kingdom of Bohemia	history	high	no
 CZE_habsburg_DEF	Bohemia	the Kingdom of Bohemia	history	high	no
 CZE_czechoslavakia	Czechoslovakia	Czechoslovak Republic	history	high	no
 CZE_czechoslavakia_DEF	Czechoslovakia	the Czechoslovak Republic	history	high	no
-CZE_czechoslavakia_totalist		Czechoslovak Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-CZE_czechoslavakia_totalist_DEF		the Czechoslovak Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-CZE_czechoslavakia_syndicalist		Czechoslovak Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-CZE_czechoslavakia_syndicalist_DEF		the Czechoslovak Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-CZE_czechoslavakia_radical_socialist		Czechoslovak Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-CZE_czechoslavakia_radical_socialist_DEF		the Czechoslovak Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+CZE_czechoslavakia_totalist		Socialist Republic of Czechoslovakia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+CZE_czechoslavakia_totalist_DEF		the Socialist Republic of Czechoslovakia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+CZE_czechoslavakia_syndicalist		Socialist Republic of Czechoslovakia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+CZE_czechoslavakia_syndicalist_DEF		the Socialist Republic of Czechoslovakia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+CZE_czechoslavakia_radical_socialist		Socialist Republic of Czechoslovakia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+CZE_czechoslavakia_radical_socialist_DEF		the Socialist Republic of Czechoslovakia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
 HUN_habsburg		Kingdom of Hungary	history	high	yes
 HUN_habsburg_DEF		the Kingdom of Hungary	history	high	yes
 HUN_monarchy		Kingdom of Hungary	history	high	yes
@@ -661,12 +661,12 @@ SWI_tricolour_gear_paternal_autocrat		$SWI_paternal_autocrat$	fallback: equals t
 SWI_tricolour_gear_paternal_autocrat_DEF		$SWI_paternal_autocrat_DEF$	fallback: equals the name the game currently falls back to	high	yes
 SWI_tricolour_gear_national_populist		$SWI_national_populist$	fallback: equals the name the game currently falls back to	high	yes
 SWI_tricolour_gear_national_populist_DEF		$SWI_national_populist_DEF$	fallback: equals the name the game currently falls back to	high	yes
-GER_totalist	German Empire	German Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
-GER_totalist_DEF	the German Empire	the German Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
-GER_syndicalist	German Empire	German Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
-GER_syndicalist_DEF	the German Empire	the German Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
-GER_radical_socialist	German Empire	German Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
-GER_radical_socialist_DEF	the German Empire	the German Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
+GER_totalist	German Empire	Socialist Republic of Germany	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
+GER_totalist_DEF	the German Empire	the Socialist Republic of Germany	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
+GER_syndicalist	German Empire	Socialist Republic of Germany	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
+GER_syndicalist_DEF	the German Empire	the Socialist Republic of Germany	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
+GER_radical_socialist	German Empire	Socialist Republic of Germany	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
+GER_radical_socialist_DEF	the German Empire	the Socialist Republic of Germany	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
 GER_war		$GER$	fallback: equals the name the game currently falls back to	high	yes
 GER_war_DEF		$GER_DEF$	fallback: equals the name the game currently falls back to	high	yes
 GER_war_ADJ		$GER_ADJ$	fallback: equals the name the game currently falls back to	high	yes
@@ -1392,24 +1392,24 @@ ANG_paternal_autocrat		Angolan State	judgement: naming scheme (fork/conventions/
 ANG_paternal_autocrat_DEF		the Angolan State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 ANG_national_populist		Angolan State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 ANG_national_populist_DEF		the Angolan State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-ANG_totalist		Angolan Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-ANG_totalist_DEF		the Angolan Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-ANG_syndicalist		Angolan Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-ANG_syndicalist_DEF		the Angolan Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-ANG_radical_socialist		Angolan Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-ANG_radical_socialist_DEF		the Angolan Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+ANG_totalist		Socialist Republic of Angola	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+ANG_totalist_DEF		the Socialist Republic of Angola	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+ANG_syndicalist		Socialist Republic of Angola	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+ANG_syndicalist_DEF		the Socialist Republic of Angola	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+ANG_radical_socialist		Socialist Republic of Angola	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+ANG_radical_socialist_DEF		the Socialist Republic of Angola	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 BOT	Bechuanaland	Republic of Bechuanaland	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 BOT_DEF	Bechuanaland	the Republic of Bechuanaland	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 BOT_authoritarian_democrat		Bechuana State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 BOT_authoritarian_democrat_DEF		the Bechuana State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 BOT_national_populist		Bechuana State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 BOT_national_populist_DEF		the Bechuana State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-BOT_totalist		Bechuana Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-BOT_totalist_DEF		the Bechuana Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-BOT_syndicalist		Bechuana Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-BOT_syndicalist_DEF		the Bechuana Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-BOT_radical_socialist		Bechuana Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-BOT_radical_socialist_DEF		the Bechuana Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+BOT_totalist		Socialist Republic of Bechuanaland	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+BOT_totalist_DEF		the Socialist Republic of Bechuanaland	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+BOT_syndicalist		Socialist Republic of Bechuanaland	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+BOT_syndicalist_DEF		the Socialist Republic of Bechuanaland	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+BOT_radical_socialist		Socialist Republic of Bechuanaland	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+BOT_radical_socialist_DEF		the Socialist Republic of Bechuanaland	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 BRD	Urundi	Republic of Urundi	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 BRD_DEF	Urundi	the Republic of Urundi	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 BRD_paternal_autocrat		Kingdom of Urundi	history	medium	yes
@@ -1442,24 +1442,24 @@ CMR_paternal_autocrat		Cameroonian State	judgement: naming scheme (fork/conventi
 CMR_paternal_autocrat_DEF		the Cameroonian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 CMR_national_populist		Cameroonian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 CMR_national_populist_DEF		the Cameroonian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-CMR_totalist		Cameroonian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-CMR_totalist_DEF		the Cameroonian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-CMR_syndicalist		Cameroonian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-CMR_syndicalist_DEF		the Cameroonian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-CMR_radical_socialist		Cameroonian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-CMR_radical_socialist_DEF		the Cameroonian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+CMR_totalist		Socialist Republic of Cameroon	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+CMR_totalist_DEF		the Socialist Republic of Cameroon	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+CMR_syndicalist		Socialist Republic of Cameroon	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+CMR_syndicalist_DEF		the Socialist Republic of Cameroon	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+CMR_radical_socialist		Socialist Republic of Cameroon	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+CMR_radical_socialist_DEF		the Socialist Republic of Cameroon	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 IVO	Ivory Coast	Republic of the Ivory Coast	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 IVO_DEF	the Ivory Coast	the Republic of the Ivory Coast	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 IVO_authoritarian_democrat		Ivorian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 IVO_authoritarian_democrat_DEF		the Ivorian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 IVO_national_populist		Ivorian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 IVO_national_populist_DEF		the Ivorian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-IVO_totalist		Ivorian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-IVO_totalist_DEF		the Ivorian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-IVO_syndicalist		Ivorian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-IVO_syndicalist_DEF		the Ivorian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-IVO_radical_socialist		Ivorian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-IVO_radical_socialist_DEF		the Ivorian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+IVO_totalist		Socialist Republic of the Ivory Coast	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+IVO_totalist_DEF		the Socialist Republic of the Ivory Coast	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+IVO_syndicalist		Socialist Republic of the Ivory Coast	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+IVO_syndicalist_DEF		the Socialist Republic of the Ivory Coast	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+IVO_radical_socialist		Socialist Republic of the Ivory Coast	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+IVO_radical_socialist_DEF		the Socialist Republic of the Ivory Coast	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 COG	Congo	Republic of the Congo	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 COG_DEF	the Congo	the Republic of the Congo	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 COG_authoritarian_democrat		Congolese State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
@@ -1468,12 +1468,12 @@ COG_paternal_autocrat		Congolese State	judgement: naming scheme (fork/convention
 COG_paternal_autocrat_DEF		the Congolese State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 COG_national_populist		Congolese State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 COG_national_populist_DEF		the Congolese State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-COG_totalist		Congolese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-COG_totalist_DEF		the Congolese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-COG_syndicalist		Congolese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-COG_syndicalist_DEF		the Congolese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-COG_radical_socialist		Congolese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-COG_radical_socialist_DEF		the Congolese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+COG_totalist		Socialist Republic of the Congo	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+COG_totalist_DEF		the Socialist Republic of the Congo	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+COG_syndicalist		Socialist Republic of the Congo	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+COG_syndicalist_DEF		the Socialist Republic of the Congo	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+COG_radical_socialist		Socialist Republic of the Congo	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+COG_radical_socialist_DEF		the Socialist Republic of the Congo	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 DAH	Dahomey	Republic of Dahomey	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 DAH_DEF	Dahomey	the Republic of Dahomey	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 DAH_authoritarian_democrat		Dahomeyan State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
@@ -1488,12 +1488,12 @@ EQG_authoritarian_democrat		Equatoguinean State	judgement: naming scheme (fork/c
 EQG_authoritarian_democrat_DEF		the Equatoguinean State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 EQG_national_populist		Equatoguinean State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 EQG_national_populist_DEF		the Equatoguinean State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-EQG_totalist		Equatoguinean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-EQG_totalist_DEF		the Equatoguinean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-EQG_syndicalist		Equatoguinean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-EQG_syndicalist_DEF		the Equatoguinean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-EQG_radical_socialist		Equatoguinean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-EQG_radical_socialist_DEF		the Equatoguinean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+EQG_totalist		Socialist Republic of Equatorial Guinea	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+EQG_totalist_DEF		the Socialist Republic of Equatorial Guinea	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+EQG_syndicalist		Socialist Republic of Equatorial Guinea	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+EQG_syndicalist_DEF		the Socialist Republic of Equatorial Guinea	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+EQG_radical_socialist		Socialist Republic of Equatorial Guinea	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+EQG_radical_socialist_DEF		the Socialist Republic of Equatorial Guinea	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 ERI	Eritrea	State of Eritrea	judgement	low	no
 ERI_DEF	Eritrea	the State of Eritrea	judgement	low	no
 GAB	Gabon	Gabonese Republic	history	medium	no
@@ -1510,12 +1510,12 @@ GNB_paternal_autocrat		Bissau-Guinean State	judgement: naming scheme (fork/conve
 GNB_paternal_autocrat_DEF		the Bissau-Guinean State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GNB_national_populist		Bissau-Guinean State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 GNB_national_populist_DEF		the Bissau-Guinean State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GNB_totalist		Bissau-Guinean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GNB_totalist_DEF		the Bissau-Guinean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GNB_syndicalist		Bissau-Guinean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GNB_syndicalist_DEF		the Bissau-Guinean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GNB_radical_socialist		Bissau-Guinean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-GNB_radical_socialist_DEF		the Bissau-Guinean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GNB_totalist		Socialist Republic of Guinea-Bissau	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GNB_totalist_DEF		the Socialist Republic of Guinea-Bissau	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GNB_syndicalist		Socialist Republic of Guinea-Bissau	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GNB_syndicalist_DEF		the Socialist Republic of Guinea-Bissau	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GNB_radical_socialist		Socialist Republic of Guinea-Bissau	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+GNB_radical_socialist_DEF		the Socialist Republic of Guinea-Bissau	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 KEN	Kenya	Republic of Kenya	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 KEN_DEF	Kenya	the Republic of Kenya	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 KEN_authoritarian_democrat		Kenyan State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
@@ -1524,12 +1524,12 @@ KEN_paternal_autocrat		Kenyan State	judgement: naming scheme (fork/conventions/n
 KEN_paternal_autocrat_DEF		the Kenyan State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 KEN_national_populist		Kenyan State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 KEN_national_populist_DEF		the Kenyan State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-KEN_totalist		Kenyan Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-KEN_totalist_DEF		the Kenyan Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-KEN_syndicalist		Kenyan Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-KEN_syndicalist_DEF		the Kenyan Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-KEN_radical_socialist		Kenyan Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-KEN_radical_socialist_DEF		the Kenyan Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+KEN_totalist		Socialist Republic of Kenya	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+KEN_totalist_DEF		the Socialist Republic of Kenya	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+KEN_syndicalist		Socialist Republic of Kenya	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+KEN_syndicalist_DEF		the Socialist Republic of Kenya	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+KEN_radical_socialist		Socialist Republic of Kenya	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+KEN_radical_socialist_DEF		the Socialist Republic of Kenya	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 KIV	Kivu	Republic of Kivu	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 KIV_DEF	Kivu	the Republic of Kivu	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 KIV_authoritarian_democrat		Kivu State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
@@ -1538,12 +1538,12 @@ KIV_paternal_autocrat		Kivu State	judgement: naming scheme (fork/conventions/nam
 KIV_paternal_autocrat_DEF		the Kivu State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 KIV_national_populist		Kivu State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 KIV_national_populist_DEF		the Kivu State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-KIV_totalist		Kivu Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-KIV_totalist_DEF		the Kivu Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-KIV_syndicalist		Kivu Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-KIV_syndicalist_DEF		the Kivu Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-KIV_radical_socialist		Kivu Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-KIV_radical_socialist_DEF		the Kivu Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+KIV_totalist		Socialist Republic of Kivu	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+KIV_totalist_DEF		the Socialist Republic of Kivu	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+KIV_syndicalist		Socialist Republic of Kivu	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+KIV_syndicalist_DEF		the Socialist Republic of Kivu	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+KIV_radical_socialist		Socialist Republic of Kivu	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+KIV_radical_socialist_DEF		the Socialist Republic of Kivu	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 KTG	Katanga	State of Katanga	history	medium	no
 KTG_DEF	Katanga	the State of Katanga	history	medium	no
 MAD	Madagascar	Republic of Madagascar	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
@@ -1554,12 +1554,12 @@ MAD_paternal_autocrat		Malagasy State	judgement: naming scheme (fork/conventions
 MAD_paternal_autocrat_DEF		the Malagasy State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 MAD_national_populist		Malagasy State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 MAD_national_populist_DEF		the Malagasy State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MAD_totalist		Malagasy Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MAD_totalist_DEF		the Malagasy Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MAD_syndicalist		Malagasy Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MAD_syndicalist_DEF		the Malagasy Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MAD_radical_socialist		Malagasy Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MAD_radical_socialist_DEF		the Malagasy Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MAD_totalist		Socialist Republic of Madagascar	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MAD_totalist_DEF		the Socialist Republic of Madagascar	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MAD_syndicalist		Socialist Republic of Madagascar	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MAD_syndicalist_DEF		the Socialist Republic of Madagascar	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MAD_radical_socialist		Socialist Republic of Madagascar	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MAD_radical_socialist_DEF		the Socialist Republic of Madagascar	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 MLI	Mali	Republic of Mali	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 MLI_DEF	Mali	the Republic of Mali	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 MLI_authoritarian_democrat		Malian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
@@ -1580,12 +1580,12 @@ MZB_paternal_autocrat		Mozambican State	judgement: naming scheme (fork/conventio
 MZB_paternal_autocrat_DEF		the Mozambican State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 MZB_national_populist		Mozambican State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 MZB_national_populist_DEF		the Mozambican State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MZB_totalist		Mozambican Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MZB_totalist_DEF		the Mozambican Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MZB_syndicalist		Mozambican Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MZB_syndicalist_DEF		the Mozambican Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MZB_radical_socialist		Mozambican Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MZB_radical_socialist_DEF		the Mozambican Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MZB_totalist		Socialist Republic of Mozambique	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MZB_totalist_DEF		the Socialist Republic of Mozambique	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MZB_syndicalist		Socialist Republic of Mozambique	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MZB_syndicalist_DEF		the Socialist Republic of Mozambique	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MZB_radical_socialist		Socialist Republic of Mozambique	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MZB_radical_socialist_DEF		the Socialist Republic of Mozambique	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 NGA	Nigeria	Federation of Nigeria	history	medium	no
 NGA_DEF	Nigeria	the Federation of Nigeria	history	medium	no
 RWA	Ruanda	Republic of Ruanda	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
@@ -1600,24 +1600,24 @@ SEN_authoritarian_democrat		Senegambian State	judgement: naming scheme (fork/con
 SEN_authoritarian_democrat_DEF		the Senegambian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 SEN_paternal_autocrat		Senegambian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 SEN_paternal_autocrat_DEF		the Senegambian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SEN_totalist		Senegambian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SEN_totalist_DEF		the Senegambian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SEN_syndicalist		Senegambian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SEN_syndicalist_DEF		the Senegambian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SEN_radical_socialist		Senegambian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SEN_radical_socialist_DEF		the Senegambian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SEN_totalist		Socialist Republic of Senegambia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SEN_totalist_DEF		the Socialist Republic of Senegambia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SEN_syndicalist		Socialist Republic of Senegambia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SEN_syndicalist_DEF		the Socialist Republic of Senegambia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SEN_radical_socialist		Socialist Republic of Senegambia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SEN_radical_socialist_DEF		the Socialist Republic of Senegambia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 SIE	Sierra Leone	Republic of Sierra Leone	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 SIE_DEF	Sierra Leone	the Republic of Sierra Leone	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 SIE_authoritarian_democrat		Sierra Leonean State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 SIE_authoritarian_democrat_DEF		the Sierra Leonean State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 SIE_national_populist		Sierra Leonean State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 SIE_national_populist_DEF		the Sierra Leonean State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SIE_totalist		Sierra Leonean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SIE_totalist_DEF		the Sierra Leonean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SIE_syndicalist		Sierra Leonean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SIE_syndicalist_DEF		the Sierra Leonean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SIE_radical_socialist		Sierra Leonean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SIE_radical_socialist_DEF		the Sierra Leonean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SIE_totalist		Socialist Republic of Sierra Leone	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SIE_totalist_DEF		the Socialist Republic of Sierra Leone	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SIE_syndicalist		Socialist Republic of Sierra Leone	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SIE_syndicalist_DEF		the Socialist Republic of Sierra Leone	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SIE_radical_socialist		Socialist Republic of Sierra Leone	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SIE_radical_socialist_DEF		the Socialist Republic of Sierra Leone	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 SUD	Sudan	Republic of the Sudan	judgement	low	no
 SUD_DEF	the Sudan	the Republic of the Sudan	judgement	low	no
 TKE	Tshuapa Clique	Republic of Tshuapa	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
@@ -1636,12 +1636,12 @@ ZAM_paternal_autocrat		Zambesian State	judgement: naming scheme (fork/convention
 ZAM_paternal_autocrat_DEF		the Zambesian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 ZAM_national_populist		Zambesian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 ZAM_national_populist_DEF		the Zambesian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-ZAM_totalist		Zambesian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-ZAM_totalist_DEF		the Zambesian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-ZAM_syndicalist		Zambesian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-ZAM_syndicalist_DEF		the Zambesian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-ZAM_radical_socialist		Zambesian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-ZAM_radical_socialist_DEF		the Zambesian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+ZAM_totalist		Socialist Republic of Zambesia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+ZAM_totalist_DEF		the Socialist Republic of Zambesia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+ZAM_syndicalist		Socialist Republic of Zambesia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+ZAM_syndicalist_DEF		the Socialist Republic of Zambesia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+ZAM_radical_socialist		Socialist Republic of Zambesia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+ZAM_radical_socialist_DEF		the Socialist Republic of Zambesia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 ZIM	Zimbabwe	Republic of Zimbabwe	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 ZIM_DEF	Zimbabwe	the Republic of Zimbabwe	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 ZIM_authoritarian_democrat		Zimbabwean State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
@@ -1680,12 +1680,12 @@ KIV_collapse	Kivu Regime	Kivu State	judgement: naming scheme (fork/conventions/n
 KIV_collapse_DEF	the Kivu Regime	the Kivu State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 NEP	Nepal	Kingdom of Nepal	history	high	no
 NEP_DEF	Nepal	the Kingdom of Nepal	history	high	no
-NEP_totalist		Nepalese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-NEP_totalist_DEF		the Nepalese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-NEP_syndicalist		Nepalese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-NEP_syndicalist_DEF		the Nepalese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-NEP_radical_socialist		Nepalese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-NEP_radical_socialist_DEF		the Nepalese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+NEP_totalist		Socialist Republic of Nepal	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+NEP_totalist_DEF		the Socialist Republic of Nepal	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+NEP_syndicalist		Socialist Republic of Nepal	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+NEP_syndicalist_DEF		the Socialist Republic of Nepal	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+NEP_radical_socialist		Socialist Republic of Nepal	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+NEP_radical_socialist_DEF		the Socialist Republic of Nepal	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
 BNG	Bengal	Free State of Bengal	mod: BNG - Bengal l_english.yml:22	high	no
 BNG_totalist		Workers' Republic of Bengal	mod: BNG - Bengal l_english.yml:23	high	yes
 BNG_syndicalist		Workers' Republic of Bengal	mod: BNG - Bengal l_english.yml:24	high	yes
@@ -2401,36 +2401,36 @@ VOL_paternal_autocrat		Upper Volta	unchanged: colony and independent state share
 VOL_paternal_autocrat_DEF		Upper Volta	unchanged: colony and independent state share this key	high	yes
 MLW_paternal_autocrat		Nyasaland	unchanged: colony and independent state share this key	high	yes
 MLW_paternal_autocrat_DEF		Nyasaland	unchanged: colony and independent state share this key	high	yes
-SIC_totalist		Sicilian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-SIC_totalist_DEF		the Sicilian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-SIC_syndicalist		Sicilian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-SIC_syndicalist_DEF		the Sicilian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-SIC_radical_socialist		Sicilian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-SIC_radical_socialist_DEF		the Sicilian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-SRD_totalist		Sardinian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-SRD_totalist_DEF		the Sardinian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-SRD_syndicalist		Sardinian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-SRD_syndicalist_DEF		the Sardinian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-SRD_radical_socialist		Sardinian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-SRD_radical_socialist_DEF		the Sardinian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-EMI_totalist		Modenese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-EMI_totalist_DEF		the Modenese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-EMI_syndicalist		Modenese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-EMI_syndicalist_DEF		the Modenese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-EMI_radical_socialist		Modenese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-EMI_radical_socialist_DEF		the Modenese Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
-SAU_totalist		Arabian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SAU_totalist_DEF		the Arabian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SAU_syndicalist		Arabian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SAU_syndicalist_DEF		the Arabian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SAU_radical_socialist		Arabian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-SAU_radical_socialist_DEF		the Arabian Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MYS_totalist		Mysorean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MYS_totalist_DEF	Mysore	the Mysorean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
-MYS_syndicalist		Mysorean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MYS_syndicalist_DEF	Mysore	the Mysorean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
-MYS_radical_socialist		Mysorean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
-MYS_radical_socialist_DEF	Mysore	the Mysorean Socialist Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
+SIC_totalist		Socialist Republic of Sicily	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+SIC_totalist_DEF		the Socialist Republic of Sicily	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+SIC_syndicalist		Socialist Republic of Sicily	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+SIC_syndicalist_DEF		the Socialist Republic of Sicily	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+SIC_radical_socialist		Socialist Republic of Sicily	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+SIC_radical_socialist_DEF		the Socialist Republic of Sicily	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+SRD_totalist		Socialist Republic of Sardinia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+SRD_totalist_DEF		the Socialist Republic of Sardinia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+SRD_syndicalist		Socialist Republic of Sardinia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+SRD_syndicalist_DEF		the Socialist Republic of Sardinia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+SRD_radical_socialist		Socialist Republic of Sardinia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+SRD_radical_socialist_DEF		the Socialist Republic of Sardinia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+EMI_totalist		Socialist Republic of Modena	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+EMI_totalist_DEF		the Socialist Republic of Modena	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+EMI_syndicalist		Socialist Republic of Modena	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+EMI_syndicalist_DEF		the Socialist Republic of Modena	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+EMI_radical_socialist		Socialist Republic of Modena	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+EMI_radical_socialist_DEF		the Socialist Republic of Modena	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+SAU_totalist		Socialist Republic of Arabia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SAU_totalist_DEF		the Socialist Republic of Arabia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SAU_syndicalist		Socialist Republic of Arabia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SAU_syndicalist_DEF		the Socialist Republic of Arabia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SAU_radical_socialist		Socialist Republic of Arabia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+SAU_radical_socialist_DEF		the Socialist Republic of Arabia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MYS_totalist		Socialist Republic of Mysore	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MYS_totalist_DEF	Mysore	the Socialist Republic of Mysore	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
+MYS_syndicalist		Socialist Republic of Mysore	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MYS_syndicalist_DEF	Mysore	the Socialist Republic of Mysore	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
+MYS_radical_socialist		Socialist Republic of Mysore	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
+MYS_radical_socialist_DEF	Mysore	the Socialist Republic of Mysore	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 FOP_puppet_totalist		$FOP_totalist$	fallback: equals the name the game currently falls back to	high	yes
 FOP_puppet_totalist_DEF		$FOP_totalist_DEF$	fallback: equals the name the game currently falls back to	high	yes
 FOP_puppet_syndicalist		$FOP_syndicalist$	fallback: equals the name the game currently falls back to	high	yes
