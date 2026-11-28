@@ -27,12 +27,12 @@ IDEOLOGIES = ["totalist", "syndicalist", "radical_socialist", "social_democrat",
 FORM_WORDS = re.compile(
     r"\b(Republic|Kingdom|Kingdoms|Empire|State|States|Federation|Confederation|Confederacy|Union|"
     r"Commonwealth|Dominion|Sultanate|Emirate|Khanate|Tsardom|Duchy|Principality|Imamate|Caliphate|"
-    r"Protectorate|Colony|Territory|Mandate|Government|Council|Commune|Communes|Administration|"
+    r"Protectorate|Protectorates|Colony|Territory|Territories|Realm|Mandate|Government|Council|Commune|Communes|Administration|"
     r"Settlement|League|Raj|Directorate|Regency|Junta|Syndicates|Phodrang|Free City|"
     r"Kampuchea|Jamahiriya|Mutasarrifate|Beylik|Hetmanate|Assembly|Congress|Authority|Legation|"
     r"Concession|Provinces|Province|Prefecture|Khedivate|Generalgouvernement|Zone|Circle)\b")
 # Deliberate names without a form word (historical colonial names); reported separately.
-ACCEPTED = {"German Central Africa", "German South West Africa", "German East Africa", "Portuguese Angola",
+ACCEPTED = {"German South West Africa", "German East Africa", "Portuguese Angola",
             "Portuguese Mozambique", "Portuguese Guinea", "Northern Rhodesia", "Southern Rhodesia",
             "British West Africa", "Democratic Kampuchea"}
 LINE = re.compile(r'^\s*([A-Za-z0-9_.\-]+):\d*\s*"(.*)"\s*(#.*)?$')
