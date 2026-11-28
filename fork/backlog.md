@@ -49,6 +49,5 @@ On 2026-11-28 the user played with the branch and reported no problems; which of
 ## Unresolved questions
 
 - Names the research left as open decisions, unchanged for now: ANT, JAM, TRI, CUR_maarten, CEY, MDR ("Tamilakam"), TRV socialist ("Kerala"), NEP_asal_hindustan, POL_commonwealth, GEA, DEI, QIE_government ("Beijing Government"), CHI_insurgency, FER_army, FER_SIB, FER_GU, KDR, MNT base, SYR_SSNP, LEB socialist, HEJ syndicalist, TRU, ALG national populist ("Dzayir"), LBA socialist, PAL, BLR_GER, GOY_REB, APG_compromise_rebels, SPA_carlists, SPA_socialist base ("Iberia"), NFA_state for liberal ideologies, SIC_ITA, HUN base, IKH, UPC_united_china, GRU circle cosmetics, KUM_zhongying.
-- Optional socialist names for renamed republics (CHL, CUB, HAI, GUA, COS, ARG, …): currently they show "Republic of X".
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`.
 - The audit lists 197 name keys that still lack a government-form word; most are the cases above, descriptors kept on purpose, or minor cosmetics (run `python3 -I fork/tools/audit_country_names.py --short`).

@@ -41,7 +41,7 @@ These go beyond a literal reading of the approved list; each can be reversed by 
 7. **Territory names skipped.** "Territory of Hawaii" and "Territory of Puerto Rico" for the paternal-autocrat government were not added: both tags can hold that government while independent (Hawaii starts with it).
 8. **Colony-versus-independent tags** (BOT, IVO, EQG, SIE, UGA, VOL, MLW) keep their current short name for `paternal_autocrat`, which the colonial administration shares, while the other ideologies get the scheme names.
 9. **Monarchic names do not leak to socialist governments.** Where a monarchic base or cosmetic had no socialist keys, socialist keys were added: references to the owner tag's socialist names for cosmetics, and scheme names for SIC, SRD, EMI, SAU, MYS, NEP and `PAP_rome`.
-10. **Socialist gaps on renamed republics** (e.g. CHL, CUB, HAI, GUA, COS, ARG) were left to the new base "Republic of X"; no socialist names were invented for them.
+10. **Socialist gaps on renamed republics** (e.g. CHL, CUB, HAI, GUA, COS, ARG) were left to the new base "Republic of X"; no socialist names were invented for them. Reversed by decision 0003.
 11. **Galicia–Lodomeria.** Only `GAL_habsburg` becomes a kingdom; the non-Habsburg keys stay, because that state may be a republic.
 12. **`OTT_client`** stays without keys: both Oman and Sudan use it, so no single fallback fits.
 13. **`SAF_socialist_civil_war`** becomes "Provisional Revolutionary Government", which fits both the revolt and the state after victory.

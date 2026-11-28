@@ -3,6 +3,12 @@ BRA	Brazil	United States of Brazil	history: official name 1891-1937	high	no
 BRA_DEF	Brazil	the United States of Brazil	history: official name 1891-1937	high	no
 CHL	Chile	Republic of Chile	history	high	no
 CHL_DEF	Chile	the Republic of Chile	history	high	no
+CHL_totalist		Socialist Republic of Chile	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CHL_totalist_DEF		the Socialist Republic of Chile	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CHL_syndicalist		Socialist Republic of Chile	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CHL_syndicalist_DEF		the Socialist Republic of Chile	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CHL_radical_socialist		Socialist Republic of Chile	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CHL_radical_socialist_DEF		the Socialist Republic of Chile	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 COL	Colombia	Republic of Colombia	history	high	no
 COL_DEF	Colombia	the Republic of Colombia	history	high	no
 COL_radical_socialist		Colombian Socialist Republic	mod: COL_totalist (COL - Colombia l_english.yml:13)	high	yes
@@ -21,12 +27,36 @@ PAN	Panama	Republic of Panama	history	high	no
 PAN_DEF	Panama	the Republic of Panama	history	high	no
 CUB	Cuba	Republic of Cuba	history	high	no
 CUB_DEF	Cuba	the Republic of Cuba	history	high	no
+CUB_totalist		Socialist Republic of Cuba	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CUB_totalist_DEF		the Socialist Republic of Cuba	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CUB_syndicalist		Socialist Republic of Cuba	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CUB_syndicalist_DEF		the Socialist Republic of Cuba	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CUB_radical_socialist		Socialist Republic of Cuba	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CUB_radical_socialist_DEF		the Socialist Republic of Cuba	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 HAI	Haiti	Republic of Haiti	history	high	no
 HAI_DEF	Haiti	the Republic of Haiti	history	high	no
+HAI_totalist		Socialist Republic of Haiti	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+HAI_totalist_DEF		the Socialist Republic of Haiti	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+HAI_syndicalist		Socialist Republic of Haiti	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+HAI_syndicalist_DEF		the Socialist Republic of Haiti	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+HAI_radical_socialist		Socialist Republic of Haiti	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+HAI_radical_socialist_DEF		the Socialist Republic of Haiti	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 COS	Costa Rica	Republic of Costa Rica	history	high	no
 COS_DEF	Costa Rica	the Republic of Costa Rica	history	high	no
+COS_totalist		Socialist Republic of Costa Rica	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+COS_totalist_DEF		the Socialist Republic of Costa Rica	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+COS_syndicalist		Socialist Republic of Costa Rica	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+COS_syndicalist_DEF		the Socialist Republic of Costa Rica	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+COS_radical_socialist		Socialist Republic of Costa Rica	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+COS_radical_socialist_DEF		the Socialist Republic of Costa Rica	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 GUA	Guatemala	Republic of Guatemala	history	high	no
 GUA_DEF	Guatemala	the Republic of Guatemala	history	high	no
+GUA_totalist		Socialist Republic of Guatemala	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GUA_totalist_DEF		the Socialist Republic of Guatemala	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GUA_syndicalist		Socialist Republic of Guatemala	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GUA_syndicalist_DEF		the Socialist Republic of Guatemala	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GUA_radical_socialist		Socialist Republic of Guatemala	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GUA_radical_socialist_DEF		the Socialist Republic of Guatemala	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 PAR	Paraguay	Republic of Paraguay	history	high	no
 PAR_DEF	Paraguay	the Republic of Paraguay	history	high	no
 LIB	Liberia	Republic of Liberia	history	high	no
@@ -34,10 +64,24 @@ LIB_DEF	Liberia	the Republic of Liberia	history	high	no
 LIB_radical_socialist		Socialist Republic of Liberia	mod: LIB_totalist (LIB - Liberia l_english.yml:31)	high	yes
 LIB_radical_socialist_DEF		the Socialist Republic of Liberia	mod: LIB_totalist (LIB - Liberia l_english.yml:31)	high	yes
 MEX	Mexico	United Mexican States	mod: MEX - Mexico l_english.yml:8	high	no
+MEX_totalist		Socialist Republic of Mexico	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+MEX_totalist_DEF		the Socialist Republic of Mexico	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+MEX_syndicalist		Socialist Republic of Mexico	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+MEX_syndicalist_DEF		the Socialist Republic of Mexico	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+MEX_radical_socialist		Socialist Republic of Mexico	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+MEX_radical_socialist_DEF		the Socialist Republic of Mexico	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 ARG	Argentina	Argentine Republic	history	high	no
 ARG_DEF	Argentina	the Argentine Republic	history	high	no
+ARG_totalist		Socialist Republic of Argentina	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ARG_totalist_DEF		the Socialist Republic of Argentina	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ARG_syndicalist		Socialist Republic of Argentina	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ARG_syndicalist_DEF		the Socialist Republic of Argentina	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ARG_radical_socialist		Socialist Republic of Argentina	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ARG_radical_socialist_DEF		the Socialist Republic of Argentina	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 URG	Uruguay	Oriental Republic of Uruguay	history	high	no
 URG_DEF	Uruguay	the Oriental Republic of Uruguay	history	high	no
+URG_radical_socialist		$URG_syndicalist$	judgement: same as the tag's syndicalist name	high	yes
+URG_radical_socialist_DEF		$URG_syndicalist_DEF$	judgement: same as the tag's syndicalist name	high	yes
 NIC	Nicaragua	Republic of Nicaragua	history	high	no
 NIC_DEF	Nicaragua	the Republic of Nicaragua	history	high	no
 NIC_totalist		Socialist Republic of Nicaragua	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
@@ -58,6 +102,12 @@ PUE_NAT_DEM		Republic of Puerto Rico	judgement	medium	yes
 PUE_NAT_DEM_DEF		the Republic of Puerto Rico	judgement	medium	yes
 YUC	Yucatan	Republic of Yucatán	history: Republic of Yucatán 1841-1848	high	no
 YUC_DEF	Yucatan	the Republic of Yucatán	history: Republic of Yucatán 1841-1848	high	no
+YUC_totalist		Socialist Republic of Yucatán	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+YUC_totalist_DEF		the Socialist Republic of Yucatán	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+YUC_syndicalist		Socialist Republic of Yucatán	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+YUC_syndicalist_DEF		the Socialist Republic of Yucatán	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+YUC_radical_socialist		Socialist Republic of Yucatán	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+YUC_radical_socialist_DEF		the Socialist Republic of Yucatán	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 GCL	Gran Colombia	Republic of Gran Colombia	judgement	low	no
 GCL_DEF	Gran Colombia	the Republic of Gran Colombia	judgement	low	no
 ELS	El Salvador	Republic of El Salvador	history	high	no
@@ -74,19 +124,49 @@ SPO_REB	São Paulo	Republic of São Paulo	judgement	medium	no
 SPO_REB_DEF	São Paulo	the Republic of São Paulo	judgement	medium	no
 BAH	Bahia	Republic of Bahia	judgement	medium	no
 BAH_DEF	Bahia	the Republic of Bahia	judgement	medium	no
+BAH_totalist		Socialist Republic of Bahia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+BAH_totalist_DEF		the Socialist Republic of Bahia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+BAH_syndicalist		Socialist Republic of Bahia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+BAH_syndicalist_DEF		the Socialist Republic of Bahia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+BAH_radical_socialist		Socialist Republic of Bahia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+BAH_radical_socialist_DEF		the Socialist Republic of Bahia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 BAH_REB		Republic of Bahia	judgement	medium	yes
 BAH_REB_DEF		the Republic of Bahia	judgement	medium	yes
 AMA	Amazonas	Republic of Amazonas	judgement	medium	no
 AMA_DEF	Amazonas	the Republic of Amazonas	judgement	medium	no
 GOY	Goyaz	Republic of Goyaz	judgement	medium	no
 GOY_DEF	Goyaz	the Republic of Goyaz	judgement	medium	no
+GOY_totalist		Socialist Republic of Goyaz	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GOY_totalist_DEF		the Socialist Republic of Goyaz	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GOY_syndicalist		Socialist Republic of Goyaz	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GOY_syndicalist_DEF		the Socialist Republic of Goyaz	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GOY_radical_socialist		Socialist Republic of Goyaz	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GOY_radical_socialist_DEF		the Socialist Republic of Goyaz	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 VCR	Vera Cruz	Republic of Vera Cruz	judgement	medium	no
 VCR_DEF	Vera Cruz	the Republic of Vera Cruz	judgement	medium	no
+VCR_totalist		Socialist Republic of Vera Cruz	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+VCR_totalist_DEF		the Socialist Republic of Vera Cruz	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+VCR_syndicalist		Socialist Republic of Vera Cruz	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+VCR_syndicalist_DEF		the Socialist Republic of Vera Cruz	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+VCR_radical_socialist		Socialist Republic of Vera Cruz	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+VCR_radical_socialist_DEF		the Socialist Republic of Vera Cruz	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 GYA	Guyana	Republic of Guyana	judgement	medium	no
 GYA_DEF	Guyana	the Republic of Guyana	judgement	medium	no
+GYA_totalist		Socialist Republic of Guyana	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GYA_totalist_DEF		the Socialist Republic of Guyana	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GYA_syndicalist		Socialist Republic of Guyana	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GYA_syndicalist_DEF		the Socialist Republic of Guyana	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GYA_radical_socialist		Socialist Republic of Guyana	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GYA_radical_socialist_DEF		the Socialist Republic of Guyana	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 GYA_ADJ	Guyanan	Guyanese	typo fix	high	no
 SUR	Suriname	Republic of Suriname	judgement	medium	no
 SUR_DEF	Suriname	the Republic of Suriname	judgement	medium	no
+SUR_totalist		Socialist Republic of Suriname	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+SUR_totalist_DEF		the Socialist Republic of Suriname	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+SUR_syndicalist		Socialist Republic of Suriname	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+SUR_syndicalist_DEF		the Socialist Republic of Suriname	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+SUR_radical_socialist		Socialist Republic of Suriname	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+SUR_radical_socialist_DEF		the Socialist Republic of Suriname	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 TRI_ADJ	Trinidad and Tobago	Trinidadian	typo fix	high	no
 QUE_ADJ	Québecois	Québécois	typo fix	high	no
 QUE	Québec	Republic of Québec	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
@@ -139,6 +219,12 @@ CEN_sandino_national_populist		$CEN_national_populist$	fallback: equals the name
 CEN_sandino_national_populist_DEF		$CEN_national_populist_DEF$	fallback: equals the name the game currently falls back to	high	yes
 CUR	Curaçao	Federation of Curaçao and the Antilles	mod: CUR_DEF (03 Caribbean l_english.yml:5)	medium	no
 CUR_DEF	Curaçao and the Antilles	the Federation of Curaçao and the Antilles	mod: CUR_DEF (03 Caribbean l_english.yml:5)	medium	no
+CUR_totalist		Socialist Republic of Curaçao and the Antilles	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CUR_totalist_DEF		the Socialist Republic of Curaçao and the Antilles	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CUR_syndicalist		Socialist Republic of Curaçao and the Antilles	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CUR_syndicalist_DEF		the Socialist Republic of Curaçao and the Antilles	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CUR_radical_socialist		Socialist Republic of Curaçao and the Antilles	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CUR_radical_socialist_DEF		the Socialist Republic of Curaçao and the Antilles	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 FOP	Argentina	Argentine Republic	history	high	no
 FOP_DEF	Argentina	the Argentine Republic	history	high	no
 FOP_REP		Argentine Republic	mod: FOP_REP_radical_socialist_DEF (FOP - Patagonia l_english.yml:1594)	high	yes
@@ -213,6 +299,12 @@ SPA_republic_national_populist_DEF		$SPA_national_populist_DEF$	fallback: equals
 NFA	French Exiles	French Republic	mod: NFA_social_democrat (NFA - NatFrance l_english.yml:3134)	high	no
 NFA_DEF	the French Exiles	the French Republic	mod: NFA_social_democrat (NFA - NatFrance l_english.yml:3134)	high	no
 FRP	France	Fourth French Republic	mod: FRP - Puppet France l_english.yml:33	high	no
+FRP_totalist		Socialist Republic of France	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+FRP_totalist_DEF		the Socialist Republic of France	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+FRP_syndicalist		Socialist Republic of France	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+FRP_syndicalist_DEF		the Socialist Republic of France	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+FRP_radical_socialist		Socialist Republic of France	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+FRP_radical_socialist_DEF		the Socialist Republic of France	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 FRP_military_governorate		German Military Administration in France	mod: orphan FRP_governorate_paternal_autocrat_DEF	high	yes
 FRP_military_governorate_DEF		the German Military Administration in France	mod: orphan FRP_governorate_paternal_autocrat_DEF	high	yes
 FRP_military_governorate_ADJ		French	mod: orphan FRP_governorate_paternal_autocrat_DEF	high	yes
@@ -275,6 +367,12 @@ TUS_monarchy_paternal_autocrat_DEF	the Duchy of Tuscany	the Grand Duchy of Tusca
 TUS_monarchy_national_populist	Duchy of Tuscany	Grand Duchy of Tuscany	history	high	no
 TUS_monarchy_national_populist_DEF	the Duchy of Tuscany	the Grand Duchy of Tuscany	history	high	no
 VNC	Venice	Serene Republic of Venice	mod: VNC - Venice l_english.yml:8	high	no
+VNC_totalist		Socialist Republic of Venice	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+VNC_totalist_DEF		the Socialist Republic of Venice	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+VNC_syndicalist		Socialist Republic of Venice	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+VNC_syndicalist_DEF		the Socialist Republic of Venice	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+VNC_radical_socialist		Socialist Republic of Venice	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+VNC_radical_socialist_DEF		the Socialist Republic of Venice	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 LIL	Walloon Flanders	Protectorate of Walloon Flanders	mod: 01 Western Europe l_english.yml:16	high	no
 PAP_rome	Rome	Kingdom of Rome	judgement	medium	no
 PAP_rome_DEF	Rome	the Kingdom of Rome	judgement	medium	no
@@ -442,6 +540,12 @@ AUS	Austria	Republic of Austria	history	medium	no
 AUS_DEF	Austria	the Republic of Austria	history	medium	no
 CZE	Czechia	Czech Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 CZE_DEF	Czechia	the Czech Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
+CZE_totalist		Socialist Republic of Czechia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CZE_totalist_DEF		the Socialist Republic of Czechia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CZE_syndicalist		Socialist Republic of Czechia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CZE_syndicalist_DEF		the Socialist Republic of Czechia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CZE_radical_socialist		Socialist Republic of Czechia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CZE_radical_socialist_DEF		the Socialist Republic of Czechia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 CZE_habsburg	Bohemia	Kingdom of Bohemia	history	high	no
 CZE_habsburg_DEF	Bohemia	the Kingdom of Bohemia	history	high	no
 CZE_czechoslavakia	Czechoslovakia	Czechoslovak Republic	history	high	no
@@ -989,6 +1093,12 @@ MNT_syndicalist	Montenegrin Socialist Republic	Socialist Republic of Montenegro	
 MNT_radical_socialist	Montenegrin Socialist Republic	Socialist Republic of Montenegro	mod: MNT - Montenegro l_english.yml:13	high	no
 MAC	Macedonia	Republic of Macedonia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 MAC_DEF	Macedonia	the Republic of Macedonia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
+MAC_totalist		Socialist Republic of Macedonia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+MAC_totalist_DEF		the Socialist Republic of Macedonia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+MAC_syndicalist		Socialist Republic of Macedonia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+MAC_syndicalist_DEF		the Socialist Republic of Macedonia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+MAC_radical_socialist		Socialist Republic of Macedonia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+MAC_radical_socialist_DEF		the Socialist Republic of Macedonia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 TRS	Transylvania	Republic of Transylvania	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 TRS_DEF	Transylvania	the Republic of Transylvania	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 RUS_totalist	Russian Socialist Republic	Russian Socialist Federative Republic	mod: RUS - Russia l_english.yml:9522	high	no
@@ -1054,6 +1164,12 @@ AZR	Azerbaijan	Azerbaijan Democratic Republic	history	high	no
 AZR_DEF	Azerbaijan	the Azerbaijan Democratic Republic	history	high	no
 GEO	Georgia	Democratic Republic of Georgia	history	high	no
 GEO_DEF	Georgia	the Democratic Republic of Georgia	history	high	no
+GEO_totalist		Socialist Republic of Georgia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GEO_totalist_DEF		the Socialist Republic of Georgia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GEO_syndicalist		Socialist Republic of Georgia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GEO_syndicalist_DEF		the Socialist Republic of Georgia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GEO_radical_socialist		Socialist Republic of Georgia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+GEO_radical_socialist_DEF		the Socialist Republic of Georgia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 MNR	Mountain Republic	Mountainous Republic of the Northern Caucasus	history	high	no
 MNR_DEF	the Mountain Republic	the Mountainous Republic of the Northern Caucasus	history	high	no
 TUR_ottoman_empire_totalist		$TUR_totalist$	mod: TUR socialist keys	high	yes
@@ -1099,12 +1215,30 @@ TUR_republic_national_populist		$TUR_national_populist$	fallback: equals the nam
 TUR_republic_national_populist_DEF		$TUR_national_populist_DEF$	fallback: equals the name the game currently falls back to	high	yes
 CYP	Cyprus	Republic of Cyprus	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 CYP_DEF	Cyprus	the Republic of Cyprus	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
+CYP_totalist		Socialist Republic of Cyprus	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CYP_totalist_DEF		the Socialist Republic of Cyprus	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CYP_syndicalist		Socialist Republic of Cyprus	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CYP_syndicalist_DEF		the Socialist Republic of Cyprus	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CYP_radical_socialist		Socialist Republic of Cyprus	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CYP_radical_socialist_DEF		the Socialist Republic of Cyprus	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 KUR	Kurdistan	Republic of Kurdistan	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 KUR_DEF	Kurdistan	the Republic of Kurdistan	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
+KUR_totalist		Socialist Republic of Kurdistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KUR_totalist_DEF		the Socialist Republic of Kurdistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KUR_syndicalist		Socialist Republic of Kurdistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KUR_syndicalist_DEF		the Socialist Republic of Kurdistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KUR_radical_socialist		Socialist Republic of Kurdistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KUR_radical_socialist_DEF		the Socialist Republic of Kurdistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 KUR_kingdom		Kingdom of Kurdistan	history	high	yes
 KUR_kingdom_DEF		the Kingdom of Kurdistan	history	high	yes
 ASY	Assyria	Assyrian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 ASY_DEF	Assyria	the Assyrian State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
+ASY_totalist		Socialist Republic of Assyria	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ASY_totalist_DEF		the Socialist Republic of Assyria	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ASY_syndicalist		Socialist Republic of Assyria	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ASY_syndicalist_DEF		the Socialist Republic of Assyria	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ASY_radical_socialist		Socialist Republic of Assyria	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ASY_radical_socialist_DEF		the Socialist Republic of Assyria	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 ASYD		Protectorate of Assyria	judgement	medium	yes
 ASYD_DEF		the Protectorate of Assyria	judgement	medium	yes
 ASOS		$SER$	fallback: equals the name the game currently falls back to	high	yes
@@ -1310,6 +1444,12 @@ SOM_national_populist		Somali Republic	judgement	low	yes
 SOM_national_populist_DEF		the Somali Republic	judgement	low	yes
 NGR	Niger	Republic of Niger	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
 NGR_DEF	Niger	the Republic of Niger	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
+NGR_totalist		Socialist Republic of Niger	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+NGR_totalist_DEF		the Socialist Republic of Niger	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+NGR_syndicalist		Socialist Republic of Niger	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+NGR_syndicalist_DEF		the Socialist Republic of Niger	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+NGR_radical_socialist		Socialist Republic of Niger	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+NGR_radical_socialist_DEF		the Socialist Republic of Niger	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 MAD_kingdom	Kingdom of Imerina	Kingdom of Madagascar	history	high	no
 MAD_kingdom_DEF	the Kingdom of Imerina	the Kingdom of Madagascar	history	high	no
 HAU_national_populist_ADJ	Sokot	Sokoto	typo fix	high	no
@@ -1412,6 +1552,12 @@ BOT_radical_socialist		Socialist Republic of Bechuanaland	judgement: naming sche
 BOT_radical_socialist_DEF		the Socialist Republic of Bechuanaland	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 BRD	Urundi	Republic of Urundi	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 BRD_DEF	Urundi	the Republic of Urundi	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
+BRD_totalist		Socialist Republic of Urundi	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+BRD_totalist_DEF		the Socialist Republic of Urundi	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+BRD_syndicalist		Socialist Republic of Urundi	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+BRD_syndicalist_DEF		the Socialist Republic of Urundi	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+BRD_radical_socialist		Socialist Republic of Urundi	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+BRD_radical_socialist_DEF		the Socialist Republic of Urundi	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 BRD_paternal_autocrat		Kingdom of Urundi	history	medium	yes
 BRD_paternal_autocrat_DEF		the Kingdom of Urundi	history	medium	yes
 BRD_social_conservative		Kingdom of Urundi	history	medium	yes
@@ -1546,6 +1692,12 @@ KIV_radical_socialist		Socialist Republic of Kivu	judgement: naming scheme (fork
 KIV_radical_socialist_DEF		the Socialist Republic of Kivu	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 KTG	Katanga	State of Katanga	history	medium	no
 KTG_DEF	Katanga	the State of Katanga	history	medium	no
+KTG_totalist		Socialist Republic of Katanga	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KTG_totalist_DEF		the Socialist Republic of Katanga	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KTG_syndicalist		Socialist Republic of Katanga	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KTG_syndicalist_DEF		the Socialist Republic of Katanga	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KTG_radical_socialist		Socialist Republic of Katanga	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KTG_radical_socialist_DEF		the Socialist Republic of Katanga	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 MAD	Madagascar	Republic of Madagascar	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 MAD_DEF	Madagascar	the Republic of Madagascar	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 MAD_authoritarian_democrat		Malagasy State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
@@ -1572,6 +1724,12 @@ MLW	Nyasaland	Republic of Nyasaland	judgement: naming scheme (fork/conventions/n
 MLW_DEF	Nyasaland	the Republic of Nyasaland	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 MRT	Mauritania	Islamic Republic of Mauritania	judgement	low	no
 MRT_DEF	Mauritania	the Islamic Republic of Mauritania	judgement	low	no
+MRT_totalist		Socialist Republic of Mauritania	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+MRT_totalist_DEF		the Socialist Republic of Mauritania	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+MRT_syndicalist		Socialist Republic of Mauritania	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+MRT_syndicalist_DEF		the Socialist Republic of Mauritania	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+MRT_radical_socialist		Socialist Republic of Mauritania	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+MRT_radical_socialist_DEF		the Socialist Republic of Mauritania	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 MZB	Mozambique	Republic of Mozambique	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 MZB_DEF	Mozambique	the Republic of Mozambique	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 MZB_authoritarian_democrat		Mozambican State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
@@ -1588,8 +1746,20 @@ MZB_radical_socialist		Socialist Republic of Mozambique	judgement: naming scheme
 MZB_radical_socialist_DEF		the Socialist Republic of Mozambique	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 NGA	Nigeria	Federation of Nigeria	history	medium	no
 NGA_DEF	Nigeria	the Federation of Nigeria	history	medium	no
+NGA_totalist		Socialist Republic of Nigeria	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+NGA_totalist_DEF		the Socialist Republic of Nigeria	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+NGA_syndicalist		Socialist Republic of Nigeria	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+NGA_syndicalist_DEF		the Socialist Republic of Nigeria	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+NGA_radical_socialist		Socialist Republic of Nigeria	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+NGA_radical_socialist_DEF		the Socialist Republic of Nigeria	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 RWA	Ruanda	Republic of Ruanda	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 RWA_DEF	Ruanda	the Republic of Ruanda	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
+RWA_totalist		Socialist Republic of Ruanda	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+RWA_totalist_DEF		the Socialist Republic of Ruanda	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+RWA_syndicalist		Socialist Republic of Ruanda	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+RWA_syndicalist_DEF		the Socialist Republic of Ruanda	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+RWA_radical_socialist		Socialist Republic of Ruanda	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+RWA_radical_socialist_DEF		the Socialist Republic of Ruanda	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 RWA_paternal_autocrat		Kingdom of Ruanda	history	medium	yes
 RWA_paternal_autocrat_DEF		the Kingdom of Ruanda	history	medium	yes
 RWA_social_conservative		Kingdom of Ruanda	history	medium	yes
@@ -1620,10 +1790,28 @@ SIE_radical_socialist		Socialist Republic of Sierra Leone	judgement: naming sche
 SIE_radical_socialist_DEF		the Socialist Republic of Sierra Leone	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 SUD	Sudan	Republic of the Sudan	judgement	low	no
 SUD_DEF	the Sudan	the Republic of the Sudan	judgement	low	no
+SUD_totalist		Socialist Republic of the Sudan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+SUD_totalist_DEF		the Socialist Republic of the Sudan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+SUD_syndicalist		Socialist Republic of the Sudan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+SUD_syndicalist_DEF		the Socialist Republic of the Sudan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+SUD_radical_socialist		Socialist Republic of the Sudan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+SUD_radical_socialist_DEF		the Socialist Republic of the Sudan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 TKE	Tshuapa Clique	Republic of Tshuapa	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 TKE_DEF	the Tshuapa Clique	the Republic of Tshuapa	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
+TKE_totalist		Socialist Republic of Tshuapa	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+TKE_totalist_DEF		the Socialist Republic of Tshuapa	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+TKE_syndicalist		Socialist Republic of Tshuapa	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+TKE_syndicalist_DEF		the Socialist Republic of Tshuapa	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+TKE_radical_socialist		Socialist Republic of Tshuapa	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+TKE_radical_socialist_DEF		the Socialist Republic of Tshuapa	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 UGA	Uganda	Republic of Uganda	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 UGA_DEF	Uganda	the Republic of Uganda	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
+UGA_totalist		Socialist Republic of Uganda	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+UGA_totalist_DEF		the Socialist Republic of Uganda	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+UGA_syndicalist		Socialist Republic of Uganda	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+UGA_syndicalist_DEF		the Socialist Republic of Uganda	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+UGA_radical_socialist		Socialist Republic of Uganda	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+UGA_radical_socialist_DEF		the Socialist Republic of Uganda	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 UGA_social_conservative		Kingdom of Uganda	history	medium	yes
 UGA_social_conservative_DEF		the Kingdom of Uganda	history	medium	yes
 CHA	Chad	Republic of Chad	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
@@ -1652,6 +1840,12 @@ ZIM_national_populist		Zimbabwean State	judgement: naming scheme (fork/conventio
 ZIM_national_populist_DEF		the Zimbabwean State	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 ZAN	Zanzibar	Republic of Zanzibar	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 ZAN_DEF	Zanzibar	the Republic of Zanzibar	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
+ZAN_totalist		Socialist Republic of Zanzibar	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ZAN_totalist_DEF		the Socialist Republic of Zanzibar	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ZAN_syndicalist		Socialist Republic of Zanzibar	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ZAN_syndicalist_DEF		the Socialist Republic of Zanzibar	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ZAN_radical_socialist		Socialist Republic of Zanzibar	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ZAN_radical_socialist_DEF		the Socialist Republic of Zanzibar	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 ZAN_paternal_autocrat		Sultanate of Zanzibar	history	medium	yes
 ZAN_paternal_autocrat_DEF		the Sultanate of Zanzibar	history	medium	yes
 ZAN_authoritarian_democrat		Sultanate of Zanzibar	history	medium	yes
@@ -1712,8 +1906,20 @@ BNG_bangladesh_syndicalist		Workers' Republic of Bangladesh	mod: BNG - Bengal l_
 BNG_bangladesh_radical_socialist		Workers' Republic of Bangladesh	mod: BNG - Bengal l_english.yml:32	high	yes
 GUJ	Baroda	Baroda State	mod: 03 India l_english.yml:13	high	no
 HYD	Hyderabad	Hyderabad State	mod: HYD - Hyderabad l_english.yml:6	high	no
+HYD_totalist		Socialist Republic of Hyderabad	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+HYD_totalist_DEF		the Socialist Republic of Hyderabad	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+HYD_syndicalist		Socialist Republic of Hyderabad	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+HYD_syndicalist_DEF		the Socialist Republic of Hyderabad	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+HYD_radical_socialist		Socialist Republic of Hyderabad	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+HYD_radical_socialist_DEF		the Socialist Republic of Hyderabad	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 MYS	Mysore	Kingdom of Mysore	mod: MYS - Mysore l_english.yml:22	high	no
 RJS	Rajputana	Rajputana Federation	mod: 03 India l_english.yml:38	high	no
+RJS_totalist		Socialist Republic of Rajputana	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+RJS_totalist_DEF		the Socialist Republic of Rajputana	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+RJS_syndicalist		Socialist Republic of Rajputana	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+RJS_syndicalist_DEF		the Socialist Republic of Rajputana	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+RJS_radical_socialist		Socialist Republic of Rajputana	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+RJS_radical_socialist_DEF		the Socialist Republic of Rajputana	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 PRF_empire_social_democrat	Indian Empire	Federal Empire of India	mod: PRF - Princely Federation l_english.yml:794	high	no
 PRF_empire_social_liberal	Indian Empire	Federal Empire of India	mod: PRF - Princely Federation l_english.yml:796	high	no
 PRF_empire_market_liberal	Indian Empire	Federal Empire of India	mod: PRF - Princely Federation l_english.yml:798	high	no
@@ -1742,20 +1948,56 @@ PRF_radical_socialist		$HND_radical_socialist$	mod: HND socialist keys	medium	ye
 PRF_radical_socialist_DEF		$HND_radical_socialist_DEF$	mod: HND socialist keys	medium	yes
 PTH	Pathanistan	Republic of Pathanistan	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
 PTH_DEF	Pathanistan	the Republic of Pathanistan	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
+PTH_totalist		Socialist Republic of Pathanistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+PTH_totalist_DEF		the Socialist Republic of Pathanistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+PTH_syndicalist		Socialist Republic of Pathanistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+PTH_syndicalist_DEF		the Socialist Republic of Pathanistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+PTH_radical_socialist		Socialist Republic of Pathanistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+PTH_radical_socialist_DEF		the Socialist Republic of Pathanistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 MDR	Madras	Republic of Madras	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
 MDR_DEF	Madras	the Republic of Madras	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
 TRV	Travancore	Kingdom of Travancore	history	high	no
 TRV_DEF	Travancore	the Kingdom of Travancore	history	high	no
 KAS	Kashmir	State of Jammu and Kashmir	history	high	no
 KAS_DEF	Jammu and Kashmir	the State of Jammu and Kashmir	history	high	no
+KAS_totalist		Socialist Republic of Jammu and Kashmir	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KAS_totalist_DEF		the Socialist Republic of Jammu and Kashmir	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KAS_syndicalist		Socialist Republic of Jammu and Kashmir	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KAS_syndicalist_DEF		the Socialist Republic of Jammu and Kashmir	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KAS_radical_socialist		Socialist Republic of Jammu and Kashmir	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KAS_radical_socialist_DEF		the Socialist Republic of Jammu and Kashmir	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 BOM	Maharashtra	State of Maharashtra	judgement	medium	no
 BOM_DEF	Maharashtra	the State of Maharashtra	judgement	medium	no
+BOM_totalist		Socialist Republic of Maharashtra	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+BOM_totalist_DEF		the Socialist Republic of Maharashtra	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+BOM_syndicalist		Socialist Republic of Maharashtra	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+BOM_syndicalist_DEF		the Socialist Republic of Maharashtra	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+BOM_radical_socialist		Socialist Republic of Maharashtra	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+BOM_radical_socialist_DEF		the Socialist Republic of Maharashtra	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 KHA	Khalistan	Republic of Khalistan	judgement	low	no
 KHA_DEF	Khalistan	the Republic of Khalistan	judgement	low	no
+KHA_totalist		Socialist Republic of Khalistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KHA_totalist_DEF		the Socialist Republic of Khalistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KHA_syndicalist		Socialist Republic of Khalistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KHA_syndicalist_DEF		the Socialist Republic of Khalistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KHA_radical_socialist		Socialist Republic of Khalistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KHA_radical_socialist_DEF		the Socialist Republic of Khalistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 ASM	Assam	State of Assam	judgement	low	no
 ASM_DEF	Assam	the State of Assam	judgement	low	no
+ASM_totalist		Socialist Republic of Assam	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ASM_totalist_DEF		the Socialist Republic of Assam	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ASM_syndicalist		Socialist Republic of Assam	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ASM_syndicalist_DEF		the Socialist Republic of Assam	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ASM_radical_socialist		Socialist Republic of Assam	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ASM_radical_socialist_DEF		the Socialist Republic of Assam	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 ORI	Orissa	State of Orissa	judgement	low	no
 ORI_DEF	Orissa	the State of Orissa	judgement	low	no
+ORI_totalist		Socialist Republic of Orissa	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ORI_totalist_DEF		the Socialist Republic of Orissa	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ORI_syndicalist		Socialist Republic of Orissa	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ORI_syndicalist_DEF		the Socialist Republic of Orissa	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ORI_radical_socialist		Socialist Republic of Orissa	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+ORI_radical_socialist_DEF		the Socialist Republic of Orissa	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 YUN	Yunnan	Yunnan Provincial Government	decision 3	high	no
 YUN_DEF	Yunnan	the Yunnan Provincial Government	decision 3	high	no
 YUN_totalist	Yunnan Clique	Yunnan Provincial Government	decision 3	high	no
@@ -2349,14 +2591,34 @@ MAL_malaysia	Malaysia	Federation of Malaysia	history	high	no
 MAL_malaysia_DEF	Malaysia	the Federation of Malaysia	history	high	no
 INS	Indonesia	Republic of Indonesia	history	high	no
 INS_DEF	Indonesia	the Republic of Indonesia	history	high	no
+INS_radical_socialist		$INS_syndicalist$	judgement: same as the tag's syndicalist name	high	yes
+INS_radical_socialist_DEF		$INS_syndicalist_DEF$	judgement: same as the tag's syndicalist name	high	yes
 SHA	Shan	Shan Confederacy	judgement	low	no
 SHA_DEF	Shan	the Shan Confederacy	judgement	low	no
 KAC	Kachin	Kachin State	judgement	low	no
 KAC_DEF	Kachin	the Kachin State	judgement	low	no
+KAC_totalist		Socialist Republic of Kachin	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KAC_totalist_DEF		the Socialist Republic of Kachin	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KAC_syndicalist		Socialist Republic of Kachin	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KAC_syndicalist_DEF		the Socialist Republic of Kachin	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KAC_radical_socialist		Socialist Republic of Kachin	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+KAC_radical_socialist_DEF		the Socialist Republic of Kachin	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 PNG	Papua	Republic of Papua and New Guinea	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 PNG_DEF	Papua	the Republic of Papua and New Guinea	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
+PNG_totalist		Socialist Republic of Papua and New Guinea	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+PNG_totalist_DEF		the Socialist Republic of Papua and New Guinea	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+PNG_syndicalist		Socialist Republic of Papua and New Guinea	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+PNG_syndicalist_DEF		the Socialist Republic of Papua and New Guinea	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+PNG_radical_socialist		Socialist Republic of Papua and New Guinea	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+PNG_radical_socialist_DEF		the Socialist Republic of Papua and New Guinea	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 SSI	South Seas Islands	Federation of the South Seas Islands	judgement	low	no
 SSI_DEF	the South Seas Islands	the Federation of the South Seas Islands	judgement	low	no
+SSI_totalist		Socialist Republic of the South Seas Islands	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+SSI_totalist_DEF		the Socialist Republic of the South Seas Islands	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+SSI_syndicalist		Socialist Republic of the South Seas Islands	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+SSI_syndicalist_DEF		the Socialist Republic of the South Seas Islands	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+SSI_radical_socialist		Socialist Republic of the South Seas Islands	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+SSI_radical_socialist_DEF		the Socialist Republic of the South Seas Islands	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 SIA_default		$SIA$	fallback: equals the name the game currently falls back to	high	yes
 SIA_default_DEF		$SIA_DEF$	fallback: equals the name the game currently falls back to	high	yes
 SIA_default_ADJ		$SIA_ADJ$	fallback: equals the name the game currently falls back to	high	yes
