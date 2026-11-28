@@ -48,6 +48,7 @@ On 2026-11-28 the user played with the branch and reported no problems; which of
 
 ## Unresolved questions
 
-- Names the research left as open decisions, unchanged for now: ANT, JAM, TRI, CUR_maarten, CEY, MDR ("Tamilakam"), TRV socialist ("Kerala"), NEP_asal_hindustan, POL_commonwealth, GEA, DEI, QIE_government ("Beijing Government"), CHI_insurgency, FER_army, FER_SIB, FER_GU, KDR, MNT base, SYR_SSNP, LEB socialist, HEJ syndicalist, TRU, ALG national populist ("Dzayir"), LBA socialist, PAL, BLR_GER, GOY_REB, APG_compromise_rebels, SPA_carlists, SPA_socialist base ("Iberia"), NFA_state for liberal ideologies, SIC_ITA, HUN base, IKH, UPC_united_china, GRU circle cosmetics, KUM_zhongying.
-- Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`.
-- The audit lists 197 name keys that still lack a government-form word; most are the cases above, descriptors kept on purpose, or minor cosmetics (run `python3 -I fork/tools/audit_country_names.py --short`).
+- German colonies `MAF` and `GEA`: new names under discussion (decision 0004, last section).
+- Small gaps found in the 0004 research: `MDR_DRAV` ("Dravida Nadu") has no form word; `HEJ_personal_union` has only a bare "Hejaz"; `NFA_state` and `SPA_carlists_kingdom` have no socialist keys.
+- Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.
+- The audit lists 118 name keys (as of decision 0004) that still lack a government-form word; most are the cases above, descriptors kept on purpose, or minor cosmetics (run `python3 -I fork/tools/audit_country_names.py --short`).

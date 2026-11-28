@@ -168,6 +168,46 @@ SUR_syndicalist_DEF		the Socialist Republic of Suriname	judgement: naming scheme
 SUR_radical_socialist		Socialist Republic of Suriname	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 SUR_radical_socialist_DEF		the Socialist Republic of Suriname	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 TRI_ADJ	Trinidad and Tobago	Trinidadian	typo fix	high	no
+TRI	Trinidad and Tobago	Republic of Trinidad and Tobago	judgement: rule 4; decision 0004	low	no
+TRI_DEF	Trinidad and Tobago	the Republic of Trinidad and Tobago	judgement: rule 4; decision 0004	low	no
+TRI_totalist		Socialist Republic of Trinidad and Tobago	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+TRI_totalist_DEF		the Socialist Republic of Trinidad and Tobago	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+TRI_syndicalist		Socialist Republic of Trinidad and Tobago	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+TRI_syndicalist_DEF		the Socialist Republic of Trinidad and Tobago	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+TRI_radical_socialist		Socialist Republic of Trinidad and Tobago	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+TRI_radical_socialist_DEF		the Socialist Republic of Trinidad and Tobago	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT	Antilles-Guyane	Republic of Antilles-Guyane	judgement: rule 4 with the mod place name; decision 0004	low	no
+ANT_DEF	Antilles-Guyane	the Republic of Antilles-Guyane	judgement: rule 4 with the mod place name; decision 0004	low	no
+ANT_totalist		Socialist Republic of Antilles-Guyane	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_totalist_DEF		the Socialist Republic of Antilles-Guyane	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_syndicalist		Socialist Republic of Antilles-Guyane	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_syndicalist_DEF		the Socialist Republic of Antilles-Guyane	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_radical_socialist		Socialist Republic of Antilles-Guyane	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_radical_socialist_DEF		the Socialist Republic of Antilles-Guyane	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_antilles	Antilles	Republic of the Antilles	judgement: rule 4 with the mod place name; decision 0004	low	no
+ANT_antilles_DEF	Antilles	the Republic of the Antilles	judgement: rule 4 with the mod place name; decision 0004	low	no
+ANT_antilles_totalist		Socialist Republic of the Antilles	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_antilles_totalist_DEF		the Socialist Republic of the Antilles	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_antilles_syndicalist		Socialist Republic of the Antilles	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_antilles_syndicalist_DEF		the Socialist Republic of the Antilles	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_antilles_radical_socialist		Socialist Republic of the Antilles	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_antilles_radical_socialist_DEF		the Socialist Republic of the Antilles	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_guyane	Guyane	Republic of Guyane	judgement: rule 4 with the mod place name; decision 0004	low	no
+ANT_guyane_DEF	Guyane	the Republic of Guyane	judgement: rule 4 with the mod place name; decision 0004	low	no
+ANT_guyane_totalist		Socialist Republic of Guyane	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_guyane_totalist_DEF		the Socialist Republic of Guyane	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_guyane_syndicalist		Socialist Republic of Guyane	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_guyane_syndicalist_DEF		the Socialist Republic of Guyane	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_guyane_radical_socialist		Socialist Republic of Guyane	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+ANT_guyane_radical_socialist_DEF		the Socialist Republic of Guyane	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+JAM	Jamaica	Republic of Jamaica	judgement: rule 4; decision 0004	low	no
+JAM_DEF	Jamaica	the Republic of Jamaica	judgement: rule 4; decision 0004	low	no
+JAM_totalist		Socialist Republic of Jamaica	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+JAM_totalist_DEF		the Socialist Republic of Jamaica	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+JAM_syndicalist		Socialist Republic of Jamaica	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+JAM_syndicalist_DEF		the Socialist Republic of Jamaica	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+JAM_radical_socialist		Socialist Republic of Jamaica	judgement: rule 4 (decision 0003); decision 0004	medium	yes
+JAM_radical_socialist_DEF		the Socialist Republic of Jamaica	judgement: rule 4 (decision 0003); decision 0004	medium	yes
 QUE_ADJ	Québecois	Québécois	typo fix	high	no
 QUE	Québec	Republic of Québec	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 QUE_DEF	Québec	the Republic of Québec	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
@@ -225,6 +265,8 @@ CUR_syndicalist		Socialist Republic of Curaçao and the Antilles	judgement: nami
 CUR_syndicalist_DEF		the Socialist Republic of Curaçao and the Antilles	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 CUR_radical_socialist		Socialist Republic of Curaçao and the Antilles	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 CUR_radical_socialist_DEF		the Socialist Republic of Curaçao and the Antilles	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
+CUR_maarten	Sint Maarten	Federation of Sint Maarten	"mod: ""independent federation"" (Annexations l_english.yml:1222); decision 0004"	low	no
+CUR_maarten_DEF	Sint Maarten	the Federation of Sint Maarten	"mod: ""independent federation"" (Annexations l_english.yml:1222); decision 0004"	low	no
 FOP	Argentina	Argentine Republic	history	high	no
 FOP_DEF	Argentina	the Argentine Republic	history	high	no
 FOP_REP		Argentine Republic	mod: FOP_REP_radical_socialist_DEF (FOP - Patagonia l_english.yml:1594)	high	yes
@@ -526,6 +568,9 @@ GBP_north_england_radical_socialist		Socialist Republic of North England	judgeme
 GBP_north_england_radical_socialist_DEF		the Socialist Republic of North England	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	yes
 SPA_socialist_civil_war	Spanish Workers' Front	Spanish Workers' Republic	judgement	low	no
 SPA_socialist_civil_war_DEF	the Spanish Workers' Front	the Spanish Workers' Republic	judgement	low	no
+SPA_socialist	Iberia	Spanish Republic	mod: SPA democratic name; history: Second Spanish Republic; decision 0004	medium	no
+SPA_socialist_DEF	Iberia	the Spanish Republic	mod: SPA democratic name; history: Second Spanish Republic; decision 0004	medium	no
+SPA_socialist_ADJ	Iberian	Spanish	mod: ADJ of the other SPA_socialist keys; decision 0004	medium	no
 BEL_flanders_wallonia	Flanders-Wallonia	Kingdom of Flanders-Wallonia	judgement	medium	no
 BEL_flanders_wallonia_DEF	Flanders-Wallonia	the Kingdom of Flanders-Wallonia	judgement	medium	no
 AUS_united_states	A Federation of Equals	United States of Greater Austria	mod: AUS_united_states_social_democrat (AUS - Austria l_english.yml:1254)	high	no
@@ -938,6 +983,29 @@ BLR_RUS_paternal_autocrat		$BLR_paternal_autocrat$	fallback: equals the name the
 BLR_RUS_paternal_autocrat_DEF		$BLR_paternal_autocrat_DEF$	fallback: equals the name the game currently falls back to	high	yes
 BLR_RUS_national_populist		$BLR_national_populist$	fallback: equals the name the game currently falls back to	high	yes
 BLR_RUS_national_populist_DEF		$BLR_national_populist_DEF$	fallback: equals the name the game currently falls back to	high	yes
+BLR_GER	White Ruthenia	$BLR$	fallback: equals the name the game currently falls back to; decision 0004	high	no
+BLR_GER_DEF	White Ruthenia	$BLR_DEF$	fallback: equals the name the game currently falls back to; decision 0004	high	no
+BLR_GER_ADJ	White Ruthenian	$BLR_ADJ$	fallback: equals the name the game currently falls back to; decision 0004	high	no
+BLR_GER_totalist		$BLR_totalist$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_totalist_DEF		$BLR_totalist_DEF$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_syndicalist		$BLR_syndicalist$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_syndicalist_DEF		$BLR_syndicalist_DEF$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_radical_socialist		$BLR_radical_socialist$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_radical_socialist_DEF		$BLR_radical_socialist_DEF$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_social_democrat		$BLR_social_democrat$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_social_democrat_DEF		$BLR_social_democrat_DEF$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_social_liberal		$BLR_social_liberal$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_social_liberal_DEF		$BLR_social_liberal_DEF$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_market_liberal		$BLR_market_liberal$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_market_liberal_DEF		$BLR_market_liberal_DEF$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_social_conservative		$BLR_social_conservative$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_social_conservative_DEF		$BLR_social_conservative_DEF$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_authoritarian_democrat		$BLR_authoritarian_democrat$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_authoritarian_democrat_DEF		$BLR_authoritarian_democrat_DEF$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_paternal_autocrat		$BLR_paternal_autocrat$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_paternal_autocrat_DEF		$BLR_paternal_autocrat_DEF$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_national_populist		$BLR_national_populist$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
+BLR_GER_national_populist_DEF		$BLR_national_populist_DEF$	fallback: equals the name the game currently falls back to; decision 0004	high	yes
 EST	Estonia	Republic of Estonia	history	high	no
 EST_DEF	Estonia	the Republic of Estonia	history	high	no
 LAT	Latvia	Republic of Latvia	history	high	no
@@ -1091,6 +1159,8 @@ BUL_YUG_mon_national_populist	Yugoslavia	Tsardom of Yugoslavia	mod: BUL - Bulgar
 MNT_totalist	Montenegrin Socialist Republic	Socialist Republic of Montenegro	mod: MNT - Montenegro l_english.yml:9	high	no
 MNT_syndicalist	Montenegrin Socialist Republic	Socialist Republic of Montenegro	mod: MNT - Montenegro l_english.yml:11	high	no
 MNT_radical_socialist	Montenegrin Socialist Republic	Socialist Republic of Montenegro	mod: MNT - Montenegro l_english.yml:13	high	no
+MNT	Montenegro	Republic of Montenegro	"mod: annexation_events.1069.a ""Liberate a Montenegrin republic"" (Annexations l_english.yml:699); decision 0004"	high	no
+MNT_DEF	Montenegro	the Republic of Montenegro	"mod: annexation_events.1069.a ""Liberate a Montenegrin republic"" (Annexations l_english.yml:699); decision 0004"	high	no
 MAC	Macedonia	Republic of Macedonia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 MAC_DEF	Macedonia	the Republic of Macedonia	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
 MAC_totalist		Socialist Republic of Macedonia	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
@@ -1125,6 +1195,24 @@ FER_RUS_state_social_democrat	Russian Republic	Russian Democratic Federative Rep
 FER_RUS_state_social_liberal	Russian Republic	Russian Democratic Federative Republic	mod: FER - Far_Eastern_Army l_english.yml:851	high	no
 FER_RUS_state_market_liberal	Russian Republic	Russian Democratic Federative Republic	mod: FER - Far_Eastern_Army l_english.yml:853	high	no
 FER_RUS_state_social_conservative	Russian Republic	Russian Democratic Federative Republic	mod: FER - Far_Eastern_Army l_english.yml:855	high	no
+FER_GU	Green Ukraine	Republic of Green Ukraine	mod: annexation_events.3009.b (Annexations l_english.yml:1287); decision 0004	high	no
+FER_GU_DEF		the Republic of Green Ukraine	mod: annexation_events.3009.b (Annexations l_english.yml:1287); decision 0004	high	yes
+FER_army		Far Eastern Government	mod: russia_far_east_events.29.d (FER - Far_Eastern_Army l_english.yml:516); decision 0004	medium	yes
+FER_army_DEF		the Far Eastern Government	mod: russia_far_east_events.29.d (FER - Far_Eastern_Army l_english.yml:516); decision 0004	medium	yes
+FER_army_paternal_autocrat	Far Eastern Army	Far Eastern Government	mod: russia_far_east_events.29.d (FER - Far_Eastern_Army l_english.yml:516); decision 0004	medium	no
+FER_army_paternal_autocrat_DEF	the Far Eastern Army	the Far Eastern Government	mod: russia_far_east_events.29.d (FER - Far_Eastern_Army l_english.yml:516); decision 0004	medium	no
+FER_army_national_populist	Far Eastern Army	Far Eastern Government	mod: russia_far_east_events.29.d (FER - Far_Eastern_Army l_english.yml:516); decision 0004	medium	no
+FER_army_national_populist_DEF	the Far Eastern Army	the Far Eastern Government	mod: russia_far_east_events.29.d (FER - Far_Eastern_Army l_english.yml:516); decision 0004	medium	no
+FER_SIB	Siberia	Siberian Federative Republic	mod: FER_SIB_authoritarian_democrat (FER - Far_Eastern_Army l_english.yml:833); decision 0004	medium	no
+FER_SIB_DEF	Siberia	the Siberian Federative Republic	mod: FER_SIB_authoritarian_democrat (FER - Far_Eastern_Army l_english.yml:833); decision 0004	medium	no
+FER_SIB_national_populist		Siberian State	mod: FER_SIB_paternal_autocrat (FER - Far_Eastern_Army l_english.yml:835); decision 0004	medium	yes
+FER_SIB_national_populist_DEF		the Siberian State	mod: FER_SIB_paternal_autocrat (FER - Far_Eastern_Army l_english.yml:835); decision 0004	medium	yes
+FER_SIB_totalist		Socialist Republic of Siberia	judgement: rule 4; decision 0004	medium	yes
+FER_SIB_totalist_DEF		the Socialist Republic of Siberia	judgement: rule 4; decision 0004	medium	yes
+FER_SIB_syndicalist		Socialist Republic of Siberia	judgement: rule 4; decision 0004	medium	yes
+FER_SIB_syndicalist_DEF		the Socialist Republic of Siberia	judgement: rule 4; decision 0004	medium	yes
+FER_SIB_radical_socialist		Socialist Republic of Siberia	judgement: rule 4; decision 0004	medium	yes
+FER_SIB_radical_socialist_DEF		the Socialist Republic of Siberia	judgement: rule 4; decision 0004	medium	yes
 RSA_army_authoritarian_democrat	Free Russian Army	Provisional All-Russian Government	history	medium	no
 RSA_army_authoritarian_democrat_DEF	the Free Russian Army	the Provisional All-Russian Government	history	medium	no
 RSA_freerus_authoritarian_democrat	Free Russia	Provisional All-Russian Government	history	medium	no
@@ -1379,6 +1467,92 @@ IKH_duwaishi	Najd	Emirate of Najd	history	medium	no
 IKH_duwaishi_DEF	Najd	the Emirate of Najd	history	medium	no
 IKH_nuhairi	Ha'il	Emirate of Ha'il	history	medium	no
 IKH_nuhairi_DEF	Ha'il	the Emirate of Ha'il	history	medium	no
+IKH_bijadi	Buraida	Emirate of Buraida	judgement: rule 4 (traditional ruler); decision 0004	low	no
+IKH_bijadi_DEF	Buraida	the Emirate of Buraida	judgement: rule 4 (traditional ruler); decision 0004	low	no
+IKH_hithlaini_hasa	al-Hasa	Emirate of al-Hasa	judgement: rule 4 (traditional ruler); decision 0004	low	no
+IKH_hithlaini_hasa_DEF	al-Hasa	the Emirate of al-Hasa	judgement: rule 4 (traditional ruler); decision 0004	low	no
+IKH_hithlaini_summan	Summan	Emirate of Summan	judgement: rule 4 (traditional ruler); decision 0004	low	no
+IKH_hithlaini_summan_DEF	Summan	the Emirate of Summan	judgement: rule 4 (traditional ruler); decision 0004	low	no
+IKH_duwaishi_arabia_social_democrat	Duwaishi Arabia	Duwaishi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_duwaishi_arabia_social_democrat_DEF	Duwaishi Arabia	the Duwaishi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_duwaishi_arabia_social_liberal	Duwaishi Arabia	Duwaishi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_duwaishi_arabia_social_liberal_DEF	Duwaishi Arabia	the Duwaishi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_duwaishi_arabia_market_liberal	Duwaishi Arabia	Duwaishi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_duwaishi_arabia_market_liberal_DEF	Duwaishi Arabia	the Duwaishi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_duwaishi_arabia_social_conservative	Duwaishi Arabia	Duwaishi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_duwaishi_arabia_social_conservative_DEF	Duwaishi Arabia	the Duwaishi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_duwaishi_arabia_authoritarian_democrat	Duwaishi Arabia	Duwaishi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_duwaishi_arabia_authoritarian_democrat_DEF	Duwaishi Arabia	the Duwaishi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_duwaishi_arabia_paternal_autocrat	Duwaishi Arabia	Duwaishi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_duwaishi_arabia_paternal_autocrat_DEF	Duwaishi Arabia	the Duwaishi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_duwaishi_arabia_national_populist	Duwaishi Arabia	Duwaishi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_duwaishi_arabia_national_populist_DEF	Duwaishi Arabia	the Duwaishi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_duwaishi_arabia_totalist		$HEJ_ARA_totalist$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_duwaishi_arabia_totalist_DEF		$HEJ_ARA_totalist_DEF$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_duwaishi_arabia_syndicalist		$HEJ_ARA_syndicalist$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_duwaishi_arabia_syndicalist_DEF		$HEJ_ARA_syndicalist_DEF$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_duwaishi_arabia_radical_socialist		$HEJ_ARA_radical_socialist$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_duwaishi_arabia_radical_socialist_DEF		$HEJ_ARA_radical_socialist_DEF$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_bijadi_arabia_social_democrat	Bijadi Arabia	Bijadi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_bijadi_arabia_social_democrat_DEF	Bijadi Arabia	the Bijadi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_bijadi_arabia_social_liberal	Bijadi Arabia	Bijadi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_bijadi_arabia_social_liberal_DEF	Bijadi Arabia	the Bijadi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_bijadi_arabia_market_liberal	Bijadi Arabia	Bijadi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_bijadi_arabia_market_liberal_DEF	Bijadi Arabia	the Bijadi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_bijadi_arabia_social_conservative	Bijadi Arabia	Bijadi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_bijadi_arabia_social_conservative_DEF	Bijadi Arabia	the Bijadi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_bijadi_arabia_authoritarian_democrat	Bijadi Arabia	Bijadi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_bijadi_arabia_authoritarian_democrat_DEF	Bijadi Arabia	the Bijadi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_bijadi_arabia_paternal_autocrat	Bijadi Arabia	Bijadi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_bijadi_arabia_paternal_autocrat_DEF	Bijadi Arabia	the Bijadi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_bijadi_arabia_national_populist	Bijadi Arabia	Bijadi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_bijadi_arabia_national_populist_DEF	Bijadi Arabia	the Bijadi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_bijadi_arabia_totalist		$HEJ_ARA_totalist$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_bijadi_arabia_totalist_DEF		$HEJ_ARA_totalist_DEF$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_bijadi_arabia_syndicalist		$HEJ_ARA_syndicalist$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_bijadi_arabia_syndicalist_DEF		$HEJ_ARA_syndicalist_DEF$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_bijadi_arabia_radical_socialist		$HEJ_ARA_radical_socialist$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_bijadi_arabia_radical_socialist_DEF		$HEJ_ARA_radical_socialist_DEF$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_hithlaini_arabia_social_democrat	Hithlaini Arabia	Hithlaini Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_hithlaini_arabia_social_democrat_DEF	Hithlaini Arabia	the Hithlaini Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_hithlaini_arabia_social_liberal	Hithlaini Arabia	Hithlaini Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_hithlaini_arabia_social_liberal_DEF	Hithlaini Arabia	the Hithlaini Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_hithlaini_arabia_market_liberal	Hithlaini Arabia	Hithlaini Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_hithlaini_arabia_market_liberal_DEF	Hithlaini Arabia	the Hithlaini Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_hithlaini_arabia_social_conservative	Hithlaini Arabia	Hithlaini Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_hithlaini_arabia_social_conservative_DEF	Hithlaini Arabia	the Hithlaini Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_hithlaini_arabia_authoritarian_democrat	Hithlaini Arabia	Hithlaini Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_hithlaini_arabia_authoritarian_democrat_DEF	Hithlaini Arabia	the Hithlaini Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_hithlaini_arabia_paternal_autocrat	Hithlaini Arabia	Hithlaini Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_hithlaini_arabia_paternal_autocrat_DEF	Hithlaini Arabia	the Hithlaini Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_hithlaini_arabia_national_populist	Hithlaini Arabia	Hithlaini Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_hithlaini_arabia_national_populist_DEF	Hithlaini Arabia	the Hithlaini Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_hithlaini_arabia_totalist		$HEJ_ARA_totalist$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_hithlaini_arabia_totalist_DEF		$HEJ_ARA_totalist_DEF$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_hithlaini_arabia_syndicalist		$HEJ_ARA_syndicalist$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_hithlaini_arabia_syndicalist_DEF		$HEJ_ARA_syndicalist_DEF$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_hithlaini_arabia_radical_socialist		$HEJ_ARA_radical_socialist$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_hithlaini_arabia_radical_socialist_DEF		$HEJ_ARA_radical_socialist_DEF$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_nuhairi_arabia_social_democrat	Nuhairi Arabia	Nuhairi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_nuhairi_arabia_social_democrat_DEF	Nuhairi Arabia	the Nuhairi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_nuhairi_arabia_social_liberal	Nuhairi Arabia	Nuhairi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_nuhairi_arabia_social_liberal_DEF	Nuhairi Arabia	the Nuhairi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_nuhairi_arabia_market_liberal	Nuhairi Arabia	Nuhairi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_nuhairi_arabia_market_liberal_DEF	Nuhairi Arabia	the Nuhairi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_nuhairi_arabia_social_conservative	Nuhairi Arabia	Nuhairi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_nuhairi_arabia_social_conservative_DEF	Nuhairi Arabia	the Nuhairi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_nuhairi_arabia_authoritarian_democrat	Nuhairi Arabia	Nuhairi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_nuhairi_arabia_authoritarian_democrat_DEF	Nuhairi Arabia	the Nuhairi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_nuhairi_arabia_paternal_autocrat	Nuhairi Arabia	Nuhairi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_nuhairi_arabia_paternal_autocrat_DEF	Nuhairi Arabia	the Nuhairi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_nuhairi_arabia_national_populist	Nuhairi Arabia	Nuhairi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_nuhairi_arabia_national_populist_DEF	Nuhairi Arabia	the Nuhairi Emirate of Arabia	judgement: rule 6 (dynasty + form word); decision 0004	medium	no
+IKH_nuhairi_arabia_totalist		$HEJ_ARA_totalist$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_nuhairi_arabia_totalist_DEF		$HEJ_ARA_totalist_DEF$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_nuhairi_arabia_syndicalist		$HEJ_ARA_syndicalist$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_nuhairi_arabia_syndicalist_DEF		$HEJ_ARA_syndicalist_DEF$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_nuhairi_arabia_radical_socialist		$HEJ_ARA_radical_socialist$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
+IKH_nuhairi_arabia_radical_socialist_DEF		$HEJ_ARA_radical_socialist_DEF$	judgement: rule 7; same as other Arabian unifiers; decision 0004	high	yes
 OMA	Oman	Sultanate of Muscat and Oman	history	high	no
 OMA_DEF	Oman	the Sultanate of Muscat and Oman	history	high	no
 OMA_social_democrat	Muscat and Oman	Sultanate of Muscat and Oman	history	high	no
@@ -1411,6 +1585,8 @@ ALG_authoritarian_democrat		Algerian Republic	mod: ALG_social_democrat (ALG - Al
 ALG_authoritarian_democrat_DEF		the Algerian Republic	mod: ALG_social_democrat (ALG - Algeria l_english.yml:36)	high	yes
 ALG_paternal_autocrat		Algerian Republic	mod: ALG_social_democrat (ALG - Algeria l_english.yml:36)	high	yes
 ALG_paternal_autocrat_DEF		the Algerian Republic	mod: ALG_social_democrat (ALG - Algeria l_english.yml:36)	high	yes
+ALG_national_populist	Dzayir	Algerian State	"judgement: rule 4; as SYR_national_populist ""Syrian State""; decision 0004"	low	no
+ALG_national_populist_DEF	Dzayir	the Algerian State	"judgement: rule 4; as SYR_national_populist ""Syrian State""; decision 0004"	low	no
 AFG_social_democrat_DEF	the Republican State of Afghanistan	the Republic of Afghanistan	mod: AFG_social_democrat (AFG - Afghanistan l_english.yml:122)	high	no
 AFG_aryana_DEF	the Republican State of Aryana	the Republic of Aryana	mod: AFG_aryana (AFG - Afghanistan l_english.yml:137)	high	no
 MAF	Mittelafrika	German Central Africa	decision 5; mod lore 'German Central Africa'	high	no
@@ -1896,6 +2072,14 @@ NEP_syndicalist		Socialist Republic of Nepal	judgement: naming scheme (fork/conv
 NEP_syndicalist_DEF		the Socialist Republic of Nepal	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
 NEP_radical_socialist		Socialist Republic of Nepal	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
 NEP_radical_socialist_DEF		the Socialist Republic of Nepal	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+NEP_asal_hindustan	Asal Hindustan	Realm of Asal Hindustan	mod: NEP_the_realm_of_asal_hindustan (NEP - Nepal l_english.yml:345); decision 0004	medium	no
+NEP_asal_hindustan_DEF	Asal Hindustan	the Realm of Asal Hindustan	mod: NEP_the_realm_of_asal_hindustan (NEP - Nepal l_english.yml:345); decision 0004	medium	no
+NEP_asal_hindustan_totalist		$NEP_totalist$	judgement: rule 7; same pattern as PER_monarchy; decision 0004	high	yes
+NEP_asal_hindustan_totalist_DEF		$NEP_totalist_DEF$	judgement: rule 7; same pattern as PER_monarchy; decision 0004	high	yes
+NEP_asal_hindustan_syndicalist		$NEP_syndicalist$	judgement: rule 7; same pattern as PER_monarchy; decision 0004	high	yes
+NEP_asal_hindustan_syndicalist_DEF		$NEP_syndicalist_DEF$	judgement: rule 7; same pattern as PER_monarchy; decision 0004	high	yes
+NEP_asal_hindustan_radical_socialist		$NEP_radical_socialist$	judgement: rule 7; same pattern as PER_monarchy; decision 0004	high	yes
+NEP_asal_hindustan_radical_socialist_DEF		$NEP_radical_socialist_DEF$	judgement: rule 7; same pattern as PER_monarchy; decision 0004	high	yes
 BNG	Bengal	Free State of Bengal	mod: BNG - Bengal l_english.yml:22	high	no
 BNG_totalist		Workers' Republic of Bengal	mod: BNG - Bengal l_english.yml:23	high	yes
 BNG_syndicalist		Workers' Republic of Bengal	mod: BNG - Bengal l_english.yml:24	high	yes
@@ -1956,8 +2140,42 @@ PTH_radical_socialist		Socialist Republic of Pathanistan	judgement: naming schem
 PTH_radical_socialist_DEF		the Socialist Republic of Pathanistan	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
 MDR	Madras	Republic of Madras	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
 MDR_DEF	Madras	the Republic of Madras	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
+MDR_social_democrat	Tamilakam	Republic of Tamilakam	"judgement: rule 4 with the mod place name ""Tamilakam""; decision 0004"	medium	no
+MDR_social_democrat_DEF	Tamilakam	the Republic of Tamilakam	"judgement: rule 4 with the mod place name ""Tamilakam""; decision 0004"	medium	no
+MDR_social_liberal	Tamilakam	Republic of Tamilakam	"judgement: rule 4 with the mod place name ""Tamilakam""; decision 0004"	medium	no
+MDR_social_liberal_DEF	Tamilakam	the Republic of Tamilakam	"judgement: rule 4 with the mod place name ""Tamilakam""; decision 0004"	medium	no
+MDR_totalist	Tamilakam	Socialist Republic of Tamilakam	"judgement: rule 4 with the mod place name ""Tamilakam""; decision 0004"	medium	no
+MDR_totalist_DEF	Tamilakam	the Socialist Republic of Tamilakam	"judgement: rule 4 with the mod place name ""Tamilakam""; decision 0004"	medium	no
+MDR_syndicalist	Tamilakam	Socialist Republic of Tamilakam	"judgement: rule 4 with the mod place name ""Tamilakam""; decision 0004"	medium	no
+MDR_syndicalist_DEF	Tamilakam	the Socialist Republic of Tamilakam	"judgement: rule 4 with the mod place name ""Tamilakam""; decision 0004"	medium	no
+MDR_radical_socialist	Tamilakam	Socialist Republic of Tamilakam	"judgement: rule 4 with the mod place name ""Tamilakam""; decision 0004"	medium	no
+MDR_radical_socialist_DEF	Tamilakam	the Socialist Republic of Tamilakam	"judgement: rule 4 with the mod place name ""Tamilakam""; decision 0004"	medium	no
+MDR_national_populist	Tamilakam	Tamil State	"judgement: rule 4 with the mod adjective ""Tamil""; decision 0004"	low	no
+MDR_national_populist_DEF	Tamilakam	the Tamil State	"judgement: rule 4 with the mod adjective ""Tamil""; decision 0004"	low	no
 TRV	Travancore	Kingdom of Travancore	history	high	no
 TRV_DEF	Travancore	the Kingdom of Travancore	history	high	no
+TRV_totalist	Kerala	Socialist Republic of Kerala	"judgement: rule 4 with the mod place name ""Kerala""; decision 0004"	medium	no
+TRV_totalist_DEF	Kerala	the Socialist Republic of Kerala	"judgement: rule 4 with the mod place name ""Kerala""; decision 0004"	medium	no
+TRV_syndicalist	Kerala	Socialist Republic of Kerala	"judgement: rule 4 with the mod place name ""Kerala""; decision 0004"	medium	no
+TRV_syndicalist_DEF	Kerala	the Socialist Republic of Kerala	"judgement: rule 4 with the mod place name ""Kerala""; decision 0004"	medium	no
+TRV_radical_socialist	Kerala	Socialist Republic of Kerala	"judgement: rule 4 with the mod place name ""Kerala""; decision 0004"	medium	no
+TRV_radical_socialist_DEF	Kerala	the Socialist Republic of Kerala	"judgement: rule 4 with the mod place name ""Kerala""; decision 0004"	medium	no
+CEY	Ceylon	Republic of Ceylon	judgement: rule 4; decision 0004	low	no
+CEY_DEF	Ceylon	the Republic of Ceylon	judgement: rule 4; decision 0004	low	no
+CEY_authoritarian_democrat		Ceylonese State	judgement: rule 4; decision 0004	low	yes
+CEY_authoritarian_democrat_DEF		the Ceylonese State	judgement: rule 4; decision 0004	low	yes
+CEY_paternal_autocrat		Ceylonese State	judgement: rule 4; decision 0004	low	yes
+CEY_paternal_autocrat_DEF		the Ceylonese State	judgement: rule 4; decision 0004	low	yes
+CEY_national_populist	Sri Lanka	Sri Lankan State	"judgement: rule 4 with the mod place name ""Sri Lanka""; decision 0004"	low	no
+CEY_national_populist_DEF	Sri Lanka	the Sri Lankan State	"judgement: rule 4 with the mod place name ""Sri Lanka""; decision 0004"	low	no
+CEY_social_democrat	Sri Lanka	Republic of Sri Lanka	"judgement: rule 4 with the mod place name ""Sri Lanka""; decision 0004"	medium	no
+CEY_social_democrat_DEF	Sri Lanka	the Republic of Sri Lanka	"judgement: rule 4 with the mod place name ""Sri Lanka""; decision 0004"	medium	no
+CEY_totalist	Lanka	Socialist Republic of Lanka	"judgement: rule 4 with the mod place name ""Lanka""; decision 0004"	medium	no
+CEY_totalist_DEF	Lanka	the Socialist Republic of Lanka	"judgement: rule 4 with the mod place name ""Lanka""; decision 0004"	medium	no
+CEY_syndicalist	Lanka	Socialist Republic of Lanka	"judgement: rule 4 with the mod place name ""Lanka""; decision 0004"	medium	no
+CEY_syndicalist_DEF	Lanka	the Socialist Republic of Lanka	"judgement: rule 4 with the mod place name ""Lanka""; decision 0004"	medium	no
+CEY_radical_socialist	Lanka	Socialist Republic of Lanka	"judgement: rule 4 with the mod place name ""Lanka""; decision 0004"	medium	no
+CEY_radical_socialist_DEF	Lanka	the Socialist Republic of Lanka	"judgement: rule 4 with the mod place name ""Lanka""; decision 0004"	medium	no
 KAS	Kashmir	State of Jammu and Kashmir	history	high	no
 KAS_DEF	Jammu and Kashmir	the State of Jammu and Kashmir	history	high	no
 KAS_totalist		Socialist Republic of Jammu and Kashmir	judgement: naming scheme (fork/conventions/naming.md rule 4); socialist gap of a renamed republic	medium	yes
@@ -2479,6 +2697,8 @@ SHX_NCPC_national_populist	Inspector Generalship of the Northwest	Northwest Chin
 SHX_NCPC_national_populist_DEF	the Inspector Generalship of the Northwest	the Northwest China Political Council	mod: SHX_NCPC_KMT (SHX - Shanxi l_english.yml:296)	high	no
 SHX_NCPC_national_populist_ADJ	IGNW	NCPC	mod: SHX_NCPC_KMT (SHX - Shanxi l_english.yml:296)	high	no
 CHI_DEF	Left Kuomintang	the Nanjing Nationalist Government	bug fix: DEF was 'Left Kuomintang'	high	no
+CHI_insurgency	MinGan Insurgency	MinGan Provisional Government	mod: CHI_social_democrat_party_long (CHI - Left Kuomintang l_english.yml:105); decision 0004	medium	no
+CHI_insurgency_DEF		the MinGan Provisional Government	mod: CHI_social_democrat_party_long (CHI - Left Kuomintang l_english.yml:105); decision 0004	medium	yes
 national_protection_alliance	NPA	Chinese National Protection Government	mod: ideology keys	high	no
 national_protection_alliance_DEF	the NPA	the Chinese National Protection Government	mod: ideology keys	high	no
 QIE_government_qing_totalist	Qing Government	Great Qing Empire	decision 8	high	no
@@ -2575,6 +2795,28 @@ ETS	East Turkestan	Republic of East Turkestan	history	high	no
 ETS_DEF	East Turkestan	the Republic of East Turkestan	history	high	no
 KUM	Kumul	Kumul Khanate	mod: KUM_social_democrat (KUM - Kumul Khanate l_english.yml:16)	high	no
 KUM_DEF	Kumul	the Kumul Khanate	mod: KUM_social_democrat (KUM - Kumul Khanate l_english.yml:16)	high	no
+KUM_zhongying	Xinjiang	Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_DEF	the Xinjiang	the Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_totalist	Xinjiang Clique	Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_totalist_DEF	the Xinjiang Clique	the Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_syndicalist	Xinjiang Clique	Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_syndicalist_DEF	the Xinjiang Clique	the Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_radical_socialist	Xinjiang Clique	Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_radical_socialist_DEF	the Xinjiang Clique	the Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_social_democrat	Xinjiang Clique	Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_social_democrat_DEF	the Xinjiang Clique	the Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_social_liberal	Xinjiang Clique	Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_social_liberal_DEF	the Xinjiang Clique	the Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_market_liberal	Xinjiang Clique	Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_market_liberal_DEF	the Xinjiang Clique	the Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_social_conservative	Xinjiang Clique	Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_social_conservative_DEF	the Xinjiang Clique	the Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_authoritarian_democrat	Xinjiang Clique	Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_authoritarian_democrat_DEF	the Xinjiang Clique	the Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_paternal_autocrat	Xinjiang Clique	Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_paternal_autocrat_DEF	the Xinjiang Clique	the Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_national_populist	Xinjiang Clique	Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
+KUM_zhongying_national_populist_DEF	the Xinjiang Clique	the Xinjiang Provincial Government	judgement: rule 5, same as KUM_xinjiang; decision 0004	medium	no
 SAR_national_populist	East Malaya	State of East Malaya	mod: SAR - Sarawak l_english.yml:61	high	no
 THI_REP_syndicalist	Socialist Republic of Thailand	Socialist State of Thailand	mod: SIA - Siam l_english.yml:1191	high	no
 CAM	Cambodia	Republic of Cambodia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	no
@@ -2685,6 +2927,8 @@ SIC_syndicalist		Socialist Republic of Sicily	judgement: naming scheme (fork/con
 SIC_syndicalist_DEF		the Socialist Republic of Sicily	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
 SIC_radical_socialist		Socialist Republic of Sicily	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
 SIC_radical_socialist_DEF		the Socialist Republic of Sicily	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
+SIC_ITA	Italy	Socialist Republic of Italy	mod: SRI name (SRI - Socialist Republic of Italy l_english.yml); decision 0004	medium	no
+SIC_ITA_DEF	Italy	the Socialist Republic of Italy	mod: SRI name (SRI - Socialist Republic of Italy l_english.yml); decision 0004	medium	no
 SRD_totalist		Socialist Republic of Sardinia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
 SRD_totalist_DEF		the Socialist Republic of Sardinia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
 SRD_syndicalist		Socialist Republic of Sardinia	judgement: naming scheme (fork/conventions/naming.md rule 4)	medium	yes
@@ -2757,6 +3001,22 @@ HUN_monarchy_syndicalist		$HUN_syndicalist$	fallback: equals the name the game c
 HUN_monarchy_syndicalist_DEF		$HUN_syndicalist_DEF$	fallback: equals the name the game currently falls back to	high	yes
 HUN_monarchy_radical_socialist		$HUN_radical_socialist$	fallback: equals the name the game currently falls back to	high	yes
 HUN_monarchy_radical_socialist_DEF		$HUN_radical_socialist_DEF$	fallback: equals the name the game currently falls back to	high	yes
+HUN	Hungary	Republic of Hungary	judgement: rule 4; HUN without the Habsburg cosmetics; decision 0004	low	no
+HUN_DEF	Hungary	the Republic of Hungary	judgement: rule 4; HUN without the Habsburg cosmetics; decision 0004	low	no
+HUN_social_democrat		Republic of Hungary	judgement: rule 4; decision 0004	low	yes
+HUN_social_democrat_DEF		the Republic of Hungary	judgement: rule 4; decision 0004	low	yes
+HUN_social_liberal		Republic of Hungary	judgement: rule 4; decision 0004	low	yes
+HUN_social_liberal_DEF		the Republic of Hungary	judgement: rule 4; decision 0004	low	yes
+HUN_market_liberal		Republic of Hungary	judgement: rule 4; decision 0004	low	yes
+HUN_market_liberal_DEF		the Republic of Hungary	judgement: rule 4; decision 0004	low	yes
+HUN_social_conservative		Republic of Hungary	judgement: rule 4; decision 0004	low	yes
+HUN_social_conservative_DEF		the Republic of Hungary	judgement: rule 4; decision 0004	low	yes
+HUN_authoritarian_democrat		Hungarian State	judgement: rule 4; decision 0004	low	yes
+HUN_authoritarian_democrat_DEF		the Hungarian State	judgement: rule 4; decision 0004	low	yes
+HUN_paternal_autocrat		Hungarian State	judgement: rule 4; decision 0004	low	yes
+HUN_paternal_autocrat_DEF		the Hungarian State	judgement: rule 4; decision 0004	low	yes
+HUN_national_populist		Hungarian State	judgement: rule 4; decision 0004	low	yes
+HUN_national_populist_DEF		the Hungarian State	judgement: rule 4; decision 0004	low	yes
 SLO_habsburg_totalist		$SLO_totalist$	fallback: equals the name the game currently falls back to	high	yes
 SLO_habsburg_totalist_DEF		$SLO_totalist_DEF$	fallback: equals the name the game currently falls back to	high	yes
 SLO_habsburg_syndicalist		$SLO_syndicalist$	fallback: equals the name the game currently falls back to	high	yes
@@ -2811,6 +3071,8 @@ POL_AUS_kingdom_syndicalist		$POL_syndicalist$	fallback: equals the name the gam
 POL_AUS_kingdom_syndicalist_DEF		$POL_syndicalist_DEF$	fallback: equals the name the game currently falls back to	high	yes
 POL_AUS_kingdom_radical_socialist		$POL_radical_socialist$	fallback: equals the name the game currently falls back to	high	yes
 POL_AUS_kingdom_radical_socialist_DEF		$POL_radical_socialist_DEF$	fallback: equals the name the game currently falls back to	high	yes
+POL_commonwealth	Commonwealth	Commonwealth of the Communes Between the Seas	mod: poland_events.650.d (POL - Poland l_english.yml:2891); decision 0004	high	no
+POL_commonwealth_DEF	the Commonwealth	the Commonwealth of the Communes Between the Seas	mod: poland_events.650.d (POL - Poland l_english.yml:2891); decision 0004	high	no
 LIT_LITBEL_monarchy_totalist		$LIT_totalist$	fallback: equals the name the game currently falls back to	high	yes
 LIT_LITBEL_monarchy_totalist_DEF		$LIT_totalist_DEF$	fallback: equals the name the game currently falls back to	high	yes
 LIT_LITBEL_monarchy_syndicalist		$LIT_syndicalist$	fallback: equals the name the game currently falls back to	high	yes
@@ -2829,6 +3091,8 @@ KUR_kingdom_syndicalist		$KUR$	fallback: equals the name the game currently fall
 KUR_kingdom_syndicalist_DEF		$KUR_DEF$	fallback: equals the name the game currently falls back to	high	yes
 KUR_kingdom_radical_socialist		$KUR$	fallback: equals the name the game currently falls back to	high	yes
 KUR_kingdom_radical_socialist_DEF		$KUR_DEF$	fallback: equals the name the game currently falls back to	high	yes
+KDR	Anatolian Kurdistan	State of Anatolian Kurdistan	"mod: ""the State of Kurdistan"" (TUR - Turkey l_english.yml:1145) + the mod name; decision 0004"	medium	no
+KDR_DEF	Anatolian Kurdistan	the State of Anatolian Kurdistan	"mod: ""the State of Kurdistan"" (TUR - Turkey l_english.yml:1145) + the mod name; decision 0004"	medium	no
 SAU_ARA_totalist		$SAU_totalist$	fallback: equals the name the game currently falls back to	high	yes
 SAU_ARA_totalist_DEF		$SAU_totalist_DEF$	fallback: equals the name the game currently falls back to	high	yes
 SAU_ARA_syndicalist		$SAU_syndicalist$	fallback: equals the name the game currently falls back to	high	yes
