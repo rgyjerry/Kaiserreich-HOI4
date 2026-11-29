@@ -1,0 +1,34 @@
+# Kaiserreich fork: peace after a long war.
+# Decision record: fork/decisions/0006-long-war-peace.md
+
+# Blocks with the same name in several on_actions files all run.
+on_actions = {
+	on_weekly_ENG = {
+		effect = { fork_peace_ENG_weekly = yes }
+	}
+	on_weekly_JAP = {
+		effect = { fork_peace_JAP_weekly = yes }
+	}
+
+	# ROOT = attacking side, FROM = defending side.
+	# Records Fengtian's pre-war territory the moment Japan and Germany go to war.
+	on_war_relation_added = {
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						AND = {
+							tag = JAP
+							FROM = { tag = GER }
+						}
+						AND = {
+							tag = GER
+							FROM = { tag = JAP }
+						}
+					}
+				}
+				fork_peace_record_FNG_prewar_states = yes
+			}
+		}
+	}
+}

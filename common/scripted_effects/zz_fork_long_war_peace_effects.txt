@@ -1,0 +1,276 @@
+# Kaiserreich fork: peace after a long war, and the fifth Halifax demand.
+# Decision record: fork/decisions/0006-long-war-peace.md
+
+### Weekly checks ###
+
+# ENG scope, from on_weekly_ENG.
+fork_peace_ENG_weekly = {
+	if = {
+		limit = { fork_peace_ENG_can_ask_GER = yes }
+		set_country_flag = { flag = fork_peace_ENG_cooldown_GER days = 365 }
+		country_event = { id = fork_peace.1 }
+	}
+	if = {
+		limit = { fork_peace_ENG_can_ask_ENT = yes }
+		set_country_flag = { flag = fork_peace_ENG_cooldown_ENT days = 365 }
+		country_event = { id = fork_peace.11 }
+	}
+}
+
+# JAP scope, from on_weekly_JAP.
+fork_peace_JAP_weekly = {
+	if = {
+		limit = { has_war_with = GER }
+		if = {
+			limit = { NOT = { has_global_flag = fork_peace_FNG_prewar_recorded } }
+			fork_peace_record_FNG_prewar_states = yes
+		}
+		if = {
+			limit = { fork_peace_JAP_can_ask_GER = yes }
+			set_country_flag = { flag = fork_peace_JAP_cooldown days = 365 }
+			country_event = { id = fork_peace.21 }
+		}
+	}
+	else_if = {
+		limit = { has_global_flag = fork_peace_FNG_prewar_recorded }
+		fork_peace_clear_FNG_prewar_states = yes
+	}
+}
+
+# Any scope. Records the states Fengtian owns now as its pre-war territory.
+fork_peace_record_FNG_prewar_states = {
+	clear_array = global.fork_peace_FNG_prewar_states
+	if = {
+		limit = { country_exists = FNG }
+		FNG = {
+			every_owned_state = {
+				add_to_array = { global.fork_peace_FNG_prewar_states = THIS }
+			}
+		}
+	}
+	set_global_flag = fork_peace_FNG_prewar_recorded
+}
+
+fork_peace_clear_FNG_prewar_states = {
+	clear_array = global.fork_peace_FNG_prewar_states
+	clr_global_flag = fork_peace_FNG_prewar_recorded
+}
+
+### Union of Britain peace ###
+
+# ROOT = the country that accepted (GER or the Entente leader), FROM = ENG.
+fork_peace_ENG_make_peace = {
+	FROM = {
+		# the other members of ENG's faction still fighting ROOT will be forced to surrender
+		every_other_country = {
+			limit = {
+				is_in_faction_with = PREV
+				NOT = { is_subject_of = PREV }
+				has_war_with = ROOT
+				has_capitulated = no
+			}
+			set_country_flag = { flag = fork_peace_force_capitulate days = 30 }
+		}
+		if = {
+			limit = { is_faction_leader = yes }
+			dismantle_faction = yes
+		}
+		else_if = {
+			limit = { is_in_faction = yes }
+			leave_faction = yes
+		}
+		white_peace_with_ROOT = yes
+	}
+	every_country = {
+		limit = { has_country_flag = fork_peace_force_capitulate }
+		if = {
+			limit = {
+				has_war_with = ROOT
+				has_capitulated = no
+			}
+			force_capitulate = yes
+		}
+		clr_country_flag = fork_peace_force_capitulate
+	}
+	set_global_flag = { flag = fork_peace_protect_ENG days = 3650 }
+}
+
+### Japanese peace ###
+
+# ROOT = GER, FROM = JAP.
+# Japan's side makes peace with Germany's side, except Germany's Chinese allies.
+fork_peace_JAP_make_peace_with_GER = {
+	every_country = {
+		limit = {
+			OR = {
+				tag = FROM
+				is_ally_with = FROM
+			}
+		}
+		every_enemy_country = {
+			limit = {
+				OR = {
+					tag = ROOT
+					is_ally_with = ROOT
+				}
+				is_chinese_tag = no
+			}
+			white_peace = PREV
+		}
+	}
+	524 = { #Taiwan
+		if = {
+			limit = { is_owned_by = FROM }
+			transfer_state_to = ROOT
+		}
+	}
+	537 = { #South Sakhalin
+		if = {
+			limit = { is_owned_by = FROM }
+			transfer_state_to = ROOT
+		}
+	}
+	745 = { #Dalian
+		if = {
+			limit = { is_owned_by = FROM }
+			transfer_state_to = ROOT
+		}
+	}
+	set_global_flag = { flag = fork_peace_protect_JAP days = 3650 }
+}
+
+# ROOT = the Entente leader, FROM = JAP.
+fork_peace_JAP_make_peace_with_ENT = {
+	FROM = { white_peace_with_ROOT = yes }
+	set_global_flag = { flag = fork_peace_protect_JAP days = 3650 }
+}
+
+### Halifax Conference: fifth demand ###
+
+# ROOT = the German ally returning British land (entente_events.323).
+# Only the states ROOT owns are touched.
+fork_halifax_partition_britain = {
+	if = {
+		limit = { has_global_flag = ENT_fork_agree_partition }
+		if = {
+			limit = {
+				any_owned_state = { is_scotland = yes }
+				OR = {
+					NOT = { country_exists = SCO }
+					SCO = { NOT = { has_war_with = ROOT } }
+				}
+			}
+			if = {
+				limit = { NOT = { country_exists = SCO } }
+				set_temp_variable = { fork_new_SCO = 1 }
+			}
+			every_owned_state = {
+				limit = { is_scotland = yes }
+				fork_halifax_remove_british_cores = yes
+				add_core_of = SCO
+				transfer_state_to = SCO
+			}
+			if = {
+				limit = { check_variable = { fork_new_SCO = 1 } }
+				SCO = {
+					SCO_set_up_government = yes
+					transfer_technology_without_doctrines = yes
+				}
+			}
+			set_global_flag = fork_halifax_partition_in_force
+		}
+		if = {
+			limit = {
+				any_owned_state = { is_wales = yes }
+				OR = {
+					NOT = { country_exists = WLS }
+					WLS = { NOT = { has_war_with = ROOT } }
+				}
+			}
+			if = {
+				limit = { NOT = { country_exists = WLS } }
+				set_temp_variable = { fork_new_WLS = 1 }
+			}
+			every_owned_state = {
+				limit = { is_wales = yes }
+				fork_halifax_remove_british_cores = yes
+				add_core_of = WLS
+				transfer_state_to = WLS
+			}
+			if = {
+				limit = { check_variable = { fork_new_WLS = 1 } }
+				WLS = {
+					WLS_set_up_government = yes
+					transfer_technology_without_doctrines = yes
+				}
+			}
+			set_global_flag = fork_halifax_partition_in_force
+		}
+	}
+}
+
+# ROOT = the German ally returning French land (entente_events.322).
+# Belgium first (the BLG alias), then Wallonia, then Flanders; a recipient at war with ROOT is skipped.
+fork_halifax_partition_france = {
+	if = {
+		limit = {
+			has_global_flag = ENT_fork_agree_partition
+			any_owned_state = {
+				OR = {
+					state = 980 #Lille
+					state = 17 #Pas-de-Calais
+				}
+			}
+		}
+		if = {
+			limit = {
+				country_exists = BLG
+				BLG = { NOT = { has_war_with = ROOT } }
+			}
+			BLG = { fork_halifax_take_lille_calais = yes }
+		}
+		else_if = {
+			limit = {
+				country_exists = WAL
+				WAL = { NOT = { has_war_with = ROOT } }
+			}
+			WAL = { fork_halifax_take_lille_calais = yes }
+		}
+		else_if = {
+			limit = {
+				country_exists = FLA
+				FLA = { NOT = { has_war_with = ROOT } }
+			}
+			FLA = { fork_halifax_take_lille_calais = yes }
+		}
+	}
+}
+
+# Country scope: the recipient. ROOT = the current owner.
+# The recipient gets cores, so KR's entente_events.322 and .329 do not hand the states on to France.
+fork_halifax_take_lille_calais = {
+	every_state = {
+		limit = {
+			OR = {
+				state = 980 #Lille
+				state = 17 #Pas-de-Calais
+			}
+			is_owned_by = ROOT
+		}
+		remove_core_of = NFA
+		remove_core_of = FRA
+		remove_claim_by = NFA
+		remove_claim_by = FRA
+		add_core_of = PREV
+		transfer_state_to = PREV
+	}
+	set_global_flag = fork_halifax_partition_in_force
+}
+
+# State scope.
+fork_halifax_remove_british_cores = {
+	remove_core_of = IMP
+	remove_core_of = ENG
+	remove_claim_by = IMP
+	remove_claim_by = ENG
+}

@@ -1,0 +1,66 @@
+# Kaiserreich fork: AI countries leave alone those who just made peace.
+# Decision record: fork/decisions/0006-long-war-peace.md
+
+# Ten years after the Union of Britain's peace (fork_peace.2 or fork_peace.12)
+fork_peace_protect_ENG = {
+	allowed = {
+		NOT = { original_tag = ENG }
+	}
+	enable = {
+		has_global_flag = fork_peace_protect_ENG
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = declare_war
+		id = "ENG"
+		value = -10000
+	}
+}
+
+# Ten years after Japan's peace (fork_peace.22 or fork_peace.32)
+fork_peace_protect_JAP = {
+	allowed = {
+		NOT = { original_tag = JAP }
+	}
+	enable = {
+		has_global_flag = fork_peace_protect_JAP
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = declare_war
+		id = "JAP"
+		value = -10000
+	}
+}
+
+# After the Halifax partition is carried out, until Germany betrays the terms
+fork_halifax_partition_no_war = {
+	allowed = {
+		OR = {
+			original_tag = IMP
+			original_tag = NFA
+		}
+	}
+	enable = {
+		has_global_flag = fork_halifax_partition_in_force
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = declare_war
+		id = "SCO"
+		value = -10000
+	}
+	ai_strategy = {
+		type = declare_war
+		id = "WLS"
+		value = -10000
+	}
+	ai_strategy = {
+		type = declare_war
+		id = "GER"
+		value = -10000
+	}
+}

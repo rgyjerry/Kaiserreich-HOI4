@@ -1,0 +1,95 @@
+# Kaiserreich fork: peace after a long war, and the fifth Halifax demand.
+# Decision record: fork/decisions/0006-long-war-peace.md
+
+### Union of Britain ###
+
+# Any scope. The Commune of France has capitulated or no longer exists.
+fork_peace_france_has_fallen = {
+	custom_trigger_tooltip = {
+		tooltip = fork_peace_france_has_fallen_tt
+		OR = {
+			NOT = { country_exists = FRA }
+			FRA = { has_capitulated = yes }
+		}
+	}
+}
+
+# Any scope. ENG fully controls every state on the island of Great Britain
+# (the start-date ENG states without Isle of Man, Orkney & Shetland, Ascension and Saint Helena).
+fork_peace_ENG_holds_great_britain = {
+	custom_trigger_tooltip = {
+		tooltip = fork_peace_ENG_holds_great_britain_tt
+		1108 = { is_fully_controlled_by = ENG } #Cumbria
+		1121 = { is_fully_controlled_by = ENG } #Aireshire
+		1122 = { is_fully_controlled_by = ENG } #Wessex
+		1123 = { is_fully_controlled_by = ENG } #West Country
+		120 = { is_fully_controlled_by = ENG } #Scottish Highlands
+		121 = { is_fully_controlled_by = ENG } #Lothian
+		122 = { is_fully_controlled_by = ENG } #South Wales
+		123 = { is_fully_controlled_by = ENG } #Cornwall
+		125 = { is_fully_controlled_by = ENG } #East Anglia
+		126 = { is_fully_controlled_by = ENG } #Greater London
+		127 = { is_fully_controlled_by = ENG } #Home Provinces
+		128 = { is_fully_controlled_by = ENG } #West Midlands
+		129 = { is_fully_controlled_by = ENG } #East Midlands
+		130 = { is_fully_controlled_by = ENG } #Yorkshire
+		131 = { is_fully_controlled_by = ENG } #Northumbria
+		132 = { is_fully_controlled_by = ENG } #Salfordshire
+		133 = { is_fully_controlled_by = ENG } #Strathclyde
+		136 = { is_fully_controlled_by = ENG } #Grampian
+		338 = { is_fully_controlled_by = ENG } #Avon
+		957 = { is_fully_controlled_by = ENG } #North Wales
+	}
+}
+
+# ENG scope. Conditions shared by both requests.
+fork_peace_ENG_base_conditions = {
+	original_tag = ENG
+	has_capitulated = no
+	fork_peace_france_has_fallen = yes
+	fork_peace_ENG_holds_great_britain = yes
+}
+
+# ENG scope. May ask Germany for peace.
+fork_peace_ENG_can_ask_GER = {
+	fork_peace_ENG_base_conditions = yes
+	country_exists = GER
+	has_war_with = GER
+	war_length_with = { tag = GER months > 47 }
+	NOT = { has_country_flag = fork_peace_ENG_cooldown_GER }
+}
+
+# ENG scope. May ask the Entente leader for peace.
+fork_peace_ENG_can_ask_ENT = {
+	fork_peace_ENG_base_conditions = yes
+	country_exists = ENT
+	has_war_with = ENT
+	ENT = { war_length_with = { tag = ENG months > 47 } } #scoped, as the alias may not work as a tag value
+	NOT = { has_country_flag = fork_peace_ENG_cooldown_ENT }
+}
+
+### Japan ###
+
+# Any scope. A state that Fengtian owned when Japan and Germany went to war is not fully
+# controlled by its owner, and the owner is not at war with Japan.
+fork_peace_JAP_fengtian_invaded = {
+	custom_trigger_tooltip = {
+		tooltip = fork_peace_JAP_fengtian_invaded_tt
+		has_global_flag = fork_peace_FNG_prewar_recorded
+		any_of_scopes = {
+			array = global.fork_peace_FNG_prewar_states
+			owner = { NOT = { has_war_with = JAP } }
+			NOT = { is_fully_controlled_by = owner }
+		}
+	}
+}
+
+# JAP scope. May ask Germany for peace.
+fork_peace_JAP_can_ask_GER = {
+	original_tag = JAP
+	has_capitulated = no
+	country_exists = GER
+	has_war_with = GER
+	fork_peace_JAP_fengtian_invaded = yes
+	NOT = { has_country_flag = fork_peace_JAP_cooldown }
+}

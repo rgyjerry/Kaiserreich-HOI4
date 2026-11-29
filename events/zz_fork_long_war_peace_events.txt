@@ -1,0 +1,669 @@
+###########################
+# Kaiserreich fork: peace after a long war, and the fifth Halifax demand
+# Decision record: fork/decisions/0006-long-war-peace.md
+###########################
+
+add_namespace = fork_peace
+
+### Union of Britain and Germany ###
+
+# ENG: ask Germany for peace? (fired by fork_peace_ENG_weekly)
+country_event = {
+	id = fork_peace.1
+	title = fork_peace.1.t
+	desc = fork_peace.1.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+
+	option = { #Ask for peace
+		log = "[GetLogInfo]: event fork_peace.1 option fork_peace.1.a"
+		name = fork_peace.1.a
+		ai_chance = { base = 100 }
+		GER = { country_event = { id = fork_peace.2 days = 1 } }
+	}
+	option = { #Fight on
+		log = "[GetLogInfo]: event fork_peace.1 option fork_peace.1.b"
+		name = fork_peace.1.b
+		ai_chance = { base = 0 }
+		custom_effect_tooltip = fork_peace_cooldown_tt
+	}
+}
+
+# GER: Britain asks for peace
+country_event = {
+	id = fork_peace.2
+	title = fork_peace.2.t
+	desc = fork_peace.2.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+
+	trigger = {
+		has_war_with = FROM
+	}
+
+	option = { #Accept
+		log = "[GetLogInfo]: event fork_peace.2 option fork_peace.2.a"
+		name = fork_peace.2.a
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = fork_peace_ENG_make_peace_tt
+		custom_effect_tooltip = fork_peace_protect_ENG_tt
+		hidden_effect = {
+			fork_peace_ENG_make_peace = yes
+			FROM = { country_event = { id = fork_peace.3 days = 1 } }
+			news_event = { id = fork_peace.5 days = 1 }
+		}
+	}
+	option = { #Refuse
+		log = "[GetLogInfo]: event fork_peace.2 option fork_peace.2.b"
+		name = fork_peace.2.b
+		ai_chance = { base = 0 }
+		FROM = { country_event = { id = fork_peace.4 days = 1 } }
+	}
+}
+
+# ENG: Germany accepts
+country_event = {
+	id = fork_peace.3
+	title = fork_peace.3.t
+	desc = fork_peace.3.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+
+	option = {
+		log = "[GetLogInfo]: event fork_peace.3 option fork_peace.3.a"
+		name = fork_peace.3.a
+	}
+}
+
+# ENG: Germany refuses
+country_event = {
+	id = fork_peace.4
+	title = fork_peace.4.t
+	desc = fork_peace.4.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+
+	option = {
+		log = "[GetLogInfo]: event fork_peace.4 option fork_peace.4.a"
+		name = fork_peace.4.a
+		custom_effect_tooltip = fork_peace_cooldown_tt
+	}
+}
+
+# News: Britain and Germany make peace
+news_event = {
+	id = fork_peace.5
+	immediate = { log = "[GetLogInfo]: event fork_peace.5" }
+	title = fork_peace.5.t
+	desc = fork_peace.5.d
+	picture = GFX_news_event_GER_peacewithhonour
+
+	major = yes
+	is_triggered_only = yes
+
+	trigger = { wants_world_news = yes } #Global news event
+
+	option = {
+		name = fork_peace.5.a
+		trigger = { original_tag = ENG }
+	}
+	option = {
+		name = fork_peace.5.b
+		trigger = { original_tag = GER }
+	}
+	option = {
+		name = fork_peace.5.c
+		trigger = {
+			NOT = {
+				original_tag = ENG
+				original_tag = GER
+			}
+		}
+	}
+}
+
+### Union of Britain and the Entente ###
+
+# ENG: ask the Entente for peace? (fired by fork_peace_ENG_weekly)
+country_event = {
+	id = fork_peace.11
+	title = fork_peace.11.t
+	desc = fork_peace.11.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+
+	option = { #Ask for peace
+		log = "[GetLogInfo]: event fork_peace.11 option fork_peace.11.a"
+		name = fork_peace.11.a
+		ai_chance = { base = 100 }
+		ENT = { country_event = { id = fork_peace.12 days = 1 } }
+	}
+	option = { #Fight on
+		log = "[GetLogInfo]: event fork_peace.11 option fork_peace.11.b"
+		name = fork_peace.11.b
+		ai_chance = { base = 0 }
+		custom_effect_tooltip = fork_peace_cooldown_tt
+	}
+}
+
+# Entente leader: Britain asks for peace
+country_event = {
+	id = fork_peace.12
+	title = fork_peace.12.t
+	desc = fork_peace.12.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+
+	trigger = {
+		has_war_with = FROM
+	}
+
+	option = { #Accept
+		log = "[GetLogInfo]: event fork_peace.12 option fork_peace.12.a"
+		name = fork_peace.12.a
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = fork_peace_ENG_make_peace_tt
+		custom_effect_tooltip = fork_peace_protect_ENG_tt
+		hidden_effect = {
+			fork_peace_ENG_make_peace = yes
+			FROM = { country_event = { id = fork_peace.13 days = 1 } }
+			news_event = { id = fork_peace.15 days = 1 }
+		}
+	}
+	option = { #Refuse
+		log = "[GetLogInfo]: event fork_peace.12 option fork_peace.12.b"
+		name = fork_peace.12.b
+		ai_chance = { base = 0 }
+		FROM = { country_event = { id = fork_peace.14 days = 1 } }
+	}
+}
+
+# ENG: the Entente accepts
+country_event = {
+	id = fork_peace.13
+	title = fork_peace.13.t
+	desc = fork_peace.13.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+
+	option = {
+		log = "[GetLogInfo]: event fork_peace.13 option fork_peace.13.a"
+		name = fork_peace.13.a
+	}
+}
+
+# ENG: the Entente refuses
+country_event = {
+	id = fork_peace.14
+	title = fork_peace.14.t
+	desc = fork_peace.14.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+
+	option = {
+		log = "[GetLogInfo]: event fork_peace.14 option fork_peace.14.a"
+		name = fork_peace.14.a
+		custom_effect_tooltip = fork_peace_cooldown_tt
+	}
+}
+
+# News: Britain and the Entente make peace
+news_event = {
+	id = fork_peace.15
+	immediate = { log = "[GetLogInfo]: event fork_peace.15" }
+	title = fork_peace.15.t
+	desc = fork_peace.15.d
+	picture = GFX_news_event_CAN_conference
+
+	major = yes
+	is_triggered_only = yes
+
+	trigger = { wants_world_news = yes } #Global news event
+
+	option = {
+		name = fork_peace.15.a
+		trigger = { original_tag = ENG }
+	}
+	option = {
+		name = fork_peace.15.b
+		trigger = {
+			OR = {
+				tag = FROM
+				is_in_faction_with = FROM
+			}
+		}
+	}
+	option = {
+		name = fork_peace.15.c
+		trigger = {
+			NOT = {
+				original_tag = ENG
+				tag = FROM
+				is_in_faction_with = FROM
+			}
+		}
+	}
+}
+
+### Japan and Germany ###
+
+# JAP: ask Germany for peace? (fired by fork_peace_JAP_weekly)
+country_event = {
+	id = fork_peace.21
+	title = fork_peace.21.t
+	desc = fork_peace.21.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+
+	option = { #Ask for peace
+		log = "[GetLogInfo]: event fork_peace.21 option fork_peace.21.a"
+		name = fork_peace.21.a
+		ai_chance = { base = 100 }
+		GER = { country_event = { id = fork_peace.22 days = 1 } }
+		if = {
+			limit = { has_war_with = ENT }
+			ENT = { country_event = { id = fork_peace.32 days = 1 } }
+		}
+	}
+	option = { #Fight on
+		log = "[GetLogInfo]: event fork_peace.21 option fork_peace.21.b"
+		name = fork_peace.21.b
+		ai_chance = { base = 0 }
+		custom_effect_tooltip = fork_peace_cooldown_tt
+	}
+}
+
+# GER: Japan asks for peace
+country_event = {
+	id = fork_peace.22
+	title = fork_peace.22.t
+	desc = fork_peace.22.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+
+	trigger = {
+		has_war_with = FROM
+	}
+
+	option = { #Accept
+		log = "[GetLogInfo]: event fork_peace.22 option fork_peace.22.a"
+		name = fork_peace.22.a
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = fork_peace_JAP_peace_GER_tt
+		custom_effect_tooltip = fork_peace_JAP_colonies_tt
+		custom_effect_tooltip = fork_peace_protect_JAP_tt
+		hidden_effect = {
+			fork_peace_JAP_make_peace_with_GER = yes
+			FROM = { country_event = { id = fork_peace.23 days = 1 } }
+			news_event = { id = fork_peace.25 days = 1 }
+		}
+	}
+	option = { #Refuse
+		log = "[GetLogInfo]: event fork_peace.22 option fork_peace.22.b"
+		name = fork_peace.22.b
+		ai_chance = { base = 0 }
+		FROM = { country_event = { id = fork_peace.24 days = 1 } }
+	}
+}
+
+# JAP: Germany accepts
+country_event = {
+	id = fork_peace.23
+	title = fork_peace.23.t
+	desc = fork_peace.23.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+
+	option = {
+		log = "[GetLogInfo]: event fork_peace.23 option fork_peace.23.a"
+		name = fork_peace.23.a
+	}
+}
+
+# JAP: Germany refuses
+country_event = {
+	id = fork_peace.24
+	title = fork_peace.24.t
+	desc = fork_peace.24.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+
+	option = {
+		log = "[GetLogInfo]: event fork_peace.24 option fork_peace.24.a"
+		name = fork_peace.24.a
+		custom_effect_tooltip = fork_peace_cooldown_tt
+	}
+}
+
+# News: Japan and Germany make peace
+news_event = {
+	id = fork_peace.25
+	immediate = { log = "[GetLogInfo]: event fork_peace.25" }
+	title = fork_peace.25.t
+	desc = fork_peace.25.d
+	picture = GFX_news_event_JAP_germany_peace
+
+	major = yes
+	is_triggered_only = yes
+
+	trigger = { wants_world_news = yes } #Global news event
+
+	option = {
+		name = fork_peace.25.a
+		trigger = { original_tag = JAP }
+	}
+	option = {
+		name = fork_peace.25.b
+		trigger = { original_tag = GER }
+	}
+	option = {
+		name = fork_peace.25.c
+		trigger = {
+			NOT = {
+				original_tag = JAP
+				original_tag = GER
+			}
+		}
+	}
+}
+
+### Japan and the Entente ###
+
+# Entente leader: Japan asks for peace (sent with fork_peace.21)
+country_event = {
+	id = fork_peace.32
+	title = fork_peace.32.t
+	desc = fork_peace.32.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+
+	trigger = {
+		has_war_with = FROM
+	}
+
+	option = { #Accept
+		log = "[GetLogInfo]: event fork_peace.32 option fork_peace.32.a"
+		name = fork_peace.32.a
+		ai_chance = { base = 100 }
+		custom_effect_tooltip = fork_peace_JAP_peace_ENT_tt
+		custom_effect_tooltip = fork_peace_protect_JAP_tt
+		hidden_effect = {
+			fork_peace_JAP_make_peace_with_ENT = yes
+			FROM = { country_event = { id = fork_peace.33 days = 1 } }
+			news_event = { id = fork_peace.35 days = 1 }
+		}
+	}
+	option = { #Refuse
+		log = "[GetLogInfo]: event fork_peace.32 option fork_peace.32.b"
+		name = fork_peace.32.b
+		ai_chance = { base = 0 }
+		FROM = { country_event = { id = fork_peace.34 days = 1 } }
+	}
+}
+
+# JAP: the Entente accepts
+country_event = {
+	id = fork_peace.33
+	title = fork_peace.33.t
+	desc = fork_peace.33.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+
+	option = {
+		log = "[GetLogInfo]: event fork_peace.33 option fork_peace.33.a"
+		name = fork_peace.33.a
+	}
+}
+
+# JAP: the Entente refuses
+country_event = {
+	id = fork_peace.34
+	title = fork_peace.34.t
+	desc = fork_peace.34.d
+	picture = GFX_report_event_generic_diplomacy3
+
+	is_triggered_only = yes
+
+	option = {
+		log = "[GetLogInfo]: event fork_peace.34 option fork_peace.34.a"
+		name = fork_peace.34.a
+	}
+}
+
+# News: Japan and the Entente make peace
+news_event = {
+	id = fork_peace.35
+	immediate = { log = "[GetLogInfo]: event fork_peace.35" }
+	title = fork_peace.35.t
+	desc = fork_peace.35.d
+	picture = GFX_news_event_JAP_entente_peace
+
+	major = yes
+	is_triggered_only = yes
+
+	trigger = { wants_world_news = yes } #Global news event
+
+	option = {
+		name = fork_peace.35.a
+		trigger = { original_tag = JAP }
+	}
+	option = {
+		name = fork_peace.35.b
+		trigger = {
+			OR = {
+				tag = FROM
+				is_in_faction_with = FROM
+			}
+		}
+	}
+	option = {
+		name = fork_peace.35.c
+		trigger = {
+			NOT = {
+				original_tag = JAP
+				tag = FROM
+				is_in_faction_with = FROM
+			}
+		}
+	}
+}
+
+### Halifax Conference: fifth demand ###
+
+# Entente leader: Germany demands that Britain and France be divided (from entente_events.305)
+country_event = {
+	id = fork_peace.41
+	title = fork_peace.41.t
+	desc = fork_peace.41.d
+	picture = GFX_report_event_generic_conference1
+
+	is_triggered_only = yes
+	timeout_days = 4
+
+	trigger = {
+		ENT = {
+			OR = {
+				tag = CAN
+				tag = NFA
+				tag = GBR
+			}
+			is_faction_leader = yes
+			has_war_with = FRA
+			NOT = { has_war_with = GER }
+		}
+		GER = {
+			is_faction_leader = yes
+			has_war_with = FRA
+		}
+	}
+
+	option = { #Refuse
+		log = "[GetLogInfo]: event fork_peace.41 option fork_peace.41.a"
+		name = fork_peace.41.a
+		ai_chance = {
+			base = 60
+			modifier = {
+				factor = 0
+				has_game_rule = { rule = CAN_halifax option = CAN_HALIFAX_GER }
+			}
+		}
+		GER = {
+			add_opinion_modifier = { target = ROOT modifier = KR_disapproves_of_govt }
+			country_event = { id = fork_peace.42 days = 1 }
+		}
+	}
+	option = { #Agree
+		log = "[GetLogInfo]: event fork_peace.41 option fork_peace.41.b"
+		name = fork_peace.41.b
+		ai_chance = { base = 40 }
+		custom_effect_tooltip = fork_halifax_partition_terms_tt
+		set_country_flag = ENT_fork_agree_partition
+		GER = {
+			add_opinion_modifier = { target = ROOT modifier = KR_approves_of_govt }
+			country_event = { id = fork_peace.43 days = 1 }
+		}
+	}
+}
+
+# GER: the Entente refuses
+country_event = {
+	id = fork_peace.42
+	title = fork_peace.42.t
+	desc = fork_peace.42.d
+	picture = GFX_report_event_generic_conference1
+
+	is_triggered_only = yes
+	timeout_days = 4
+
+	trigger = {
+		ENT = {
+			OR = {
+				tag = CAN
+				tag = NFA
+				tag = GBR
+			}
+			is_faction_leader = yes
+			has_war_with = FRA
+			NOT = { has_war_with = GER }
+		}
+		GER = {
+			is_faction_leader = yes
+			has_war_with = FRA
+		}
+	}
+
+	option = { #That's it, then
+		log = "[GetLogInfo]: event fork_peace.42 option fork_peace.42.a"
+		name = fork_peace.42.a
+		ai_chance = {
+			base = 25
+			modifier = {
+				factor = 0.5
+				has_war_with = RUS
+			}
+			modifier = {
+				factor = 0
+				has_game_rule = { rule = CAN_halifax option = CAN_HALIFAX_ENT }
+			}
+		}
+		ENT = {
+			set_country_flag = ENT_fork_refuse_partition
+			news_event = entente_events.320
+			hidden_effect = { country_event = entente_events.328 }
+		}
+	}
+	option = { #Put it aside
+		log = "[GetLogInfo]: event fork_peace.42 option fork_peace.42.b"
+		name = fork_peace.42.b
+		ai_chance = { base = 75 }
+		add_political_power = -25
+		country_event = entente_events.305
+	}
+}
+
+# GER (major): the Entente agrees
+country_event = {
+	id = fork_peace.43
+	title = fork_peace.43.t
+	desc = fork_peace.43.d
+	picture = GFX_report_event_generic_conference2
+
+	is_triggered_only = yes
+	major = yes
+
+	show_major = {
+		OR = {
+			is_in_faction_with = ENT
+			is_in_faction_with = GER
+		}
+	}
+
+	trigger = {
+		ENT = {
+			OR = {
+				tag = CAN
+				tag = NFA
+				tag = GBR
+			}
+			is_faction_leader = yes
+			has_war_with = FRA
+			NOT = { has_war_with = GER }
+		}
+		GER = {
+			is_faction_leader = yes
+			has_war_with = FRA
+		}
+	}
+
+	option = {
+		log = "[GetLogInfo]: event fork_peace.43 option fork_peace.43.a"
+		name = fork_peace.43.a
+		trigger = { tag = ENT }
+	}
+	option = {
+		log = "[GetLogInfo]: event fork_peace.43 option fork_peace.43.b"
+		name = fork_peace.43.b
+		trigger = { tag = GER }
+		add_political_power = 25
+		country_event = { id = entente_events.305 days = 1 }
+	}
+	option = {
+		log = "[GetLogInfo]: event fork_peace.43 option fork_peace.43.c"
+		name = fork_peace.43.c
+		trigger = {
+			OR = {
+				tag = GBR
+				tag = CAN
+				tag = NFA
+			}
+			NOT = { tag = ENT }
+		}
+	}
+	option = {
+		log = "[GetLogInfo]: event fork_peace.43 option fork_peace.43.e"
+		name = fork_peace.43.e
+		trigger = {
+			NOT = {
+				tag = ENT
+				tag = GER
+				tag = GBR
+				tag = CAN
+				tag = NFA
+			}
+		}
+	}
+}
