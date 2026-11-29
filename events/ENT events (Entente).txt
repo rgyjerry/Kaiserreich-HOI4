@@ -6561,6 +6561,7 @@ country_event = {
 				has_country_flag = GER_conf_demand_france_mitt
 				has_country_flag = GER_conf_demand_colonies
 				has_country_flag = GER_conf_demand_northireland
+				has_country_flag = GER_conf_demand_fork_partition # fork 0006
 			}
 		}
 	}
@@ -6572,6 +6573,7 @@ country_event = {
 				has_country_flag = GER_conf_demand_france_mitt
 				has_country_flag = GER_conf_demand_colonies
 				has_country_flag = GER_conf_demand_northireland
+				has_country_flag = GER_conf_demand_fork_partition # fork 0006
 			}
 		}
 	}
@@ -6583,6 +6585,7 @@ country_event = {
 				has_country_flag = GER_conf_demand_france_mitt
 				has_country_flag = GER_conf_demand_colonies
 				has_country_flag = GER_conf_demand_northireland
+				has_country_flag = GER_conf_demand_fork_partition # fork 0006
 			}
 		}
 	}
@@ -6594,6 +6597,7 @@ country_event = {
 				has_country_flag = GER_conf_demand_france_mitt
 				has_country_flag = GER_conf_demand_colonies
 				has_country_flag = GER_conf_demand_northireland
+				has_country_flag = GER_conf_demand_fork_partition # fork 0006
 			}
 		}
 	}
@@ -6711,6 +6715,30 @@ country_event = {
 			}
 		}
 	}
+	option = { # fork 0006
+		log = "[GetLogInfo]: event entente_events.305 option entente_events.305.fork_partition"
+		name = entente_events.305.fork_partition # Britain keeps only England, France cedes Lille and Pas-de-Calais
+		trigger = {
+			NOT = { has_war_with = NFA }
+			NFA = { is_in_faction_with = ENT }
+			OR = {
+				GBR = { is_in_faction_with = ENT }
+				CAN = { is_in_faction_with = ENT }
+			}
+			NOT = { has_country_flag = GER_conf_demand_fork_partition }
+		}
+		ai_chance = {
+			base = 20
+			modifier = {
+				factor = 0.1
+				has_game_rule = { rule = CAN_halifax option = CAN_HALIFAX_ENT }
+			}
+		}
+		set_country_flag = GER_conf_demand_fork_partition
+		ENT = {
+			country_event = { id = fork_peace.41 days = 1 }
+		}
+	}
 	option = {
 		log = "[GetLogInfo]: event entente_events.305 option entente_events.305.f"
 		name = entente_events.305.f # We're good to proceed
@@ -6800,6 +6828,7 @@ country_event = {
 				has_country_flag = GER_conf_demand_france_mitt
 				has_country_flag = GER_conf_demand_colonies
 				has_country_flag = GER_conf_demand_northireland
+				has_country_flag = GER_conf_demand_fork_partition # fork 0006
 			}
 		}
 		country_event = { id = entente_events.306 days = 1 }
@@ -7943,6 +7972,10 @@ news_event = {
 		text = entente_events.320.d.northire
 		trigger = { ENT = { has_country_flag = ENT_britain_refuse_northire } }
 	}
+	desc = { # fork 0006
+		text = entente_events.320.d.fork_partition
+		trigger = { ENT = { has_country_flag = ENT_fork_refuse_partition } }
+	}
 
 	trigger = { wants_world_news = yes } #Global news event
 
@@ -8048,6 +8081,7 @@ country_event = {
 	option = {
 		log = "[GetLogInfo]: event entente_events.322 option entente_events.322.a"
 		name = entente_events.322.a
+		fork_halifax_partition_france = yes # fork 0006
 		if = {
 			limit = {
 				NFA = {
@@ -8090,6 +8124,8 @@ country_event = {
 	option = {
 		log = "[GetLogInfo]: event entente_events.322 option entente_events.322.b"
 		name = entente_events.322.b
+		clr_global_flag = ENT_fork_agree_partition # fork 0006
+		clr_global_flag = fork_halifax_partition_in_force # fork 0006
 		trigger = { is_valid_peace_target = yes }
 		ai_chance = { base = 0 }
 		add_political_power = -250
@@ -8153,6 +8189,7 @@ country_event = {
 	option = {
 		log = "[GetLogInfo]: event entente_events.323 option entente_events.323.a"
 		name = entente_events.323.a
+		fork_halifax_partition_britain = yes # fork 0006
 		if = {
 			limit = {
 				GBR = {
@@ -8202,6 +8239,8 @@ country_event = {
 	option = {
 		log = "[GetLogInfo]: event entente_events.323 option entente_events.323.b"
 		name = entente_events.323.b
+		clr_global_flag = ENT_fork_agree_partition # fork 0006
+		clr_global_flag = fork_halifax_partition_in_force # fork 0006
 		trigger = { is_valid_peace_target = yes }
 		ai_chance = { base = 0 }
 		add_political_power = -250
@@ -8304,6 +8343,12 @@ country_event = {
 			clr_country_flag = ENT_britain_agree_northire
 			set_global_flag = ENT_britain_agree_northire
 		}
+		clr_country_flag = ENT_fork_refuse_partition # fork 0006
+		if = { # fork 0006
+			limit = { has_country_flag = ENT_fork_agree_partition }
+			clr_country_flag = ENT_fork_agree_partition
+			set_global_flag = ENT_fork_agree_partition
+		}
 		every_country = {
 			limit = { is_in_faction_with = GER }
 			add_opinion_modifier = { target = ROOT modifier = CAN_halifax_conference }
@@ -8334,6 +8379,7 @@ country_event = {
 		clr_country_flag = GER_conf_demand_france_mitt
 		clr_country_flag = GER_conf_demand_colonies
 		clr_country_flag = GER_conf_demand_northireland
+		clr_country_flag = GER_conf_demand_fork_partition # fork 0006
 		set_global_flag = GER_stay_out_france_uk
 		every_country = {
 			limit = { is_in_faction_with = ENT }
@@ -8409,11 +8455,14 @@ country_event = {
 		clr_country_flag = ENT_agree_colonies
 		clr_country_flag = ENT_britain_refuse_northire
 		clr_country_flag = ENT_britain_agree_northire
+		clr_country_flag = ENT_fork_refuse_partition # fork 0006
+		clr_country_flag = ENT_fork_agree_partition # fork 0006
 		GER = {
 			clr_country_flag = GER_conf_demand_alsace
 			clr_country_flag = GER_conf_demand_france_mitt
 			clr_country_flag = GER_conf_demand_colonies
 			clr_country_flag = GER_conf_demand_northireland
+			clr_country_flag = GER_conf_demand_fork_partition # fork 0006
 		}
 	}
 }
@@ -8494,6 +8543,8 @@ country_event = {
 			clr_global_flag = GER_stay_out_france_uk
 			clr_global_flag = ENT_britain_agree_northire
 			clr_global_flag = ENT_agree_colonies
+			clr_global_flag = ENT_fork_agree_partition # fork 0006
+			clr_global_flag = fork_halifax_partition_in_force # fork 0006
 			if = {
 				limit = { has_global_flag = ENT_france_agree_mittel }
 				clr_global_flag = ENT_france_agree_mittel
@@ -8560,6 +8611,8 @@ country_event = {
 		log = "[GetLogInfo]: event entente_events.332 option entente_events.332.a"
 		name = entente_events.332.a
 		clr_global_flag = GER_stay_out_france_uk
+		clr_global_flag = ENT_fork_agree_partition # fork 0006
+		clr_global_flag = fork_halifax_partition_in_force # fork 0006
 		clr_global_flag = ENT_britain_agree_northire
 		clr_global_flag = ENT_agree_colonies
 		clr_global_flag = ENT_france_agree_alsace
