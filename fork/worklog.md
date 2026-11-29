@@ -9,7 +9,8 @@ One entry per session, newest first.
 - Decision record: `fork/decisions/0006-long-war-peace.md`. Its context section lists KR's nearby mechanisms (Treaty of London, East Asia peace, Hong Kong and Pacific peace), which stay as they are.
 - New fork files: one each in events, scripted triggers, scripted effects, on_actions, AI strategy and localisation. The upstream `events/ENT events (Entente).txt` has 23 lines marked `# fork 0006`. `AGENTS.md` now lists `events/` and `common/ai_strategy/` fork files and the marker convention.
 - Verification: a static check (brace balance, event ids, localisation keys, scripted names) and an adversarial review by an Opus sub-agent. Its findings were confirmed against the files and fixed: Scotland and Wales got no cores; KR's event 322 would have handed Lille and Pas-de-Calais to France; cores and the no-war flag were changed even when nothing was transferred; KR's events 330 and 332 did not clear the new flags; and the Entente news options were wrong. Not tested in game; the tests are in `fork/backlog.md`.
-- Commits: `966b0b56` (decision record), `74b18ac2` (fork files), `d049fe73` (Entente events), and the commit that adds this entry.
+- Commits: `966b0b56` (decision record), `74b18ac2` (fork files), `d049fe73` (Entente events), `140d3b37` (this entry, backlog, `AGENTS.md`).
+- After review, the user chose to count only Germany's side for Japan's request. The trigger now needs a German-side controller of most of the state, or a partly lost state whose owner fights only Germany's side. The decision record, the event text and the backlog are updated, in the commit that adds this line.
 
 ## 2026-11-28 — In-game check of group C
 

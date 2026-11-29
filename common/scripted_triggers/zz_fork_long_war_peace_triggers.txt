@@ -70,8 +70,18 @@ fork_peace_ENG_can_ask_ENT = {
 
 ### Japan ###
 
-# Any scope. A state that Fengtian owned when Japan and Germany went to war is not fully
-# controlled by its owner, and the owner is not at war with Japan.
+# Country scope. GER or a country allied with it (faction member or subject).
+fork_peace_is_german_side = {
+	OR = {
+		tag = GER
+		is_ally_with = GER
+	}
+}
+
+# Any scope. Germany's side has entered a state that Fengtian owned when Japan and Germany went to war.
+# The engine cannot tell who controls each province of a state, so this is true when either
+# - Germany's side controls most of the state, or
+# - the state is not fully held by its owner and every enemy of the owner is on Germany's side.
 fork_peace_JAP_fengtian_invaded = {
 	custom_trigger_tooltip = {
 		tooltip = fork_peace_JAP_fengtian_invaded_tt
@@ -79,7 +89,16 @@ fork_peace_JAP_fengtian_invaded = {
 		any_of_scopes = {
 			array = global.fork_peace_FNG_prewar_states
 			owner = { NOT = { has_war_with = JAP } }
-			NOT = { is_fully_controlled_by = owner }
+			OR = {
+				controller = { fork_peace_is_german_side = yes }
+				AND = {
+					NOT = { is_fully_controlled_by = owner }
+					owner = {
+						has_war_with = GER
+						all_enemy_country = { fork_peace_is_german_side = yes }
+					}
+				}
+			}
 		}
 	}
 }

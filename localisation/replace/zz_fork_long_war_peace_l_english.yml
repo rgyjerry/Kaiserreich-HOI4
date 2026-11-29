@@ -5,7 +5,7 @@
  ### Tooltips ###
  fork_peace_france_has_fallen_tt: "The §YCommune of France§! has capitulated or no longer exists"
  fork_peace_ENG_holds_great_britain_tt: "[ENG.GetNameDefCap] fully controls every state on the island of Great Britain"
- fork_peace_JAP_fengtian_invaded_tt: "An enemy of [JAP.GetNameDef] has entered land that [FNG.GetNameDef] held before the war with [GER.GetNameDef]"
+ fork_peace_JAP_fengtian_invaded_tt: "[GER.GetNameDefCap] or its allies have entered land that [FNG.GetNameDef] held before the war with [GER.GetNameDef]"
  fork_peace_cooldown_tt: "We can raise the question of peace again in §Yone year§!."
  fork_peace_ENG_make_peace_tt: "[FROM.GetNameDefCap] leaves its faction and makes a §Ywhite peace§! with our side.\nThe members of its faction still at war with us will §Rcapitulate§!."
  fork_peace_protect_ENG_tt: "For §Y10 years§!, AI nations will not declare war on [FROM.GetNameDef]."
@@ -59,7 +59,7 @@
 
  ### Japan asks Germany ###
  fork_peace.21.t: "Peace with Germany?"
- fork_peace.21.d: "The war against [GER.GetNameDef] has turned against us. Foreign armies have crossed into the lands of [FNG.GetNameDef], our closest partner on the mainland, and every week brings the front nearer to Korea.\n\nThe Foreign Ministry has drafted terms that Berlin might accept: we would cede Taiwan, South Sakhalin and Dalian to the Germans and keep Korea, while [FNG.GetNameDef] keeps all its land and its place in the Co-Prosperity Sphere. Our war in China would go on. If we are also at war with the Entente, we would ask them for a peace without terms.\n\nThe Army calls this surrender. The diplomats call it the price of keeping the Empire alive."
+ fork_peace.21.d: "The war against [GER.GetNameDef] has turned against us. The armies of the Reichspakt have crossed into the lands of [FNG.GetNameDef], our closest partner on the mainland, and every week brings the front nearer to Korea.\n\nThe Foreign Ministry has drafted terms that Berlin might accept: we would cede Taiwan, South Sakhalin and Dalian to the Germans and keep Korea, while [FNG.GetNameDef] keeps all its land and its place in the Co-Prosperity Sphere. Our war in China would go on. If we are also at war with the Entente, we would ask them for a peace without terms.\n\nThe Army calls this surrender. The diplomats call it the price of keeping the Empire alive."
  fork_peace.21.a: "Send the terms to Berlin."
  fork_peace.21.b: "Japan does not surrender its territory!"
  fork_peace.22.t: "[From.GetNameDefCap] Sues for Peace"
@@ -73,7 +73,7 @@
  fork_peace.24.d: "Berlin has rejected our offer. The Germans believe they can win more on the battlefield than at the table, and the war goes on. We will try again when they are more willing to listen."
  fork_peace.24.a: "Then we fight on."
  fork_peace.25.t: "[JAP.GetNameDefCap] Makes Peace with [GER.GetNameDef]"
- fork_peace.25.d: "With foreign armies in Manchuria, [JAP.GetNameDef] has made peace with [GER.GetNameDef]. Under the treaty, Taiwan, South Sakhalin and Dalian are ceded to the Germans, while Japan keeps Korea. [FNG.GetNameDefCap] has also made peace and keeps all its territory.\n\nThe treaty does not end the war in China: Japan and its allies remain at war with the Chinese, who are not party to the agreement."
+ fork_peace.25.d: "With the armies of the Reichspakt in Manchuria, [JAP.GetNameDef] has made peace with [GER.GetNameDef]. Under the treaty, Taiwan, South Sakhalin and Dalian are ceded to the Germans, while Japan keeps Korea. [FNG.GetNameDefCap] has also made peace and keeps all its territory.\n\nThe treaty does not end the war in China: Japan and its allies remain at war with the Chinese, who are not party to the agreement."
  fork_peace.25.a: "A bitter peace."
  fork_peace.25.b: "The Far East is secured."
  fork_peace.25.c: "The balance in Asia shifts."
