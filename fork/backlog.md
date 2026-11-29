@@ -36,6 +36,16 @@ Second test, 2026-11-28, branch `country-names-scripts`: a new game run to 1 Feb
 6. **`_DEF` in sentences.** Read a few event and news texts that use `[GetNameDef]`, including names without an article ("German Central Africa").
 7. **Fork cosmetics (decision 0005).** `error.log` has no lines about `zz_fork_*` files, `fork_*` triggers or effects, or `*_fork_*` flags. At start, Sweden, Denmark and Norway still read as kingdoms, and the Netherlands as "Kingdom of the Netherlands". The assumptions listed in decision 0005 (retired characters, `has_cosmetic_tag = BEL`, cosmetic flags and colours, `on_weekly_<TAG>`) still need a test; a console `set_cosmetic_tag` or a republic path would show them.
 
+### Long-war peace and the Halifax partition (decision 0006)
+
+Not tested in game. Set up each case with the console or a long AI run, then read `logs/error.log` and `logs/game.log`.
+
+1. `error.log` has no lines about `zz_fork_long_war_peace_*`, `fork_peace.*` events or `fork_halifax_*` effects at start-up.
+2. **Union of Britain and Germany.** Once France has capitulated and the war has lasted 48 months, with all of Great Britain under British control, `fork_peace.1` fires for `ENG`; accepting gives the white peace, `ENG` leaves the Third Internationale, the remaining members capitulate, and a peace conference opens (the decision record's main open assumption). Repeat against the Entente (`fork_peace.11`).
+3. **Japan and Germany.** When an enemy enters a state Fengtian held at the start of the war, `fork_peace.21` fires; on acceptance Japan and Fengtian make peace with Germany's non-Chinese side, Taiwan, South Sakhalin and Dalian go to Germany, and the war with China continues. Check that pairwise `white_peace` leaves Japan's war with the Chinese members of the Reichspakt intact.
+4. **Ten-year protection.** After either peace, AI nations do not declare war on `ENG` or `JAP` (watch for a few in-game years).
+5. **Halifax fifth demand.** With each game rule, the demand appears in "Our Demands", the Entente's answer follows the rule, and after the war `entente_events.323` releases Scotland and Wales and `entente_events.322` gives Lille and Pas-de-Calais to Belgium.
+
 ## Unresolved questions
 
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.

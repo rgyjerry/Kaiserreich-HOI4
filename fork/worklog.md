@@ -2,6 +2,15 @@
 
 One entry per session, newest first.
 
+## 2026-11-29 — Peace after a long war, fifth Halifax demand
+
+- Branch `long-war-peace` from `master`.
+- Design agreed with the user over two rounds of questions: the Union of Britain sues Germany or the Entente after 48 months of war, once France has fallen, while it holds all of Great Britain. Japan sues Germany when an enemy enters Fengtian's pre-war land, ceding Taiwan, South Sakhalin and Dalian to Germany, and offers the Entente a white peace. Ten years of AI protection follow either peace. The new Halifax demand: England only for Britain, Scotland and Wales independent, Lille and Pas-de-Calais to Belgium.
+- Decision record: `fork/decisions/0006-long-war-peace.md`. Its context section lists KR's nearby mechanisms (Treaty of London, East Asia peace, Hong Kong and Pacific peace), which stay as they are.
+- New fork files: one each in events, scripted triggers, scripted effects, on_actions, AI strategy and localisation. The upstream `events/ENT events (Entente).txt` has 23 lines marked `# fork 0006`. `AGENTS.md` now lists `events/` and `common/ai_strategy/` fork files and the marker convention.
+- Verification: a static check (brace balance, event ids, localisation keys, scripted names) and an adversarial review by an Opus sub-agent. Its findings were confirmed against the files and fixed: Scotland and Wales got no cores; KR's event 322 would have handed Lille and Pas-de-Calais to France; cores and the no-war flag were changed even when nothing was transferred; KR's events 330 and 332 did not clear the new flags; and the Entente news options were wrong. Not tested in game; the tests are in `fork/backlog.md`.
+- Commits: `966b0b56` (decision record), `74b18ac2` (fork files), `d049fe73` (Entente events), and the commit that adds this entry.
+
 ## 2026-11-28 — In-game check of group C
 
 - The user started one new game on `country-names-scripts` and ran it to 1 February 1936 without saving. `error.log` had nothing from the fork, and `game.log` used the fork's names; details in `fork/backlog.md`, "In-game tests".
