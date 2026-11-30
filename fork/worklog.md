@@ -2,6 +2,15 @@
 
 One entry per session, newest first.
 
+## 2026-11-30 — Faster Black Monday recovery
+
+- Branch `black-monday-faster` from `master` (`long-war-peace` is pushed but not merged).
+- The user asked for Black Monday to be fully gone by March 1938 with the card game disabled. Every stage of the automatic chain, and of the drawn-game path, now lasts 78 days instead of 180 and 150, so recovery is complete in about late February 1938.
+- Read-only check first: 12 German focuses and Russia's Buy Up Roubles decision, all gated by `GER_economic_health`, now unlock 5–19 months earlier. The user accepted this. Nothing else depends on the timing.
+- Decision record: `fork/decisions/0007-black-monday-faster.md`. 19 upstream lines in three German files are marked `# fork 0007`. The "every 150 days" tooltips are overridden in `localisation/replace/zz_fork_black_monday_l_english.yml`.
+- Not tested in game; the tests are in `fork/backlog.md`.
+- Commits: `bb83bfb1` (decision record), `28675941` (timings and tooltips), and the commit that adds this entry.
+
 ## 2026-11-28 — In-game check of group C
 
 - The user started one new game on `country-names-scripts` and ran it to 1 February 1936 without saving. `error.log` had nothing from the fork, and `game.log` used the fork's names; details in `fork/backlog.md`, "In-game tests".

@@ -36,6 +36,13 @@ Second test, 2026-11-28, branch `country-names-scripts`: a new game run to 1 Feb
 6. **`_DEF` in sentences.** Read a few event and news texts that use `[GetNameDef]`, including names without an article ("German Central Africa").
 7. **Fork cosmetics (decision 0005).** `error.log` has no lines about `zz_fork_*` files, `fork_*` triggers or effects, or `*_fork_*` flags. At start, Sweden, Denmark and Norway still read as kingdoms, and the Netherlands as "Kingdom of the Netherlands". The assumptions listed in decision 0005 (retired characters, `has_cosmetic_tag = BEL`, cosmetic flags and colours, `on_weekly_<TAG>`) still need a test; a console `set_cosmetic_tag` or a republic path would show them.
 
+### Faster Black Monday recovery (decision 0007)
+
+Not tested in game. Start a game with "Card Game Disabled" and play Germany to 1938:
+1. Black Monday steps down one level every 78 days after reaching level 10. Its tooltip says "every 78 days", and it is gone by about late February 1938.
+2. Focuses gated by economic health (for example Vitalise Heavy Industry at −7) become available at the dates in the decision record.
+3. A drawn card game (default rule) also steps down every 78 days.
+
 ## Unresolved questions
 
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.
