@@ -2,6 +2,13 @@
 
 One entry per session, newest first.
 
+## 2026-11-30 — Austro-Hungarian federal names
+
+- Branch `austria-federal-names` from `master`.
+- The Danubian path's name becomes "Danubian Confederation" (the user's choice). The base key `AUS_united_states`, overridden in decision 0001 and also the title of the focus "A Federation of Equals", is back to KR's text.
+- Decision record: `fork/decisions/0009-austria-federal-names.md`. The name for the Greater Austria path is open (see the backlog).
+- `audit_country_names.py`: 0 override problems. Not tested in game.
+
 ## 2026-11-30 — Both feature branches merged
 
 - The user tested `long-war-peace` and `black-monday-faster` in game and reported the tests complete.
