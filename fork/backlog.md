@@ -65,9 +65,9 @@ Not tested in game. Run `python3 -I fork/tools/build_save_start_rules.py`, start
 
 Not tested in game. With AI Russia and Finland at war alone, take Viipuri and push Finland past 30% surrender. Check that "Finland Sues for Peace" is accepted and that Finland cedes Viipuri and the Russian-claimed states, staying independent.
 
-### No Egyptian–Persian war after the Levant Crisis (decision 0011)
+### AI Persia gives Iraq up after the Levant Crisis (decision 0011)
 
-Not tested in game. In a Levant Crisis where Persia fights the Ottomans and gains Baghdad, check after the Ottoman surrender that Egypt gets no "Persia Annexes Iraq" event and that no war follows.
+Not tested in game. In a Levant Crisis where AI Persia fights the Ottomans and gains Baghdad, check after the Ottoman surrender that Persia answers Egypt's demand with "We cannot fight them", that Iraq is released, and that no war follows.
 
 ## Unresolved questions
 
