@@ -35883,14 +35883,7 @@ country_event = { #Finland sues for peace
 	option = {
 		log = "[GetLogInfo]: event russia_foreign_policy_events.41 option russia_foreign_policy_events.41.a"
 		name = russia_foreign_policy_events.41.a #Accept their surrender
-		ai_chance = {
-			base = 10
-			modifier = {
-				factor = 0
-				FIN = { is_ai = yes }
-				GER = { exists = no }
-			}
-		}
+		ai_chance = { base = 100 } # fork 0010: AI Russia always accepts Finland's peace
 		if = {
 			limit = { check_variable = { RUS_popular_anger > 1 } }
 			set_temp_variable = { RUS_anger_change = -1 }
@@ -35933,21 +35926,7 @@ country_event = { #Finland sues for peace
 				GER = { exists = no }
 			}
 		}
-		ai_chance = {
-			base = 0
-			modifier = {
-				add = 10
-				RUS_savinkov = yes
-			}
-			modifier = {
-				add = 10
-				RUS_is_expansionist = yes
-			}
-			modifier = {
-				factor = 0
-				FIN = { is_ai = no }
-			}
-		}
+		ai_chance = { base = 0 } # fork 0010: AI Russia never refuses Finland's peace
 		FIN = { country_event = russia_foreign_policy_events.43 }
 	}
 }
