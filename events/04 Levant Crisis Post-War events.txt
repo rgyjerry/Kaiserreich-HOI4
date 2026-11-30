@@ -1491,7 +1491,6 @@ country_event = { #Persia Annexes Iraq (EGY)
 	picture = GFX_OTT_Civil_War_Jabal
 
 	trigger = {
-		always = no # fork 0011: no Egyptian-Persian war over Iraq after the Ottoman surrender
 		PER = { owns_state = 291 } #Baghdad
 		is_faction_leader = yes
 	}
@@ -1531,41 +1530,14 @@ country_event = { #Egypt Demands the Liberation of Iraq (PER)
 	option = {
 		log = "[GetLogInfo]: event levant_crisis_events.17 option levant_crisis_events.17.a"
 		name = levant_crisis_events.17.a #If they want Iraq, they can fight for it.
-		ai_chance = {
-			base = 75
-			modifier = {
-				factor = 0
-				enemies_strength_ratio > 1
-			}
-			modifier = {
-				factor = 0
-				strength_ratio = { tag = EGY ratio < 1 }
-			}
-			modifier = {
-				factor = 0
-				NOT = { has_game_rule = { rule = IRQ_path option = DEFAULT } }
-				NOT = { has_game_rule = { rule = IRQ_forpol option = DEFAULT } }
-			}
-		}
+		ai_chance = { base = 0 } # fork 0011: AI Persia never refuses Egypt's demand
 		FROM = { country_event = levant_crisis_events.18 }
 	}
 
 	option = {
 		log = "[GetLogInfo]: event levant_crisis_events.17 option levant_crisis_events.17.b"
 		name = levant_crisis_events.17.b #We cannot fight them
-		ai_chance = {
-			base = 25
-			modifier = {
-				add = -25
-				enemies_strength_ratio < 1
-				strength_ratio = { tag = EGY ratio > 1 }
-			}
-			modifier = {
-				add = 100
-				NOT = { has_game_rule = { rule = IRQ_path option = DEFAULT } }
-				NOT = { has_game_rule = { rule = IRQ_forpol option = DEFAULT } }
-			}
-		}
+		ai_chance = { base = 100 } # fork 0011: AI Persia always withdraws from Iraq
 		every_state = {
 			limit = {
 				is_core_of = IRQ
