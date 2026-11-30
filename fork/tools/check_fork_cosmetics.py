@@ -27,8 +27,13 @@ import audit_country_names as audit  # noqa: E402
 IDEOLOGIES = audit.IDEOLOGIES
 FLAG_DIRS = ["gfx/flags", "gfx/flags/medium", "gfx/flags/small"]
 KR_TRIGGER = "fork_has_kr_cosmetic_tag"
-# Effects and triggers built into the engine that the fork files call as `name = yes/no`.
-BUILTIN = {"drop_cosmetic_tag"}
+# Effects, triggers and block fields built into the engine that the fork files write as `name = yes/no`.
+BUILTIN = {"drop_cosmetic_tag",
+           # decision 0006 and later
+           "abort_when_not_enabled", "dismantle_faction", "has_capitulated", "is_faction_leader",
+           "is_in_faction", "leave_faction", "popup", "show_modifiers", "allow_achievements"}
+# Scope keywords that may stand where a tag is expected (`tag = FROM`).
+SCOPE_KEYWORDS = {"ROOT", "FROM", "PREV", "THIS", "OWNER", "CONTROLLER"}
 COMMENT = re.compile(r"#.*")
 
 
@@ -144,7 +149,8 @@ def main():
     refs = [("character", set(re.findall(r"(?:has_character|character)\s*=\s*([A-Za-z0-9_]+)", all_text)),
              characters),
             ("focus", set(re.findall(r"has_completed_focus\s*=\s*([A-Za-z0-9_]+)", all_text)), foci),
-            ("tag", set(re.findall(r"(?:original_tag|\btag)\s*=\s*([A-Za-z0-9_]+)", all_text)), tags),
+            ("tag", set(re.findall(r"(?:original_tag|\btag)\s*=\s*([A-Za-z0-9_]+)", all_text)),
+             tags | SCOPE_KEYWORDS),
             ("scripted trigger/effect",
              set(re.findall(r"([A-Za-z0-9_]+)\s*=\s*(?:yes|no)\b", all_text)), scripted | BUILTIN)]
     for kind, used, defined in refs:
