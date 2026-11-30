@@ -1,0 +1,7 @@
+﻿l_english:
+ # Kaiserreich fork: faster automatic recovery from Black Monday.
+ # Decision record: fork/decisions/0007-black-monday-faster.md
+
+ ### Germany ###
+ GER_disabled_black_monday_tt: "As the Black Monday Card Game is disabled, the Black Monday idea will steadily reduce every 78 days, without player input, until it is removed."
+ GER_black_monday_game_over_draw_tt: "The §YBlack Monday§! card game is over. §YDraw.§!\nThe remaining Black Monday negative effects will now reduce passively, every 78 days."

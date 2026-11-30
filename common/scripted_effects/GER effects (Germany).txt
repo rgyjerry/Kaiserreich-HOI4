@@ -270,7 +270,7 @@ GER_change_black_monday_to_passively_removable = {
 			remove_ideas = GER_black_monday_10
 			add_timed_idea = {
 				idea = GER_disabled_black_monday_10
-				days = 150
+				days = 78 # fork 0007
 			}
 		}
 		else_if = {
@@ -278,7 +278,7 @@ GER_change_black_monday_to_passively_removable = {
 			remove_ideas = GER_black_monday_9
 			add_timed_idea = {
 				idea = GER_disabled_black_monday_9
-				days = 150
+				days = 78 # fork 0007
 			}
 		}
 		else_if = {
@@ -286,7 +286,7 @@ GER_change_black_monday_to_passively_removable = {
 			remove_ideas = GER_black_monday_8
 			add_timed_idea = {
 				idea = GER_disabled_black_monday_8
-				days = 150
+				days = 78 # fork 0007
 			}
 		}
 		else_if = {
@@ -294,7 +294,7 @@ GER_change_black_monday_to_passively_removable = {
 			remove_ideas = GER_black_monday_7
 			add_timed_idea = {
 				idea = GER_disabled_black_monday_7
-				days = 150
+				days = 78 # fork 0007
 			}
 		}
 		else_if = {
@@ -302,7 +302,7 @@ GER_change_black_monday_to_passively_removable = {
 			remove_ideas = GER_black_monday_6
 			add_timed_idea = {
 				idea = GER_disabled_black_monday_6
-				days = 150
+				days = 78 # fork 0007
 			}
 		}
 		else_if = {
@@ -310,7 +310,7 @@ GER_change_black_monday_to_passively_removable = {
 			remove_ideas = GER_black_monday_5
 			add_timed_idea = {
 				idea = GER_disabled_black_monday_5
-				days = 150
+				days = 78 # fork 0007
 			}
 		}
 		else_if = {
@@ -318,7 +318,7 @@ GER_change_black_monday_to_passively_removable = {
 			remove_ideas = GER_black_monday_4
 			add_timed_idea = {
 				idea = GER_disabled_black_monday_4
-				days = 150
+				days = 78 # fork 0007
 			}
 		}
 		else_if = {
@@ -326,7 +326,7 @@ GER_change_black_monday_to_passively_removable = {
 			remove_ideas = GER_black_monday_3
 			add_timed_idea = {
 				idea = GER_disabled_black_monday_3
-				days = 150
+				days = 78 # fork 0007
 			}
 		}
 		else_if = {
@@ -334,7 +334,7 @@ GER_change_black_monday_to_passively_removable = {
 			remove_ideas = GER_black_monday_2
 			add_timed_idea = {
 				idea = GER_disabled_black_monday_2
-				days = 150
+				days = 78 # fork 0007
 			}
 		}
 	}

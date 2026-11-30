@@ -358,7 +358,7 @@ ideas = {
 				log = "[GetLogRoot]: remove idea GER_disabled_black_monday_3"
 				add_timed_idea = {
 					idea = GER_disabled_black_monday_2
-					days = 150
+					days = 78 # fork 0007
 				}
 			}
 			modifier = {
@@ -380,7 +380,7 @@ ideas = {
 				log = "[GetLogRoot]: remove idea GER_disabled_black_monday_4"
 				add_timed_idea = {
 					idea = GER_disabled_black_monday_3
-					days = 150
+					days = 78 # fork 0007
 				}
 			}
 			modifier = {
@@ -402,7 +402,7 @@ ideas = {
 				log = "[GetLogRoot]: remove idea GER_disabled_black_monday_5"
 				add_timed_idea = {
 					idea = GER_disabled_black_monday_4
-					days = 150
+					days = 78 # fork 0007
 				}
 			}
 			modifier = {
@@ -424,7 +424,7 @@ ideas = {
 				log = "[GetLogRoot]: remove idea GER_disabled_black_monday_6"
 				add_timed_idea = {
 					idea = GER_disabled_black_monday_5
-					days = 150
+					days = 78 # fork 0007
 				}
 			}
 			modifier = {
@@ -446,7 +446,7 @@ ideas = {
 				log = "[GetLogRoot]: remove idea GER_disabled_black_monday_7"
 				add_timed_idea = {
 					idea = GER_disabled_black_monday_6
-					days = 150
+					days = 78 # fork 0007
 				}
 			}
 			modifier = {
@@ -468,7 +468,7 @@ ideas = {
 				log = "[GetLogRoot]: remove idea GER_disabled_black_monday_8"
 				add_timed_idea = {
 					idea = GER_disabled_black_monday_7
-					days = 150
+					days = 78 # fork 0007
 				}
 			}
 			modifier = {
@@ -490,7 +490,7 @@ ideas = {
 				log = "[GetLogRoot]: remove idea GER_disabled_black_monday_9"
 				add_timed_idea = {
 					idea = GER_disabled_black_monday_8
-					days = 150
+					days = 78 # fork 0007
 				}
 			}
 			modifier = {
@@ -513,7 +513,7 @@ ideas = {
 				set_variable = { GER_economic_health = -10 }
 				add_timed_idea = {
 					idea = GER_disabled_black_monday_9
-					days = 150
+					days = 78 # fork 0007
 				}
 			}
 			modifier = {

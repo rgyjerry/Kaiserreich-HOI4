@@ -46,6 +46,13 @@ Not tested in game. Set up each case with the console or a long AI run, then rea
 4. **Ten-year protection.** After either peace, AI nations do not declare war on `ENG` or `JAP` (watch for a few in-game years).
 5. **Halifax fifth demand.** With each game rule, the demand appears in "Our Demands", the Entente's answer follows the rule, and after the war `entente_events.323` releases Scotland and Wales and `entente_events.322` gives Lille and Pas-de-Calais to Belgium.
 
+### Faster Black Monday recovery (decision 0007)
+
+Not tested in game. Start a game with "Card Game Disabled" and play Germany to 1938:
+1. Black Monday steps down one level every 78 days after reaching level 10. Its tooltip says "every 78 days", and it is gone by about late February 1938.
+2. Focuses gated by economic health (for example Vitalise Heavy Industry at −7) become available at the dates in the decision record.
+3. A drawn card game (default rule) also steps down every 78 days.
+
 ## Unresolved questions
 
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.
