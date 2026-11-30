@@ -53,6 +53,14 @@ Tested by the user on 2026-11-30, who reported the tests complete; which checks 
 2. Focuses gated by economic health (for example Vitalise Heavy Industry at −7) become available at the dates in the decision record.
 3. A drawn card game (default rule) also steps down every 78 days.
 
+### Start with a save's progress (decision 0008)
+
+Not tested in game. Run `python3 -I fork/tools/build_save_start_rules.py`, start a new game with the two rules on, and check:
+1. `error.log` has nothing about `zz_fork_save_start_*` files, `set_building_level` or `complete_special_project`.
+2. Germany has the save's technologies on 1 January 1936 (spot-check the jet engines, radar and nuclear lines) and the 21 Special Projects completed.
+3. East Prussia (state 5) has air base 10, anti-air 5, radar 6 and infrastructure 5; no German building is lower than at a normal start.
+4. With both rules off, nothing changes.
+
 ## Unresolved questions
 
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.

@@ -2,6 +2,14 @@
 
 One entry per session, newest first.
 
+## 2026-11-30 — Game rules: start with a save's progress
+
+- Branch `save-start-rules` from `master`.
+- Read the save (Germany, 1940-01-14): 289 technologies, 21 completed Special Projects, 43 owned states. The user accepted the recommendations: a re-runnable tool, Germany only, completed projects only, raise-only buildings in Germany's own states, no doctrines.
+- Decision record: `fork/decisions/0008-save-start-rules.md`. New: two game rules, their text, and `fork/tools/build_save_start_rules.py`. The tool writes two effect files that are kept out of git (`.gitignore`), because they describe one campaign.
+- Fixed `fork/tools/check_fork_cosmetics.py`, which reported eight false problems for the decision 0006 files.
+- Not tested in game; the tests are in `fork/backlog.md`.
+
 ## 2026-11-30 — Both feature branches merged
 
 - The user tested `long-war-peace` and `black-monday-faster` in game and reported the tests complete.
