@@ -2,6 +2,14 @@
 
 One entry per session, newest first.
 
+## 2026-11-30 — Austro-Hungarian federal names
+
+- Branch `austria-federal-names` from `master`.
+- The Danubian path's name becomes "Danubian Confederation" (the user's choice). The base key `AUS_united_states`, overridden in decision 0001 and also the title of the focus "A Federation of Equals", is back to KR's text.
+- The Greater Austria path's name becomes "Imperial Danubian Federation"; its socialist keys "Danubian Republic of Councils" (rule 7).
+- Decision record: `fork/decisions/0009-austria-federal-names.md`.
+- `audit_country_names.py`: 0 override problems. Not tested in game.
+
 ## 2026-11-30 — Game rules: start with a save's progress
 
 - Branch `save-start-rules` from `master`.

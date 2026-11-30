@@ -573,14 +573,40 @@ SPA_socialist_DEF	Iberia	the Spanish Republic	mod: SPA democratic name; history:
 SPA_socialist_ADJ	Iberian	Spanish	mod: ADJ of the other SPA_socialist keys; decision 0004	medium	no
 BEL_flanders_wallonia	Flanders-Wallonia	Kingdom of Flanders-Wallonia	judgement	medium	no
 BEL_flanders_wallonia_DEF	Flanders-Wallonia	the Kingdom of Flanders-Wallonia	judgement	medium	no
-AUS_united_states	A Federation of Equals	United States of Greater Austria	mod: AUS_united_states_social_democrat (AUS - Austria l_english.yml:1254)	high	no
-AUS_united_states_DEF		the United States of Greater Austria	mod: AUS_united_states_social_democrat (AUS - Austria l_english.yml:1254)	high	yes
-AUS_united_states_totalist		United States of Greater Austria	mod: AUS_united_states_social_democrat (AUS - Austria l_english.yml:1254)	high	yes
-AUS_united_states_totalist_DEF		the United States of Greater Austria	mod: AUS_united_states_social_democrat (AUS - Austria l_english.yml:1254)	high	yes
-AUS_united_states_syndicalist		United States of Greater Austria	mod: AUS_united_states_social_democrat (AUS - Austria l_english.yml:1254)	high	yes
-AUS_united_states_syndicalist_DEF		the United States of Greater Austria	mod: AUS_united_states_social_democrat (AUS - Austria l_english.yml:1254)	high	yes
-AUS_united_states_radical_socialist		United States of Greater Austria	mod: AUS_united_states_social_democrat (AUS - Austria l_english.yml:1254)	high	yes
-AUS_united_states_radical_socialist_DEF		the United States of Greater Austria	mod: AUS_united_states_social_democrat (AUS - Austria l_english.yml:1254)	high	yes
+AUS_united_states_social_democrat	United States of Greater Austria	Imperial Danubian Federation	user choice: decision 0009	high	no
+AUS_united_states_social_democrat_DEF	the United States of Greater Austria	the Imperial Danubian Federation	user choice: decision 0009	high	no
+AUS_united_states_social_liberal	United States of Greater Austria	Imperial Danubian Federation	user choice: decision 0009	high	no
+AUS_united_states_social_liberal_DEF	the United States of Greater Austria	the Imperial Danubian Federation	user choice: decision 0009	high	no
+AUS_united_states_market_liberal	United States of Greater Austria	Imperial Danubian Federation	user choice: decision 0009	high	no
+AUS_united_states_market_liberal_DEF	the United States of Greater Austria	the Imperial Danubian Federation	user choice: decision 0009	high	no
+AUS_united_states_social_conservative	United States of Greater Austria	Imperial Danubian Federation	user choice: decision 0009	high	no
+AUS_united_states_social_conservative_DEF	the United States of Greater Austria	the Imperial Danubian Federation	user choice: decision 0009	high	no
+AUS_united_states_authoritarian_democrat	United States of Greater Austria	Imperial Danubian Federation	user choice: decision 0009	high	no
+AUS_united_states_authoritarian_democrat_DEF	the United States of Greater Austria	the Imperial Danubian Federation	user choice: decision 0009	high	no
+AUS_united_states_paternal_autocrat	United States of Greater Austria	Imperial Danubian Federation	user choice: decision 0009	high	no
+AUS_united_states_paternal_autocrat_DEF	the United States of Greater Austria	the Imperial Danubian Federation	user choice: decision 0009	high	no
+AUS_united_states_national_populist	United States of Greater Austria	Imperial Danubian Federation	user choice: decision 0009	high	no
+AUS_united_states_national_populist_DEF	the United States of Greater Austria	the Imperial Danubian Federation	user choice: decision 0009	high	no
+AUS_united_states_totalist		Danubian Republic of Councils	decision 0009: rule 7, KR's socialist Danubian name (AUS_danubia_totalist)	high	yes
+AUS_united_states_totalist_DEF		the Danubian Republic of Councils	decision 0009: rule 7, KR's socialist Danubian name (AUS_danubia_totalist_DEF)	high	yes
+AUS_united_states_syndicalist		Danubian Republic of Councils	decision 0009: rule 7, KR's socialist Danubian name (AUS_danubia_syndicalist)	high	yes
+AUS_united_states_syndicalist_DEF		the Danubian Republic of Councils	decision 0009: rule 7, KR's socialist Danubian name (AUS_danubia_syndicalist_DEF)	high	yes
+AUS_united_states_radical_socialist		Danubian Republic of Councils	decision 0009: rule 7, KR's socialist Danubian name (AUS_danubia_radical_socialist)	high	yes
+AUS_united_states_radical_socialist_DEF		the Danubian Republic of Councils	decision 0009: rule 7, KR's socialist Danubian name (AUS_danubia_radical_socialist_DEF)	high	yes
+AUS_danubia_social_democrat	Danubian Federation	Danubian Confederation	user choice: decision 0009	high	no
+AUS_danubia_social_democrat_DEF	the Danubian Federation	the Danubian Confederation	user choice: decision 0009	high	no
+AUS_danubia_social_liberal	Danubian Federation	Danubian Confederation	user choice: decision 0009	high	no
+AUS_danubia_social_liberal_DEF	the Danubian Federation	the Danubian Confederation	user choice: decision 0009	high	no
+AUS_danubia_market_liberal	Danubian Federation	Danubian Confederation	user choice: decision 0009	high	no
+AUS_danubia_market_liberal_DEF	the Danubian Federation	the Danubian Confederation	user choice: decision 0009	high	no
+AUS_danubia_social_conservative	Danubian Federation	Danubian Confederation	user choice: decision 0009	high	no
+AUS_danubia_social_conservative_DEF	the Danubian Federation	the Danubian Confederation	user choice: decision 0009	high	no
+AUS_danubia_authoritarian_democrat	Danubian Federation	Danubian Confederation	user choice: decision 0009	high	no
+AUS_danubia_authoritarian_democrat_DEF	the Danubian Federation	the Danubian Confederation	user choice: decision 0009	high	no
+AUS_danubia_paternal_autocrat	Danubian Federation	Danubian Confederation	user choice: decision 0009	high	no
+AUS_danubia_paternal_autocrat_DEF	the Danubian Federation	the Danubian Confederation	user choice: decision 0009	high	no
+AUS_danubia_national_populist	Danubian Federation	Danubian Confederation	user choice: decision 0009	high	no
+AUS_danubia_national_populist_DEF	the Danubian Federation	the Danubian Confederation	user choice: decision 0009	high	no
 AUS	Austria	Republic of Austria	history	medium	no
 AUS_DEF	Austria	the Republic of Austria	history	medium	no
 CZE	Czechia	Czech Republic	judgement: naming scheme (fork/conventions/naming.md rule 4)	low	no
