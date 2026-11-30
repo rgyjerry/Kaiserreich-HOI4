@@ -1,0 +1,13 @@
+﻿l_english:
+ # Kaiserreich fork: start with a save's progress.
+ # Decision record: fork/decisions/0008-save-start-rules.md
+
+ ### Game rules ###
+ FORK_SAVE_START_TECH: "£KR_game_rule_flag_GER  Technology and Special Projects from a Save"
+ FORK_SAVE_START_BUILDINGS: "£KR_game_rule_flag_GER  Air Bases, Anti-Air, Radar and Infrastructure from a Save"
+ RULE_OPTION_FORK_SAVE_START_OFF: "Off"
+ RULE_OPTION_FORK_SAVE_START_ON: "£KR_game_rule_flag_GER  On"
+ RULE_OPTION_FORK_SAVE_START_TECH_OFF_DESC: "Germany starts with its normal technology."
+ RULE_OPTION_FORK_SAVE_START_TECH_ON_DESC: "At the start, Germany receives every technology and completed Special Project recorded from a saved game by the fork's tool (fork/tools/build_save_start_rules.py). If that tool has not been run on this computer, this option does nothing."
+ RULE_OPTION_FORK_SAVE_START_BUILDINGS_OFF_DESC: "Germany starts with its normal buildings."
+ RULE_OPTION_FORK_SAVE_START_BUILDINGS_ON_DESC: "At the start, every state Germany owns gets the infrastructure, air base, anti-air and radar levels recorded from a saved game by the fork's tool (fork/tools/build_save_start_rules.py), where they are higher than now. If that tool has not been run on this computer, this option does nothing."

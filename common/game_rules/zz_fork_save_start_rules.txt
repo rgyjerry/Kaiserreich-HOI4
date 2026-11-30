@@ -1,0 +1,37 @@
+### Kaiserreich fork: start with a save's progress (decision 0008)
+### The effects are generated locally by fork/tools/build_save_start_rules.py;
+### without them these rules do nothing.
+
+fork_save_start_tech = {
+	name = FORK_SAVE_START_TECH
+	group = RULE_GROUP_KAISERREICH_RULES_CN_EUROPE
+	default = {
+		name = DEFAULT
+		text = RULE_OPTION_FORK_SAVE_START_OFF
+		desc = RULE_OPTION_FORK_SAVE_START_TECH_OFF_DESC
+		allow_achievements = yes
+	}
+	option = {
+		name = FORK_SAVE_START_ON
+		text = RULE_OPTION_FORK_SAVE_START_ON
+		desc = RULE_OPTION_FORK_SAVE_START_TECH_ON_DESC
+		allow_achievements = no
+	}
+}
+
+fork_save_start_buildings = {
+	name = FORK_SAVE_START_BUILDINGS
+	group = RULE_GROUP_KAISERREICH_RULES_CN_EUROPE
+	default = {
+		name = DEFAULT
+		text = RULE_OPTION_FORK_SAVE_START_OFF
+		desc = RULE_OPTION_FORK_SAVE_START_BUILDINGS_OFF_DESC
+		allow_achievements = yes
+	}
+	option = {
+		name = FORK_SAVE_START_ON
+		text = RULE_OPTION_FORK_SAVE_START_ON
+		desc = RULE_OPTION_FORK_SAVE_START_BUILDINGS_ON_DESC
+		allow_achievements = no
+	}
+}
