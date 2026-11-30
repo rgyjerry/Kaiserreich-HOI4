@@ -2,6 +2,12 @@
 
 One entry per session, newest first.
 
+## 2026-11-30 — Pushed master; no Egyptian–Persian war after the Levant Crisis
+
+- Pushed `master` to `origin` (fast-forward `62714677..31859205`, 26 commits).
+- Read-only first, for the user: how the Levant Crisis starts (the Jerusalem and Sinai chain), the Ottoman surrender and the Treaty of Antalya, the Egyptian–Persian war over Iraq, Persia's Gulf decisions, and the Iran rename decision.
+- Branch `persia-egypt-no-war`: `levant_crisis_events.16` can no longer fire, so no Egyptian–Persian war follows the treaty. Decision record: `fork/decisions/0011-no-egypt-persia-war-after-levant.md`. Not tested in game.
+
 ## 2026-11-30 — Decisions 0008–0010 merged
 
 - At the user's request, merged `save-start-rules` (fast-forward), `austria-federal-names` (`f119c562`) and `finland-peace` (`de89a8ca`) into `master`, keeping both sides of the log conflicts. Not pushed; not tested in game.
