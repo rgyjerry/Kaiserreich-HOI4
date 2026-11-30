@@ -2,6 +2,11 @@
 
 One entry per session, newest first.
 
+## 2026-11-30 — Decisions 0008–0010 merged
+
+- At the user's request, merged `save-start-rules` (fast-forward), `austria-federal-names` (`f119c562`) and `finland-peace` (`de89a8ca`) into `master`, keeping both sides of the log conflicts. Not pushed; not tested in game.
+- On `master`: `check_fork_cosmetics.py` and `audit_country_names.py` report 0 problems.
+
 ## 2026-11-30 — Russia always accepts Finland's peace
 
 - Branch `finland-peace` from `master`.
