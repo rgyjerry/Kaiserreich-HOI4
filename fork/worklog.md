@@ -2,6 +2,12 @@
 
 One entry per session, newest first.
 
+## 2026-11-30 — Both feature branches merged
+
+- The user tested `long-war-peace` and `black-monday-faster` in game and reported the tests complete.
+- Fast-forwarded `master` to `long-war-peace`, then merged `black-monday-faster` (`b27aa495`). The only conflicts were the new entries in `fork/backlog.md` and this worklog; both sides were kept. Not pushed.
+- Backlog sections for decisions 0006 and 0007 marked as tested; `AGENTS.md` lists the upstream files edited so far.
+
 ## 2026-11-30 — Faster Black Monday recovery
 
 - Branch `black-monday-faster` from `master` (`long-war-peace` is pushed but not merged).

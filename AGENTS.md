@@ -14,7 +14,7 @@ A personal fork of the Kaiserreich mod for Hearts of Iron IV, used as a long-ter
   - `fork/tools/`: re-runnable scripts. Run them with `python3 -I`.
 - Fork overrides: `localisation/replace/zz_fork_*_l_english.yml`.
 - Fork scripts (new files only): `common/scripted_triggers/zz_fork_*.txt`, `common/scripted_effects/zz_fork_*.txt`, `common/on_actions/zz_fork_*.txt`, `common/ai_strategy/zz_fork_*.txt`, `events/zz_fork_*.txt`, plus fork cosmetic flags `gfx/flags/**/<TAG>_fork_*.tga`. Script files are plain ASCII with CRLF line ends, like KR's.
-- Upstream script edits, only where no override mechanism exists (a single KR event cannot be overridden from another file): every added line ends with `# fork NNNN`, the number of its decision record, so `git grep "# fork "` lists them. As of decision 0006 the only edited upstream file is `events/ENT events (Entente).txt`.
+- Upstream script edits, only where no override mechanism exists (a single KR event cannot be overridden from another file): every added line ends with `# fork NNNN`, the number of its decision record, so `git grep "# fork "` lists them. As of decision 0007 the edited upstream files are `events/ENT events (Entente).txt` (0006), and `common/ideas/GER ideas (Germany).txt`, `events/GER events (Germany Domestic).txt` and `common/scripted_effects/GER effects (Germany).txt` (0007).
 
 ## Repository facts
 

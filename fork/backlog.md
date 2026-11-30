@@ -38,7 +38,7 @@ Second test, 2026-11-28, branch `country-names-scripts`: a new game run to 1 Feb
 
 ### Long-war peace and the Halifax partition (decision 0006)
 
-Not tested in game. Set up each case with the console or a long AI run, then read `logs/error.log` and `logs/game.log`.
+Tested by the user on 2026-11-30, who reported the tests complete; which checks were covered was not recorded. To repeat: set up each case with the console or a long AI run, then read `logs/error.log` and `logs/game.log`.
 
 1. `error.log` has no lines about `zz_fork_long_war_peace_*`, `fork_peace.*` events or `fork_halifax_*` effects at start-up.
 2. **Union of Britain and Germany.** Once France has capitulated and the war has lasted 48 months, with all of Great Britain under British control, `fork_peace.1` fires for `ENG`; accepting gives the white peace, `ENG` leaves the Third Internationale, the remaining members capitulate, and a peace conference opens (the decision record's main open assumption). Repeat against the Entente (`fork_peace.11`).
@@ -48,7 +48,7 @@ Not tested in game. Set up each case with the console or a long AI run, then rea
 
 ### Faster Black Monday recovery (decision 0007)
 
-Not tested in game. Start a game with "Card Game Disabled" and play Germany to 1938:
+Tested by the user on 2026-11-30, who reported the tests complete; which checks were covered was not recorded. To repeat: start a game with "Card Game Disabled" and play Germany to 1938:
 1. Black Monday steps down one level every 78 days after reaching level 10. Its tooltip says "every 78 days", and it is gone by about late February 1938.
 2. Focuses gated by economic health (for example Vitalise Heavy Industry at −7) become available at the dates in the decision record.
 3. A drawn card game (default rule) also steps down every 78 days.
