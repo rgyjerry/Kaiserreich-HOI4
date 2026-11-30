@@ -55,7 +55,7 @@ Tested by the user on 2026-11-30, who reported the tests complete; which checks 
 
 ### Start with a save's progress (decision 0008)
 
-Not tested in game. Run `python3 -I fork/tools/build_save_start_rules.py`, start a new game with the two rules on, and check:
+First test, 2026-11-30: the buildings did not change, because of the scope bug recorded in decision 0008, "Fix". The fix is not yet tested. Check `error.log` for the "Invalid Scope" line first. Run `python3 -I fork/tools/build_save_start_rules.py`, start a new game with the two rules on, and check:
 1. `error.log` has nothing about `zz_fork_save_start_*` files, `set_building_level` or `complete_special_project`.
 2. Germany has the save's technologies on 1 January 1936 (spot-check the jet engines, radar and nuclear lines) and the 21 Special Projects completed.
 3. East Prussia (state 5) has air base 10, anti-air 5, radar 6 and infrastructure 5; no German building is lower than at a normal start.

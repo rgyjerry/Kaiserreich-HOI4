@@ -2,6 +2,11 @@
 
 One entry per session, newest first.
 
+## 2026-11-30 — Fix: save-start buildings did nothing
+
+- The user found German buildings at their 1936 levels with the buildings rule on. `error.log`: `fork_save_start_apply_buildings: Invalid Scope ... provided: None`, because the effect was called with no scope in `on_startup`.
+- Branch `fix-save-start-scope`: `build_save_start_rules.py` now calls the effect inside `GER = { }` and requires `country_exists = GER`. Regenerated from the save of 2026-11-29; a check confirms both calls are scoped, and the fork checker reports 0 problems. Decision 0008 has a "Fix" section. Not yet tested in game; it needs a new game.
+
 ## 2026-11-30 — Pushed master; no Egyptian–Persian war after the Levant Crisis
 
 - Pushed `master` to `origin` (fast-forward `62714677..31859205`, 26 commits).

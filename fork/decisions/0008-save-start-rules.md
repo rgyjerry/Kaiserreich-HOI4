@@ -1,6 +1,6 @@
 # 0008 — Game rules: start Germany with a save's progress
 
-**Status:** accepted and implemented on branch `save-start-rules` (2026-11-30). Not tested in game.
+**Status:** accepted and implemented on branch `save-start-rules` (2026-11-30). The user's in-game test the same day found the buildings rule doing nothing; that bug is fixed (see "Fix" below). The fix is not yet tested in game.
 
 ## Context
 
@@ -39,3 +39,13 @@ The user accepted these recommendations:
 - `set_building_level` builds the levels at once, as in KR's radar and nuclear special projects, and it accepts `infrastructure`, `air_base`, `anti_air_building` and `radar_station`.
 - The `<building> < N` trigger works for all four buildings, not only `air_base`.
 - Giving 1938–1940 technology and projects on 1 January 1936 does not break KR start-up scripts that check German technology.
+
+## Fix, 2026-11-30
+
+In the user's test, every German building stayed at its 1936 value; for example, East Prussia kept infrastructure 3, air base 6 and anti-air 2. `logs/error.log` showed the cause:
+
+    common/on_actions/zz_fork_save_start_generated_on_actions.txt:24: fork_save_start_apply_buildings: Invalid Scope, ... provided: None
+
+`on_startup` runs in no scope, and the engine rejects a scripted effect called there. The technology effect was already called inside `GER = { }`, so it ran. The tool now calls the buildings effect the same way, inside `GER = { }`. It also requires `country_exists = GER`, as the technology rule does. The states inside the effect are addressed by id, so the effect itself is unchanged.
+
+A game already started with the faulty file keeps its 1936 buildings, because the rule runs once, on the first day.
