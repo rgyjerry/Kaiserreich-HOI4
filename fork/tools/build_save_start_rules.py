@@ -169,7 +169,9 @@ def main():
                 "\t\t\t\tshow_modifiers = no",
                 "\t\t\t}",
                 "\t\t}"]
-    eff += ["\t}", "}", "", "# Any scope. Raises, never lowers, buildings in states %s owns." % tag,
+    eff += ["\t}", "}", "",
+            "# Country scope (%s): the engine rejects a scripted effect called with no scope." % tag,
+            "# The states are addressed by id. Raises, never lowers, buildings in states %s owns." % tag,
             "fork_save_start_apply_buildings = {"]
     for sid, levels in sorted(states):
         wanted = [(b, levels[b]) for b in BUILDINGS if levels.get(b, 0) > 0]
@@ -208,9 +210,10 @@ def main():
         "\t\t\t\tlimit = {",
         "\t\t\t\t\thas_game_rule = { rule = fork_save_start_buildings option = FORK_SAVE_START_ON }",
         "\t\t\t\t\tNOT = { has_global_flag = fork_save_start_buildings_applied }",
+        "\t\t\t\t\tcountry_exists = %s" % tag,
         "\t\t\t\t}",
         "\t\t\t\tset_global_flag = fork_save_start_buildings_applied",
-        "\t\t\t\tfork_save_start_apply_buildings = yes",
+        "\t\t\t\t%s = { fork_save_start_apply_buildings = yes }" % tag,
         "\t\t\t}",
         "\t\t}",
         "\t}",
