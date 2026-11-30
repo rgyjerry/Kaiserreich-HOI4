@@ -2,6 +2,13 @@
 
 One entry per session, newest first.
 
+## 2026-11-30 — Russia always accepts Finland's peace
+
+- Branch `finland-peace` from `master`.
+- Read-only first: KR's Russo-Finnish chain (`russia_foreign_policy_events.40`–`.50`). Finland cedes land and stays independent through `.41`/`.42`, or through German mediation (`.44`–`.47`).
+- The user wanted AI Russia to accept Finland's peace every time. The two AI weights in `.41` are now 100 and 0 (two lines marked `# fork 0010`).
+- Decision record: `fork/decisions/0010-finland-peace-always-accepted.md`. Not tested in game.
+
 ## 2026-11-30 — Both feature branches merged
 
 - The user tested `long-war-peace` and `black-monday-faster` in game and reported the tests complete.
