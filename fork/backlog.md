@@ -55,6 +55,5 @@ Tested by the user on 2026-11-30, who reported the tests complete; which checks 
 
 ## Unresolved questions
 
-- Name for Austria-Hungary's Greater Austria federal path (`AUS_united_states` cosmetic): "Greater Danubian Federation", "Imperial Danubian Federation" or keep "United States of Greater Austria". Waits for the user (decision 0009).
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.
 - The audit lists 95 name keys (as of decision 0005) that still lack a government-form word; most are the cases above, descriptors kept on purpose, or minor cosmetics (run `python3 -I fork/tools/audit_country_names.py --short`).
