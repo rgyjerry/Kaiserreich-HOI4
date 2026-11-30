@@ -1491,6 +1491,7 @@ country_event = { #Persia Annexes Iraq (EGY)
 	picture = GFX_OTT_Civil_War_Jabal
 
 	trigger = {
+		always = no # fork 0011: no Egyptian-Persian war over Iraq after the Ottoman surrender
 		PER = { owns_state = 291 } #Baghdad
 		is_faction_leader = yes
 	}
