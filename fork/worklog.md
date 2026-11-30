@@ -7,6 +7,7 @@ One entry per session, newest first.
 - Pushed `master` to `origin` (fast-forward `62714677..31859205`, 26 commits).
 - Read-only first, for the user: how the Levant Crisis starts (the Jerusalem and Sinai chain), the Ottoman surrender and the Treaty of Antalya, the Egyptian–Persian war over Iraq, Persia's Gulf decisions, and the Iran rename decision.
 - Branch `persia-egypt-no-war`: AI Persia now always accepts Egypt's demand to leave Iraq (`levant_crisis_events.17`), releasing Iraq, so no war follows the treaty. A first version disabled `.16` entirely; at the user's request that was replaced. Decision record: `fork/decisions/0011-no-egypt-persia-war-after-levant.md`. Not tested in game.
+- At the user's request, fast-forwarded `master` to `persia-egypt-no-war` and pushed it with this entry.
 
 ## 2026-11-30 — Decisions 0008–0010 merged
 
