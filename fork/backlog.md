@@ -49,9 +49,9 @@ Tested by the user on 2026-11-30, who reported the tests complete; which checks 
 ### Faster Black Monday recovery (decision 0007)
 
 Tested by the user on 2026-11-30, who reported the tests complete; which checks were covered was not recorded. To repeat: start a game with "Card Game Disabled" and play Germany to 1938:
-1. Black Monday steps down one level every 78 days after reaching level 10. Its tooltip says "every 78 days", and it is gone by about late February 1938.
+1. Revised 2026-12-01, not yet tested: level 10 lasts 117 days, then one level every 113 days. The tooltip says "about every 113 days", and Black Monday is gone on about 10 January 1939.
 2. Focuses gated by economic health (for example Vitalise Heavy Industry at −7) become available at the dates in the decision record.
-3. A drawn card game (default rule) also steps down every 78 days.
+3. A drawn card game (default rule) also steps down every 113 days.
 
 ### Start with a save's progress (decision 0008)
 

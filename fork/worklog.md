@@ -2,6 +2,12 @@
 
 One entry per session, newest first.
 
+## 2026-12-01 — Black Monday recovery moved to 10 January 1939
+
+- Branch `black-monday-1939` from `master`.
+- The user asked for full recovery on 10 January 1939. Level 10 is reached on about 25 March 1936, which leaves 1,021 days. Level 10 now lasts 117 days, and the other eight stages and the drawn-game entry 113 days each. These are the same 19 lines marked `# fork 0007`, plus the two tooltips.
+- Decision record 0007 revised: it now shows the KR, first-version and current unlock dates. Not tested in game.
+
 ## 2026-11-30 — Fix: save-start buildings did nothing
 
 - The user found German buildings at their 1936 levels with the buildings rule on. `error.log`: `fork_save_start_apply_buildings: Invalid Scope ... provided: None`, because the effect was called with no scope in `on_startup`.
