@@ -2561,7 +2561,7 @@ country_event = { # IT'S TIME TO DUEL
 				remove_ideas = GER_black_monday_10
 				add_timed_idea = {
 					idea = GER_disabled_black_monday_10
-					days = 78 # fork 0007
+					days = 117 # fork 0007
 				}
 				custom_effect_tooltip = GER_disabled_black_monday_tt
 			}
@@ -2586,7 +2586,7 @@ country_event = { # IT'S TIME TO DUEL
 			effect_tooltip = {
 				add_timed_idea = {
 					idea = GER_disabled_black_monday_10
-					days = 78 # fork 0007
+					days = 117 # fork 0007
 				}
 			}
 			custom_effect_tooltip = GER_disabled_black_monday_tt
