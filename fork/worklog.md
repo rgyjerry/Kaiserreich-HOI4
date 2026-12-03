@@ -2,6 +2,12 @@
 
 One entry per session, newest first.
 
+## 2026-12-03 — Fix: "Break Open the Gibraltar Straits" cancelled itself
+
+- Read-only first: the user reported that the decision cancels itself every time. `game.log` showed "Decision complete" followed within hours by "Decision cancel". Cause: KR's `cancel_trigger` repeats the `available` government check without negating it.
+- Branch `gibraltar-cancel-fix` from `master`. The `if`/`else` government check in the `cancel_trigger` of `GER_break_open_gibraltar` is replaced by two `AND` blocks that cancel only when the owner of Gibraltar no longer fits (11 lines marked `# fork 0012`). Decision record: `fork/decisions/0012-gibraltar-decision-cancel-fix.md`; in-game test added to the backlog. Not tested in game; not merged or pushed.
+- Commits: `ba9d115b` (fix, decision record, backlog, AGENTS.md), and the commit that adds this entry.
+
 ## 2026-12-01 — Black Monday recovery moved to 10 January 1939
 
 - Branch `black-monday-1939` from `master`.
