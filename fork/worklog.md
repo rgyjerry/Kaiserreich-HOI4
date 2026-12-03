@@ -2,6 +2,14 @@
 
 One entry per session, newest first.
 
+## 2026-12-03 — No British AI war on Halifax-released Scotland or Wales
+
+- Read-only first: every KR war, war goal, claim and annexation effect near Scottish, Welsh or Great Britain references was read. Britain's only war on them (`united_kingdom_events.134`) is reached through `GBR_demand_uk_state`, already hidden by 0013; the other chains exclude them or need them as subjects. The remaining risk is an ordinary AI war, and 0006's ban lapses when `fork_halifax_partition_in_force` is cleared.
+- Branch `halifax-uk-war-ban` from `master`. New `common/ai_strategy/zz_fork_halifax_uk.txt`: `declare_war` -10000 against `SCO` / `WLS` for AI countries of original tag `IMP`, `ENG` or `GBP` (the user's choice), tied to the permanent flags `fork_halifax_released_SCO` / `_WLS`. No upstream edit. Decision record 0013 extended; in-game test added to the backlog. Not tested in game.
+- Checks: braces balanced and CRLF; `check_fork_cosmetics.py` reports 0 problems.
+- Commits: `be021ed3` (the change), and the commit that adds this entry.
+- At the user's request, fast-forwarded `master` to `halifax-uk-war-ban` and pushed it with this entry.
+
 ## 2026-12-03 — The United Kingdom cannot demand Scotland or Wales after Halifax
 
 - Read-only first: after a Halifax partition, KR's `GBR_demand_uk_state` let the AI United Kingdom absorb Scotland and attack Wales; 0006's AI war ban does not cover decisions. No other KR route moves Scottish or Welsh states to the United Kingdom without a war.
