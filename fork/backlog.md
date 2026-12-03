@@ -83,6 +83,7 @@ Not tested in game. After a Halifax partition that releases Scotland and Wales, 
 1. The decision "Demand [country]" is not listed for Scotland or Wales; it still is for Northern Ireland if that applies.
 2. In a save made before decision 0013, within a week of loading, `fork_halifax_released_SCO` and `fork_halifax_released_WLS` are set (check with the console or the next save).
 3. `error.log` has no line about `fork_halifax_blocks_uk_demand` or `zz_fork_halifax_uk_*`.
+4. With Germany at war with the Entente (so `fork_halifax_partition_in_force` is cleared), British AI countries (original tag `IMP`, `ENG` or `GBP`) still do not declare war on Scotland or Wales over a few in-game years.
 
 ## Unresolved questions
 

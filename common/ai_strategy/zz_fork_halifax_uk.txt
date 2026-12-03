@@ -1,0 +1,45 @@
+# Kaiserreich fork: British AI countries never attack a Scotland or Wales released by the Halifax partition.
+# Decision record: fork/decisions/0013-halifax-uk-demand-block.md
+# Unlike fork_halifax_partition_no_war (decision 0006), these depend on the permanent
+# fork_halifax_released_SCO / _WLS flags, so they do not lapse when the Halifax terms are dropped.
+# IMP covers the restored United Kingdom (KR's GBR alias); ENG is the Union of Britain, GBP Great Britain.
+
+fork_halifax_no_british_war_SCO = {
+	allowed = {
+		OR = {
+			original_tag = IMP
+			original_tag = ENG
+			original_tag = GBP
+		}
+	}
+	enable = {
+		has_global_flag = fork_halifax_released_SCO
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = declare_war
+		id = "SCO"
+		value = -10000
+	}
+}
+
+fork_halifax_no_british_war_WLS = {
+	allowed = {
+		OR = {
+			original_tag = IMP
+			original_tag = ENG
+			original_tag = GBP
+		}
+	}
+	enable = {
+		has_global_flag = fork_halifax_released_WLS
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = declare_war
+		id = "WLS"
+		value = -10000
+	}
+}

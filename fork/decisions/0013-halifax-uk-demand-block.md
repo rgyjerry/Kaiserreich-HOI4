@@ -23,13 +23,27 @@ The user chose to block the decision only in games where the Halifax partition r
 - `fork_halifax_partition_britain` (0006) now also sets the permanent flag `fork_halifax_released_SCO` or `fork_halifax_released_WLS` when it transfers Scottish or Welsh states. Unlike `fork_halifax_partition_in_force`, nothing clears these flags.
 - Campaigns whose partition ran before this change have only `fork_halifax_partition_in_force`. `common/on_actions/zz_fork_halifax_uk_on_actions.txt` (`on_weekly_SCO`, `on_weekly_WLS`) turns it into the permanent flag. Until that first weekly check, the trigger accepts `fork_halifax_partition_in_force` directly.
 
+## Addition: no British AI war against them (2026-12-03)
+
+The user then asked whether KR's events or focuses would still let Britain declare war on a Halifax-released Scotland or Wales. Every `declare_war_on`, `create_wargoal`, claim and annexation effect near a Scottish, Welsh or Great Britain reference was read:
+
+- `united_kingdom_events.134` ("War it is") is reached only from `GBR_demand_uk_state`, now hidden for them.
+- `GBR_demand_england` and its war chain (`united_kingdom_events.135`, `.137`) exclude targets whose original tag is `SCO` or `WLS`.
+- The Union of Britain annexes Scotland and Wales only as its own subjects (`union_of_britain_events.360`).
+- The Entente's demand for British land (`entente_events.340`) applies only to British subjects of Entente allies, or to British states that are not the owner's core; the partition makes neither.
+- No British focus declares war on them or claims their states.
+
+The remaining risk was an ordinary AI war. 0006's ban covers only `IMP` and `NFA`, and it ends when `fork_halifax_partition_in_force` is cleared: Germany's betrayal in a hand-back event, Germany's capitulation (`entente_events.330`), or a war between Germany and the Entente (`entente_events.332`).
+
+`common/ai_strategy/zz_fork_halifax_uk.txt` adds `declare_war` −10000 against `SCO` while `fork_halifax_released_SCO` is set, and against `WLS` while `fork_halifax_released_WLS` is set, for AI countries whose original tag is `IMP` (the restored United Kingdom; KR's `GBR` alias is `original_tag = IMP` with `IMP_is_britain`), `ENG` (the Union of Britain) or `GBP` (Great Britain). The user chose all British tags rather than every AI country. 0006's ban, including its protection of Germany, is unchanged.
+
 ## Upstream edit
 
 `common/decisions/GBR decisions (United Kingdom).txt`: two lines in `GBR_demand_uk_state`, each marked `# fork 0013`. Overriding the decision would mean defining it again under the same key in another file, and the engine's handling of a duplicate decision key is not documented.
 
 ## Known limits
 
-- Wars are not blocked: KR events that declare war, and AI war declarations once 0006's ban has lapsed, still apply.
+- The AI strategy only removes the AI's wish to declare war; it does not stop players or war declarations written into events and decisions (none was found for Britain). Non-British countries are not covered: for example Ireland's decision "Reclaim Gaelic Lands" claims the Scottish Highlands and declares war on their owner, and Norway's focuses claim Orkney & Shetland.
 - A decision already taken, or a demand event already pending, is not undone.
 - In a campaign upgraded through the weekly check, `fork_halifax_partition_in_force` is also set when only French land was handed over. If Scotland or Wales then exists through another path, the United Kingdom cannot demand it either. New partitions set the per-country flags directly and avoid this.
 - Not tested in game.
