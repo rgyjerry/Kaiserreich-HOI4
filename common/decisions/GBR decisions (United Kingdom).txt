@@ -166,6 +166,7 @@ GBR_rebuilding_empire = {
 			country_exists = FROM
 			NOT = { has_war_with = FROM }
 			NOT = { has_war_with = FROM.overlord }
+			NOT = { FROM = { fork_halifax_blocks_uk_demand = yes } } # fork 0013
 			if = {
 				limit = { FROM = { tag = NIR } }
 				NOT = { has_subject = FROM }
@@ -194,6 +195,7 @@ GBR_rebuilding_empire = {
 		target_trigger = {
 			NOT = { has_war_with = FROM }
 			NOT = { has_war_with = FROM.overlord }
+			NOT = { FROM = { fork_halifax_blocks_uk_demand = yes } } # fork 0013
 			is_subject = no
 		}
 

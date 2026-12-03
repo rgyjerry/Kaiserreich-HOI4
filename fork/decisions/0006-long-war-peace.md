@@ -68,6 +68,7 @@ A new option in "Our Demands" (`entente_events.305`): Canada (or the restored Un
 - `entente_events.322` ("Returning French Territory"): `fork_halifax_partition_france`. Lille and Pas-de-Calais, where owned by that country, go to the Belgian tag alias `BLG` (Flanders or Wallonia carrying the `BEL` cosmetic, else `BEL`). If `BLG` does not exist they go to `WAL`, then `FLA`. A recipient at war with the owner is skipped. Each transferred state loses the cores and claims of `NFA` and `FRA` and gets a core of the recipient. Without that core, KR's 322 would fire again for the recipient (Belgium starts as a German puppet, so it counts as Germany's ally) and event 329 would hand both states to France.
 - Only states that are actually transferred are changed. `fork_halifax_partition_in_force` is set only when something was transferred.
 - While that flag is set, AI countries with original tag `IMP` or `NFA` get `declare_war` −10000 against `SCO`, `WLS` and `GER`. Germany's betrayal option in either hand-back event (`322.b`, `323.b`) clears the flag, as do KR's two events that cancel the Halifax terms: Germany's capitulation (`330`) and a war between Germany and the Entente (`332`). The removed cores and claims are not given back.
+- Decision 0013 adds permanent flags `fork_halifax_released_SCO` and `fork_halifax_released_WLS` here, and hides KR's "Demand" decision of the United Kingdom (`GBR_demand_uk_state`) for a country the partition released.
 
 ## Upstream edits
 

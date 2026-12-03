@@ -1,0 +1,25 @@
+# Kaiserreich fork: the United Kingdom cannot demand Scotland or Wales after the Halifax partition.
+# Decision record: fork/decisions/0013-halifax-uk-demand-block.md
+
+# Country scope (the target of GBR_demand_uk_state).
+# True for Scotland or Wales once the Halifax partition has released it.
+# fork_halifax_partition_in_force also counts, for the days before the weekly check below
+# has set the permanent flag in a campaign whose partition happened before decision 0013.
+fork_halifax_blocks_uk_demand = {
+	OR = {
+		AND = {
+			tag = SCO
+			OR = {
+				has_global_flag = fork_halifax_released_SCO
+				has_global_flag = fork_halifax_partition_in_force
+			}
+		}
+		AND = {
+			tag = WLS
+			OR = {
+				has_global_flag = fork_halifax_released_WLS
+				has_global_flag = fork_halifax_partition_in_force
+			}
+		}
+	}
+}

@@ -77,6 +77,13 @@ Not tested in game. With Germany as faction leader and Gibraltar (118) held by a
 3. `error.log` has no line about `GER_break_open_gibraltar`.
 4. The decision is still cancelled when the owner changes to a government that no longer fits, or signs a non-aggression pact with Germany.
 
+### The United Kingdom cannot demand Scotland or Wales after Halifax (decision 0013)
+
+Not tested in game. After a Halifax partition that releases Scotland and Wales, with the restored United Kingdom at peace and owning England:
+1. The decision "Demand [country]" is not listed for Scotland or Wales; it still is for Northern Ireland if that applies.
+2. In a save made before decision 0013, within a week of loading, `fork_halifax_released_SCO` and `fork_halifax_released_WLS` are set (check with the console or the next save).
+3. `error.log` has no line about `fork_halifax_blocks_uk_demand` or `zz_fork_halifax_uk_*`.
+
 ## Unresolved questions
 
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.

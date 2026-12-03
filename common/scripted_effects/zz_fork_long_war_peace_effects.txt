@@ -178,6 +178,7 @@ fork_halifax_partition_britain = {
 				}
 			}
 			set_global_flag = fork_halifax_partition_in_force
+			set_global_flag = fork_halifax_released_SCO # decision 0013: the UK may not demand Scotland
 		}
 		if = {
 			limit = {
@@ -205,6 +206,7 @@ fork_halifax_partition_britain = {
 				}
 			}
 			set_global_flag = fork_halifax_partition_in_force
+			set_global_flag = fork_halifax_released_WLS # decision 0013: the UK may not demand Wales
 		}
 	}
 }
