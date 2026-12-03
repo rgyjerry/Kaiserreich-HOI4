@@ -69,6 +69,14 @@ Not tested in game. With AI Russia and Finland at war alone, take Viipuri and pu
 
 Not tested in game. In a Levant Crisis where AI Persia fights the Ottomans and gains Baghdad, check after the Ottoman surrender that Persia answers Egypt's demand with "We cannot fight them", that Iraq is released, and that no war follows.
 
+### "Break Open the Gibraltar Straits" no longer cancels itself (decision 0012)
+
+Not tested in game. With Germany as faction leader and Gibraltar (118) held by a socialist or dictatorial owner (socialist only, if Germany's government is not elected), take the decision and check:
+1. `game.log` has no "Decision cancel GER_break_open_gibraltar" right after "Decision complete".
+2. After 20 days Germany gets a claim on Gibraltar and is at war with its owner.
+3. `error.log` has no line about `GER_break_open_gibraltar`.
+4. The decision is still cancelled when the owner changes to a government that no longer fits, or signs a non-aggression pact with Germany.
+
 ## Unresolved questions
 
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.

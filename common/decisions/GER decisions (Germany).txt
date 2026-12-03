@@ -3516,18 +3516,17 @@ foreign_politics = {
 				second_weltkrieg_can_start = no
 				var:118.owner = { has_civil_war = yes }
 				var:118.owner = { has_capitulated = yes }
-				if = {
-					limit = { has_elected_government = yes }
-					var:118.owner = {
-						OR = {
-							has_socialist_government = yes
-							has_dictatorship_government = yes
-						}
-					}
-				}
-				else = {
-					var:118.owner = { has_socialist_government = yes }
-				}
+				AND = { # fork 0012: elected government, target no longer socialist or a dictatorship
+					has_elected_government = yes # fork 0012
+					var:118.owner = { # fork 0012
+						has_socialist_government = no # fork 0012
+						has_dictatorship_government = no # fork 0012
+					} # fork 0012
+				} # fork 0012
+				AND = { # fork 0012: other government, target no longer socialist
+					has_elected_government = no # fork 0012
+					var:118.owner = { has_socialist_government = no } # fork 0012
+				} # fork 0012
 				has_non_aggression_pact_with = 118.owner
 				has_guaranteed = 118.owner
 			}
