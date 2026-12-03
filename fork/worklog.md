@@ -2,6 +2,14 @@
 
 One entry per session, newest first.
 
+## 2026-12-03 — The United Kingdom cannot demand Scotland or Wales after Halifax
+
+- Read-only first: after a Halifax partition, KR's `GBR_demand_uk_state` let the AI United Kingdom absorb Scotland and attack Wales; 0006's AI war ban does not cover decisions. No other KR route moves Scottish or Welsh states to the United Kingdom without a war.
+- Branch `halifax-uk-demand-block` from `master`. The user chose to block the decision only where the partition released the country. New trigger `fork_halifax_blocks_uk_demand`; two lines marked `# fork 0013` in the decision's `visible` and `target_trigger`; the partition effect sets permanent flags `fork_halifax_released_SCO` / `_WLS`; a weekly check upgrades campaigns partitioned before this change. Decision record: `fork/decisions/0013-halifax-uk-demand-block.md`; 0006 cross-referenced; in-game test added to the backlog. Not tested in game.
+- Checks: braces balanced and CRLF in all four script files; `check_fork_cosmetics.py` reports 0 problems.
+- Commits: `136270d8` (change, decision record, docs), and the commit that adds this entry.
+- At the user's request, fast-forwarded `master` to `halifax-uk-demand-block` and pushed it with this entry.
+
 ## 2026-12-03 — Fix: "Break Open the Gibraltar Straits" cancelled itself
 
 - Read-only first: the user reported that the decision cancels itself every time. `game.log` showed "Decision complete" followed within hours by "Decision cancel". Cause: KR's `cancel_trigger` repeats the `available` government check without negating it.
