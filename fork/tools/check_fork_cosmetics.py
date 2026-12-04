@@ -31,7 +31,9 @@ KR_TRIGGER = "fork_has_kr_cosmetic_tag"
 BUILTIN = {"drop_cosmetic_tag",
            # decision 0006 and later
            "abort_when_not_enabled", "dismantle_faction", "has_capitulated", "is_faction_leader",
-           "is_in_faction", "leave_faction", "popup", "show_modifiers", "allow_achievements"}
+           "is_in_faction", "leave_faction", "popup", "show_modifiers", "allow_achievements",
+           # decision 0014
+           "include_constructions", "instant_build", "is_ai"}
 # Scope keywords that may stand where a tag is expected (`tag = FROM`).
 SCOPE_KEYWORDS = {"ROOT", "FROM", "PREV", "THIS", "OWNER", "CONTROLLER"}
 COMMENT = re.compile(r"#.*")

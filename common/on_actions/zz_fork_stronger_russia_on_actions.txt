@@ -1,0 +1,24 @@
+# Kaiserreich fork: apply the "Stronger Russia" game rule once at the start.
+# Decision record: fork/decisions/0014-stronger-russia-rule.md
+
+on_actions = {
+	# Not run on a specific country, so the effect is called inside RUS = { }.
+	# The flag stops a second run.
+	on_startup = {
+		effect = {
+			if = {
+				limit = {
+					NOT = { has_global_flag = fork_stronger_russia_applied }
+					OR = {
+						has_game_rule = { rule = fork_stronger_russia option = FORK_STRONGER_RUSSIA_STRONG }
+						has_game_rule = { rule = fork_stronger_russia option = FORK_STRONGER_RUSSIA_VERY_STRONG }
+					}
+					country_exists = RUS
+					RUS = { is_ai = yes }
+				}
+				set_global_flag = fork_stronger_russia_applied
+				RUS = { fork_stronger_russia_apply = yes }
+			}
+		}
+	}
+}

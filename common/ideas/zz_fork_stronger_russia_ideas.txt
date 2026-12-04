@@ -1,0 +1,24 @@
+# Kaiserreich fork: national spirits for the "Stronger Russia" game rule.
+# Decision record: fork/decisions/0014-stronger-russia-rule.md
+# Added once at the start by fork_stronger_russia_apply; nothing removes them.
+
+ideas = {
+	country = {
+		fork_stronger_russia_strong = {
+			picture = RUS_the_russian_cause
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.40
+				industrial_capacity_factory = 0.25
+			}
+		}
+		fork_stronger_russia_very_strong = {
+			picture = RUS_the_russian_cause
+			removal_cost = -1
+			modifier = {
+				conscription_factor = 0.75
+				industrial_capacity_factory = 0.50
+			}
+		}
+	}
+}

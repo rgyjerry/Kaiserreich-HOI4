@@ -1,0 +1,13 @@
+# Kaiserreich fork: triggers for the "Stronger Russia" game rule.
+# Decision record: fork/decisions/0014-stronger-russia-rule.md
+
+# State scope. Factories and civilian factories share slots, so one check covers both.
+# include_constructions counts queued constructions as occupied.
+fork_stronger_russia_state_has_slot = {
+	is_controlled_by = RUS
+	free_building_slots = {
+		building = industrial_complex
+		size > 0
+		include_constructions = yes
+	}
+}

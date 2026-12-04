@@ -1,0 +1,26 @@
+### Kaiserreich fork: a stronger AI Russia (decision 0014)
+### Applied once at the start by common/on_actions/zz_fork_stronger_russia_on_actions.txt,
+### only when Russia (RUS) is AI-controlled.
+
+fork_stronger_russia = {
+	name = FORK_STRONGER_RUSSIA
+	group = RULE_GROUP_KAISERREICH_RULES_ESE_EUROPE_CENTRAL_ASIA
+	default = {
+		name = DEFAULT
+		text = RULE_OPTION_FORK_STRONGER_RUSSIA_OFF
+		desc = RULE_OPTION_FORK_STRONGER_RUSSIA_OFF_DESC
+		allow_achievements = yes
+	}
+	option = {
+		name = FORK_STRONGER_RUSSIA_STRONG
+		text = RULE_OPTION_FORK_STRONGER_RUSSIA_STRONG
+		desc = RULE_OPTION_FORK_STRONGER_RUSSIA_STRONG_DESC
+		allow_achievements = no
+	}
+	option = {
+		name = FORK_STRONGER_RUSSIA_VERY_STRONG
+		text = RULE_OPTION_FORK_STRONGER_RUSSIA_VERY_STRONG
+		desc = RULE_OPTION_FORK_STRONGER_RUSSIA_VERY_STRONG_DESC
+		allow_achievements = no
+	}
+}

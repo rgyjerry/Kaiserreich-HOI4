@@ -85,6 +85,17 @@ Not tested in game. After a Halifax partition that releases Scotland and Wales, 
 3. `error.log` has no line about `fork_halifax_blocks_uk_demand` or `zz_fork_halifax_uk_*`.
 4. With Germany at war with the Entente (so `fork_halifax_partition_in_force` is cleared), British AI countries (original tag `IMP`, `ENG` or `GBP`) still do not declare war on Scotland or Wales over a few in-game years.
 
+### Stronger Russia game rule (decision 0014)
+
+Not tested in game. Start a German game with "Stronger Russia" on "Strong", then again on "Very Strong", and check on 1 January 1936:
+1. `error.log` has nothing about `zz_fork_stronger_russia_*` files, `set_building_level`, `add_building_construction` or `add_resource`.
+2. Russia has the national spirit "Russian Rearmament" (or "Total Russian Rearmament"), with the recruitable-population and factory-output bonuses shown.
+3. Every Russian state has infrastructure 5.
+4. Russia has 50 + 50 (or 90 + 90) more civilian and military factories than at a normal start (83 in KR 1.7.2: 50 civilian, 33 military), mostly in European states; if fewer, note how many.
+5. Perm, Ekaterinburg, Chelyabinsk and Ufa show the extra rubber and coal.
+6. With the rule off, or when playing Russia, nothing changes.
+7. Later in the game, Russia's production screen shows more fighter lines than without the rule.
+
 ## Unresolved questions
 
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.

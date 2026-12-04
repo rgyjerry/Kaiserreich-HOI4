@@ -1,0 +1,18 @@
+﻿l_english:
+ # Kaiserreich fork: a stronger AI Russia.
+ # Decision record: fork/decisions/0014-stronger-russia-rule.md
+
+ ### Game rule ###
+ FORK_STRONGER_RUSSIA: "£KR_game_rule_flag_RUS  Stronger Russia"
+ RULE_OPTION_FORK_STRONGER_RUSSIA_OFF: "Off"
+ RULE_OPTION_FORK_STRONGER_RUSSIA_OFF_DESC: "Russia starts as normal."
+ RULE_OPTION_FORK_STRONGER_RUSSIA_STRONG: "£KR_game_rule_flag_RUS  Strong"
+ RULE_OPTION_FORK_STRONGER_RUSSIA_STRONG_DESC: "If Russia is AI-controlled, at the start it gets: infrastructure 5 in every state; 50 civilian and 50 military factories, in European states first, as far as free slots allow; +100 rubber and +76 coal in the Urals; a national spirit with +40% recruitable population and +25% factory output; and an AI that builds more fighters. Can be combined with the custom difficulty setting for Russia."
+ RULE_OPTION_FORK_STRONGER_RUSSIA_VERY_STRONG: "£KR_game_rule_flag_RUS  Very Strong"
+ RULE_OPTION_FORK_STRONGER_RUSSIA_VERY_STRONG_DESC: "If Russia is AI-controlled, at the start it gets: infrastructure 5 in every state; 90 civilian and 90 military factories, in European states first, as far as free slots allow; +200 rubber and +136 coal in the Urals; a national spirit with +75% recruitable population and +50% factory output; and an AI that builds many more fighters. Can be combined with the custom difficulty setting for Russia."
+
+ ### National spirits ###
+ fork_stronger_russia_strong: "Russian Rearmament"
+ fork_stronger_russia_strong_desc: "Russia has thrown its vast reserves of men and industry into rebuilding its strength."
+ fork_stronger_russia_very_strong: "Total Russian Rearmament"
+ fork_stronger_russia_very_strong_desc: "Every factory, mine and village in Russia has been mobilised to restore it as the great power of the East."

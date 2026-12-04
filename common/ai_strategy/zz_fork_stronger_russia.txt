@@ -1,0 +1,36 @@
+# Kaiserreich fork: a Russia strengthened by the "Stronger Russia" game rule builds more fighters.
+# Decision record: fork/decisions/0014-stronger-russia-rule.md
+# equipment_production_factor raises the factories the AI thinks it needs for a category
+# (base game common/ai_strategy/_documentation.md). It adds to KR's own RUS strategies.
+
+fork_stronger_russia_fighters_strong = {
+	allowed = {
+		original_tag = RUS
+	}
+	enable = {
+		has_idea = fork_stronger_russia_strong
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = fighter
+		value = 50
+	}
+}
+
+fork_stronger_russia_fighters_very_strong = {
+	allowed = {
+		original_tag = RUS
+	}
+	enable = {
+		has_idea = fork_stronger_russia_very_strong
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = equipment_production_factor
+		id = fighter
+		value = 100
+	}
+}
