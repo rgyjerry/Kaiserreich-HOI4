@@ -8,7 +8,7 @@ One entry per session, newest first.
 - Branch `treaty-free-city` from `master`. New country tag `SPB`, the fork's first (tag, country and history files, a scripted flag, party names from Russia's). The Treaty of Moscow now also releases Petrograd as the "Free City of Saint Petersburg", guaranteed by Germany, protected from Russia like the Amur-Ussuri Republic, and led by Pyotr Dolgorukov, moved from Russia. Design approved by the user; leader chosen at the user's request for a Russian character. Recorded as an addition to decision 0015; `AGENTS.md` lists the new file locations. Not tested in game.
 - `check_fork_cosmetics.py`: `promote_leader` added; it reports 0 problems.
 - Commits: `699ca952` (the change), and the commit that adds this entry.
-- At the user's request, fast-forwarded `master` to `treaty-free-city` (not pushed).
+- At the user's request, fast-forwarded `master` to `treaty-free-city`, and pushed it.
 
 ## 2026-12-04 — Treaty of Moscow terms
 
@@ -16,7 +16,7 @@ One entry per session, newest first.
 - Branch `treaty-of-moscow-terms` from `master`. New fork effects called from `RUS_set_up_peace_conference_with_germany`: the four Mountain Republic states and the five states north of them become the "Ciscaucasian Federation" (`MNR`, guaranteed by Germany); Russian-owned cores of Kazakhstan, Turkestan, Bukhara and Khiva go back to them; Primorye and Amur become the "Amur-Ussuri Republic" (`FER`), protected by a non-aggression pact, an AI war ban and closed KR events and focus. Ukraine's gain shrinks to Rostov. Names chosen by the user; German East Asia unchanged. Upstream edits in three files, marked `# fork 0015`. Decision record 0015; in-game test added to the backlog. Not tested in game.
 - `check_fork_cosmetics.py`: two engine keywords added; it reports 0 problems.
 - Commits: `98fd704f` (the change), and the commit that adds this entry.
-- At the user's request, fast-forwarded `master` to `treaty-of-moscow-terms` (not pushed).
+- At the user's request, fast-forwarded `master` to `treaty-of-moscow-terms`, and pushed it.
 
 ## 2026-12-04 — Stronger Russia game rule
 
