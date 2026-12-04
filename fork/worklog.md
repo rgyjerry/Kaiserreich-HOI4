@@ -2,6 +2,13 @@
 
 One entry per session, newest first.
 
+## 2026-12-04 — Japan leaves the Co-Prosperity Sphere when it makes peace
+
+- Read-only first: confirmed from the fork's scripts what Japan's peace with Germany (decision 0006) does; Fengtian stayed in the Co-Prosperity Sphere.
+- Branch `japan-leaves-sphere` from `master`. On acceptance Japan now frees its subjects, dissolves the Co-Prosperity Sphere and, with its freed subjects, makes a white peace with every enemy (Germany's acceptance) or with the Entente's side (the Entente's acceptance); other former members keep their wars. The colonies cession and the 10-year protection stay. Event texts and tooltips rewritten. Choices by the user; recorded as a revision in decision 0006, backlog test 3 updated. Not tested in game.
+- `check_fork_cosmetics.py` reports 0 problems.
+- Commits: `8ffd8f02` (the change), and the commit that adds this entry.
+
 ## 2026-12-04 — Free City of Saint Petersburg
 
 - Read-only first: KR has no Petrograd country; its free-city precedents are "Free City of Riga" and the "Free State of East Prussia".
