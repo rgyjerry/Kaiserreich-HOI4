@@ -2,6 +2,13 @@
 
 One entry per session, newest first.
 
+## 2026-12-04 — Treaty of Moscow terms
+
+- Read-only first: worked out which Russian states the Treaty of Moscow sends to the peace conference and drew maps for the user (outside the repository). Found that `RSA`'s states in the Baltic, Belarusian, Lithuanian and Ukrainian ambition areas always return to the conference, and that Central Asia is released, not sent to the conference, unless Russia is at war there.
+- Branch `treaty-of-moscow-terms` from `master`. New fork effects called from `RUS_set_up_peace_conference_with_germany`: the four Mountain Republic states and the five states north of them become the "Ciscaucasian Federation" (`MNR`, guaranteed by Germany); Russian-owned cores of Kazakhstan, Turkestan, Bukhara and Khiva go back to them; Primorye and Amur become the "Amur-Ussuri Republic" (`FER`), protected by a non-aggression pact, an AI war ban and closed KR events and focus. Ukraine's gain shrinks to Rostov. Names chosen by the user; German East Asia unchanged. Upstream edits in three files, marked `# fork 0015`. Decision record 0015; in-game test added to the backlog. Not tested in game.
+- `check_fork_cosmetics.py`: two engine keywords added; it reports 0 problems.
+- Commits: `98fd704f` (the change), and the commit that adds this entry.
+
 ## 2026-12-04 — Stronger Russia game rule
 
 - Read-only first: KR's custom difficulty "Strengthen the Russian Republic" (`diff_strong_ai_generic`) adds no manpower, resources, factory output or aircraft, which is where an AI Russia had failed in play. Counted Russia's 1936 start from `history/states`: 104 states, none at infrastructure 5, 83 factories, about 233 free shared slots.
