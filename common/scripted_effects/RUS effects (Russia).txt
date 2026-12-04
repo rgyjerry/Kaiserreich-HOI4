@@ -7360,6 +7360,7 @@ RUS_set_up_peace_conference_with_germany = {
 				limit = { has_subject = MNR }
 				annex_country = { target = MNR }
 			}
+			fork_tom_release_states = yes # fork 0015
 			#Set up contested states to be part of the peace conference
 			every_owned_state = {
 				limit = {
@@ -7402,6 +7403,7 @@ RUS_set_up_peace_conference_with_germany = {
 			}
 			if = {
 				limit = {
+					always = no # fork 0015: Central Asia never goes to the conference
 					OR = {
 						has_war_with = KAZ
 						has_war_with = TRK
@@ -7715,6 +7717,8 @@ RUS_set_up_peace_conference_with_germany = {
 				}
 			}
 		}
+
+		fork_tom_protect_far_east = yes # fork 0015
 
 		### news event
 		news_event = { id = russia_news_events.13 days = 2 }

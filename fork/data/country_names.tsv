@@ -3593,3 +3593,49 @@ ALB_fork_kingdom_syndicalist_DEF		$ALB_syndicalist_DEF$	fallback: the effect dro
 ALB_fork_kingdom_radical_socialist		$ALB_radical_socialist$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
 ALB_fork_kingdom_radical_socialist_DEF		$ALB_radical_socialist_DEF$	fallback: the effect drops this cosmetic for socialists; decision 0005	high	yes
 ALB_fork_kingdom_ADJ		$ALB_ADJ$	fallback: equals the name the game currently falls back to; decision 0005	high	yes
+MNR_fork_ciscaucasia		Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_DEF		the Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_social_democrat		Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_social_democrat_DEF		the Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_social_liberal		Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_social_liberal_DEF		the Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_market_liberal		Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_market_liberal_DEF		the Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_social_conservative		Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_social_conservative_DEF		the Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_authoritarian_democrat		Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_authoritarian_democrat_DEF		the Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_paternal_autocrat		Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_paternal_autocrat_DEF		the Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_national_populist		Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_national_populist_DEF		the Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_totalist		Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_totalist_DEF		the Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_syndicalist		Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_syndicalist_DEF		the Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_radical_socialist		Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_radical_socialist_DEF		the Ciscaucasian Federation	user choice; decision 0015	high	yes
+MNR_fork_ciscaucasia_ADJ		Ciscaucasian	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri		Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_DEF		the Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_social_democrat		Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_social_democrat_DEF		the Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_social_liberal		Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_social_liberal_DEF		the Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_market_liberal		Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_market_liberal_DEF		the Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_social_conservative		Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_social_conservative_DEF		the Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_authoritarian_democrat		Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_authoritarian_democrat_DEF		the Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_paternal_autocrat		Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_paternal_autocrat_DEF		the Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_national_populist		Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_national_populist_DEF		the Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_totalist		Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_totalist_DEF		the Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_syndicalist		Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_syndicalist_DEF		the Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_radical_socialist		Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_radical_socialist_DEF		the Amur-Ussuri Republic	user choice; decision 0015	high	yes
+FER_fork_amur_ussuri_ADJ		Amurian	user choice; decision 0015	high	yes

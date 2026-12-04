@@ -716,6 +716,9 @@ country_event = { #From Siberia with Scorn
 	title = russia_free_army_events.19.t
 	desc = russia_free_army_events.19.d
 	is_triggered_only = yes
+	trigger = { # fork 0015
+		NOT = { has_global_flag = fork_tom_far_east_protected } # fork 0015
+	} # fork 0015
 
 	option = {
 		log = "[GetLogInfo]: event russia_free_army_events.19 option russia_free_army_events.19.a"
@@ -740,6 +743,7 @@ country_event = { #Unification with Siberia
 	picture = GFX_report_event_RUS_tomsk
 
 	trigger = {
+		NOT = { has_global_flag = fork_tom_far_east_protected } # fork 0015
 		exists = yes
 		is_ai = yes
 		is_subject = no
@@ -911,6 +915,7 @@ country_event = { #Ultimatum from Boldyrev
 	desc = russia_free_army_events.24.d
 	is_triggered_only = yes
 	trigger = {
+		NOT = { has_global_flag = fork_tom_far_east_protected } # fork 0015
 		NOT = { has_war_with = FROM }
 	}
 	picture = GFX_report_event_RUS_troops2

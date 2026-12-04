@@ -96,6 +96,16 @@ Not tested in game. Start a German game with "Stronger Russia" on "Strong", then
 6. With the rule off, or when playing Russia, nothing changes.
 7. Later in the game, Russia's production screen shows more fighter lines than without the rule.
 
+### Treaty of Moscow terms (decision 0015)
+
+Not tested in game. Play Germany to a Russian defeat (or set it up with the console) until "The Treaty of Moscow" fires, then check:
+1. `error.log` has nothing about `zz_fork_treaty_of_moscow_*` files, `fork_tom_*` effects or the `*_fork_*` flags.
+2. Dagestan, Chechnya, Terek, Vladikavkaz, Ekaterinodar, Novorossiysk, Stavropol, Elista and Velikoknyazhesk belong to the "Ciscaucasian Federation", with its flag, guaranteed by Germany, and none of them is in the peace conference.
+3. Rostov is in the conference; Ekaterinodar and Novorossiysk are not.
+4. Russian-owned Kazakh land (and Turkestani, Bukharan or Khivan land, if Russia took any) belongs to those countries, even when Russia was at war with one of them.
+5. Vladivostok, Khabarovsk, Nikolayevsk, Amur and Blagoveshchensk belong to the "Amur-Ussuri Republic", at peace with Russia and with a non-aggression pact.
+6. Over a few in-game years, the new Russia does not attack or annex it: the focus "Siberian Ultimatum" is bypassed and "Ultimatum from Boldyrev" does not appear.
+
 ## Unresolved questions
 
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.

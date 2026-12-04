@@ -1,0 +1,21 @@
+# Kaiserreich fork: the AI Russia never attacks the Amur-Ussuri Republic released by the Treaty of Moscow.
+# Decision record: fork/decisions/0015-treaty-of-moscow-terms.md
+
+fork_tom_no_russian_war_FER = {
+	allowed = {
+		OR = {
+			original_tag = RSA
+			original_tag = RUS
+		}
+	}
+	enable = {
+		has_global_flag = fork_tom_far_east_protected
+	}
+	abort_when_not_enabled = yes
+
+	ai_strategy = {
+		type = declare_war
+		id = "FER"
+		value = -10000
+	}
+}

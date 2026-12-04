@@ -18656,7 +18656,10 @@ focus_tree = {
 			focus = RUS_russia_in_german_world
 		}
 		bypass = {
+			OR = { # fork 0015
 			NOT = { country_exists = FER }
+			has_global_flag = fork_tom_far_east_protected # fork 0015
+			} # fork 0015
 		}
 		ai_will_do = { factor = 20 }
 		completion_reward = {

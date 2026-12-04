@@ -1,0 +1,28 @@
+# Kaiserreich fork: state lists for the Treaty of Moscow changes.
+# Decision record: fork/decisions/0015-treaty-of-moscow-terms.md
+
+# State scope. The four Mountain Republic cores and the five states north of them.
+fork_tom_is_ciscaucasia_state = {
+	OR = {
+		state = 232 #Dagestan
+		state = 233 #Vladikavkaz
+		state = 787 #Terek
+		state = 961 #Chechnya
+		state = 234 #Ekaterinodar
+		state = 1006 #Novorossiysk
+		state = 235 #Stavropol
+		state = 237 #Elista
+		state = 238 #Velikoknyazhesk
+	}
+}
+
+# State scope. Primorye and Amur, the core area of the Far Eastern Army's revolt.
+fork_tom_is_amur_ussuri_state = {
+	OR = {
+		state = 408 #Vladivostok
+		state = 409 #Khabarovsk
+		state = 560 #Nikolayevsk
+		state = 561 #Amur
+		state = 657 #Blagoveshchensk
+	}
+}

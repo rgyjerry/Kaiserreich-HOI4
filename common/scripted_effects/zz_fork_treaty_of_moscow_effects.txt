@@ -1,0 +1,114 @@
+# Kaiserreich fork: changes to the Treaty of Moscow.
+# Decision record: fork/decisions/0015-treaty-of-moscow-terms.md
+# Both effects are called from RUS_set_up_peace_conference_with_germany
+# (common/scripted_effects/RUS effects (Russia).txt, lines marked "# fork 0015").
+# ROOT is the German winner of the peace conference.
+
+# RUS scope, before Russia's states are sorted into the peace conference and the new Russia (RSA).
+# States moved here leave Russia, so they neither go to the conference nor to RSA.
+fork_tom_release_states = {
+	### North Caucasus: the nine states become the Ciscaucasian Federation (MNR), guaranteed by Germany
+	set_temp_variable = { target = MNR }
+	every_owned_state = {
+		limit = { fork_tom_is_ciscaucasia_state = yes }
+		add_core_of = MNR
+		transfer_state_during_war = yes
+	}
+	if = {
+		limit = { country_exists = MNR }
+		set_global_flag = fork_tom_ciscaucasia_released
+		MNR = {
+			set_cosmetic_tag = MNR_fork_ciscaucasia
+			ROOT = { give_guarantee = PREV }
+			# The treaty gave Germany the oil of Chechnya and Dagestan; keep that.
+			if = {
+				limit = { owns_state = 961 } #Chechnya
+				give_resource_rights = {
+					receiver = ROOT
+					state = 961
+					resources = { oil }
+				}
+			}
+			if = {
+				limit = { owns_state = 232 } #Dagestan
+				give_resource_rights = {
+					receiver = ROOT
+					state = 232
+					resources = { oil }
+				}
+			}
+		}
+	}
+
+	### Central Asia: every state that is a core of Kazakhstan, Turkestan, Bukhara or Khiva goes back to that country
+	set_temp_variable = { target = KAZ }
+	every_owned_state = {
+		limit = { is_core_of = KAZ }
+		transfer_state_during_war = yes
+	}
+	set_temp_variable = { target = TRK }
+	every_owned_state = {
+		limit = { is_core_of = TRK }
+		transfer_state_during_war = yes
+	}
+	set_temp_variable = { target = BUK }
+	every_owned_state = {
+		limit = { is_core_of = BUK }
+		transfer_state_during_war = yes
+	}
+	set_temp_variable = { target = KHI }
+	every_owned_state = {
+		limit = { is_core_of = KHI }
+		transfer_state_during_war = yes
+	}
+
+	### Far East: Primorye and Amur become the Amur-Ussuri Republic (FER)
+	set_temp_variable = { target = FER }
+	every_owned_state = {
+		limit = { fork_tom_is_amur_ussuri_state = yes }
+		add_core_of = FER
+		transfer_state_during_war = yes
+	}
+	if = {
+		limit = { country_exists = FER }
+		set_global_flag = fork_tom_far_east_protected
+		FER = {
+			set_cosmetic_tag = FER_fork_amur_ussuri
+			if = {
+				limit = { has_war_with = RUS }
+				white_peace = RUS
+			}
+		}
+	}
+}
+
+# Any scope, after the new Russia (RSA) has been set up.
+# Russia must not attack or annex the Amur-Ussuri Republic: peace and a non-aggression pact.
+# The AI side is in common/ai_strategy/zz_fork_treaty_of_moscow.txt; KR's ultimatum and
+# annexation events check fork_tom_far_east_protected.
+fork_tom_protect_far_east = {
+	if = {
+		limit = {
+			has_global_flag = fork_tom_far_east_protected
+			country_exists = FER
+		}
+		every_country = {
+			limit = {
+				OR = {
+					original_tag = RSA
+					original_tag = RUS
+				}
+				exists = yes
+			}
+			if = {
+				limit = { has_war_with = FER }
+				white_peace = FER
+			}
+			diplomatic_relation = {
+				country = FER
+				relation = non_aggression_pact
+				active = yes
+			}
+		}
+	}
+}
