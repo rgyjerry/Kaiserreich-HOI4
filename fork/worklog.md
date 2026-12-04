@@ -10,6 +10,7 @@ One entry per session, newest first.
 - `check_fork_cosmetics.py` reports 0 problems.
 - Commits: `ec183e73` (the change), and the commit that adds this entry.
 - At the user's choice, the S-W-R focus completion became a decision, "Settle the Coalition's Course", so the Kleist line and the other wing stay open until the player takes it. `check_fork_cosmetics.py` checks the new decision file like every `common/*/zz_fork_*` file; `fire_only_once` added to its built-ins, and it reports 0 problems. Commit: the one that updates this entry.
+- At the user's request, fast-forwarded `master` to `german-politics-skip` and pushed it.
 
 ## 2026-12-04 — Japan leaves the Co-Prosperity Sphere when it makes peace
 
