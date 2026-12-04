@@ -100,12 +100,12 @@ fork_peace_ENG_make_peace = {
 # ROOT = GER, FROM = JAP.
 # Japan's side makes peace with Germany's side, except Germany's Chinese allies.
 # FROM (Japan) leaves the Co-Prosperity Sphere (decision 0006, revised 2026-12-04): its subjects become
-# independent and are flagged, then the faction is dissolved. Nobody's wars change here; the callers
+# independent and are flagged for 60 days, then the faction is dissolved. Nobody's wars change here; the callers
 # decide which wars end. Former faction members that were not Japanese subjects keep all their wars.
 fork_peace_JAP_leave_sphere = {
 	FROM = {
 		every_subject_country = {
-			set_country_flag = fork_peace_JAP_freed_subject
+			set_country_flag = { flag = fork_peace_JAP_freed_subject days = 60 } #read again if the Entente accepts
 			PREV = {
 				set_autonomy = {
 					target = PREV
@@ -124,8 +124,8 @@ fork_peace_JAP_leave_sphere = {
 	}
 }
 
-# ROOT is GER, FROM is JAP. Japan leaves every war it is fighting and its freed subjects make peace with
-# all their enemies; Japan cedes its colonies to Germany.
+# ROOT is GER, FROM is JAP. Japan and its freed subjects make peace with all their enemies except the Entente
+# and its allies, who are asked next (fork_peace.32); Japan cedes its colonies to Germany.
 fork_peace_JAP_make_peace_with_GER = {
 	fork_peace_JAP_leave_sphere = yes
 	every_country = {
@@ -136,12 +136,18 @@ fork_peace_JAP_make_peace_with_GER = {
 			}
 		}
 		every_enemy_country = {
+			limit = {
+				NOT = {
+					ENT = { #scoped, as the alias may not work as a tag value
+						OR = {
+							tag = PREV
+							is_ally_with = PREV
+						}
+					}
+				}
+			}
 			white_peace = PREV
 		}
-	}
-	every_country = {
-		limit = { has_country_flag = fork_peace_JAP_freed_subject }
-		clr_country_flag = fork_peace_JAP_freed_subject
 	}
 	524 = { #Taiwan
 		if = {
@@ -166,8 +172,8 @@ fork_peace_JAP_make_peace_with_GER = {
 
 # ROOT = the Entente leader, FROM = JAP.
 fork_peace_JAP_make_peace_with_ENT = {
-	# ROOT is the Entente leader, FROM is JAP. Japan and its freed subjects make peace with the Entente's side only.
-	fork_peace_JAP_leave_sphere = yes
+	# ROOT is the Entente leader, FROM is JAP. Only after Germany has accepted, so Japan has already left its
+	# faction and freed its subjects; Japan and the subjects it freed make peace with the Entente's side.
 	every_country = {
 		limit = {
 			OR = {
@@ -184,10 +190,6 @@ fork_peace_JAP_make_peace_with_ENT = {
 			}
 			white_peace = PREV
 		}
-	}
-	every_country = {
-		limit = { has_country_flag = fork_peace_JAP_freed_subject }
-		clr_country_flag = fork_peace_JAP_freed_subject
 	}
 	set_global_flag = { flag = fork_peace_protect_JAP days = 3650 }
 }

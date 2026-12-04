@@ -269,10 +269,6 @@ country_event = {
 		name = fork_peace.21.a
 		ai_chance = { base = 100 }
 		GER = { country_event = { id = fork_peace.22 days = 1 } }
-		if = {
-			limit = { has_war_with = ENT }
-			ENT = { country_event = { id = fork_peace.32 days = 1 } }
-		}
 	}
 	option = { #Fight on
 		log = "[GetLogInfo]: event fork_peace.21 option fork_peace.21.b"
@@ -324,6 +320,14 @@ country_event = {
 	picture = GFX_report_event_generic_diplomacy3
 
 	is_triggered_only = yes
+
+	immediate = {
+		# The Entente is asked only after Germany has accepted (decision 0006, 2026-12-04).
+		if = {
+			limit = { has_war_with = ENT }
+			ENT = { country_event = { id = fork_peace.32 days = 1 } }
+		}
+	}
 
 	option = {
 		log = "[GetLogInfo]: event fork_peace.23 option fork_peace.23.a"
@@ -381,7 +385,7 @@ news_event = {
 
 ### Japan and the Entente ###
 
-# Entente leader: Japan asks for peace (sent with fork_peace.21)
+# Entente leader: Japan asks for peace (sent by fork_peace.23, after Germany accepts)
 country_event = {
 	id = fork_peace.32
 	title = fork_peace.32.t
