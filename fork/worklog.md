@@ -8,6 +8,7 @@ One entry per session, newest first.
 - Branch `stronger-russia-rule` from `master`. New game rule `fork_stronger_russia` (Strong / Very Strong), AI Russia only, applied once from `on_startup`: infrastructure 5 everywhere, +50/+50 or +90/+90 civilian/military factories (European states first), rubber and coal in four Ural states, a national spirit (`conscription_factor`, `industrial_capacity_factory`) and a fighter production factor for the AI. Values chosen by the user. No upstream edit. First fork file in `common/ideas/`; `AGENTS.md` updated. Decision record 0014; in-game test added to the backlog. Not tested in game.
 - `check_fork_cosmetics.py`: three engine keywords added; it reports 0 problems.
 - Commits: `b0ac69e9` (the change), and the commit that adds this entry.
+- At the user's request, fast-forwarded `master` to `stronger-russia-rule` and pushed it with this entry.
 
 ## 2026-12-03 — No British AI war on Halifax-released Scotland or Wales
 
