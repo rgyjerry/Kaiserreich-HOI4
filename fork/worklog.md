@@ -2,6 +2,14 @@
 
 One entry per session, newest first.
 
+## 2026-12-04 — Choose Germany's political route by event
+
+- Read-only first: three sub-agents (Opus, medium) traced the Schleicher, Schwarz-Weiß-Rot and Demokratische Union/Goerdeler routes; the main session read the shared election start and checked their findings against the files.
+- Branch `german-politics-skip` from `master`. New game rule "German Politics: Choose Route by Event" (default off): in January 1936 a human Germany picks a route instead of the election campaign, and the route's political mini-games are settled automatically (Reichstag game, Ruhrkampf, Hugenberg crisis, DU coalition game and Prussian crisis, Bavarian crisis); the S-W-R capstone path is completed when "Die Konservative Revolution" opens. Design choices by the user (hybrid, January, Goerdeler at once, DU as one option, review before commit). Upstream hooks in three German files, marked `# fork 0016`. Decision record 0016; in-game test added to the backlog. Not tested in game.
+- An adversarial review (sub-agent, Opus, high) found no script errors; fixed from it: route start moved from day 15 to day 28 after the election set-up (Prussia events race), the Prussian crisis win from 7 to 15 days, the January event text, and the record's Goerdeler and S-W-R notes. Open: the S-W-R capstone closes the Kleist line and the other wing as soon as the tree opens.
+- `check_fork_cosmetics.py` reports 0 problems.
+- Commits: `ec183e73` (the change), and the commit that adds this entry.
+
 ## 2026-12-04 — Japan leaves the Co-Prosperity Sphere when it makes peace
 
 - Read-only first: confirmed from the fork's scripts what Japan's peace with Germany (decision 0006) does; Fengtian stayed in the Co-Prosperity Sphere.
