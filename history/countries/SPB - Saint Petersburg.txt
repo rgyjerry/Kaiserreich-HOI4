@@ -1,0 +1,31 @@
+# Kaiserreich fork: Free City of Saint Petersburg, released by the Treaty of Moscow (decision 0015).
+# The country leader, Pyotr Dolgorukov, is moved here from Russia when the city is released
+# (fork_tom_release_states), so no character is recruited at the start.
+capital = 195
+set_research_slots = 3
+set_stability = 0.6
+set_war_support = 0.2
+set_technology = {
+	infantry_weapons = 1
+	tech_support = 1
+	tech_engineers = 1
+	tech_trucks = 1
+}
+set_politics = {
+	ruling_party = market_liberal
+	last_election = "1935.11.1"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	totalist = 1
+	syndicalist = 2
+	radical_socialist = 4
+	social_democrat = 14
+	social_liberal = 15
+	market_liberal = 38
+	social_conservative = 20
+	authoritarian_democrat = 6
+	paternal_autocrat = 0
+	national_populist = 0
+}

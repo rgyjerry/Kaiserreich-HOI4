@@ -40,6 +40,34 @@ fork_tom_release_states = {
 		}
 	}
 
+	### Petrograd: the Free City of Saint Petersburg (SPB), guaranteed by Germany and led by Pyotr Dolgorukov
+	set_temp_variable = { target = SPB }
+	every_owned_state = {
+		limit = { state = 195 } #Petrograd
+		add_core_of = SPB
+		transfer_state_during_war = yes
+	}
+	if = {
+		limit = { country_exists = SPB }
+		set_global_flag = fork_tom_free_city_released
+		SPB = { ROOT = { give_guarantee = PREV } }
+		if = {
+			limit = {
+				OR = {
+					RUS = { has_character = RUS_pyotr_dolgorukov }
+					AND = {
+						country_exists = RSA
+						RSA = { has_character = RUS_pyotr_dolgorukov }
+					}
+				}
+			}
+			RUS_pyotr_dolgorukov = {
+				set_nationality = SPB
+				promote_leader = yes
+			}
+		}
+	}
+
 	### Central Asia: every state that is a core of Kazakhstan, Turkestan, Bukhara or Khiva goes back to that country
 	set_temp_variable = { target = KAZ }
 	every_owned_state = {
@@ -83,7 +111,8 @@ fork_tom_release_states = {
 }
 
 # Any scope, after the new Russia (RSA) has been set up.
-# Russia must not attack or annex the Amur-Ussuri Republic: peace and a non-aggression pact.
+# Russia must not attack or annex the Amur-Ussuri Republic or the Free City of Saint Petersburg:
+# peace and a non-aggression pact.
 # The AI side is in common/ai_strategy/zz_fork_treaty_of_moscow.txt; KR's ultimatum and
 # annexation events check fork_tom_far_east_protected.
 fork_tom_protect_far_east = {
@@ -106,6 +135,30 @@ fork_tom_protect_far_east = {
 			}
 			diplomatic_relation = {
 				country = FER
+				relation = non_aggression_pact
+				active = yes
+			}
+		}
+	}
+	if = {
+		limit = {
+			has_global_flag = fork_tom_free_city_released
+			country_exists = SPB
+		}
+		every_country = {
+			limit = {
+				OR = {
+					original_tag = RSA
+					original_tag = RUS
+				}
+				exists = yes
+			}
+			if = {
+				limit = { has_war_with = SPB }
+				white_peace = SPB
+			}
+			diplomatic_relation = {
+				country = SPB
 				relation = non_aggression_pact
 				active = yes
 			}

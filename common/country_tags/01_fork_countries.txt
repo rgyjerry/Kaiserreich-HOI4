@@ -1,0 +1,4 @@
+# Kaiserreich fork: country tags added by the fork.
+# This file must sort before zz_dynamic_countries.txt, whose "dynamic_tags = yes" applies to every tag after it,
+# so it is named 01_fork_ rather than zz_fork_.
+SPB = "countries/zz_fork_Saint Petersburg.txt" #Free City of Saint Petersburg (decision 0015)

@@ -105,6 +105,8 @@ Not tested in game. Play Germany to a Russian defeat (or set it up with the cons
 4. Russian-owned Kazakh land (and Turkestani, Bukharan or Khivan land, if Russia took any) belongs to those countries, even when Russia was at war with one of them.
 5. Vladivostok, Khabarovsk, Nikolayevsk, Amur and Blagoveshchensk belong to the "Amur-Ussuri Republic", at peace with Russia and with a non-aggression pact.
 6. Over a few in-game years, the new Russia does not attack or annex it: the focus "Siberian Ultimatum" is bypassed and "Ultimatum from Boldyrev" does not appear.
+7. Petrograd belongs to the "Free City of Saint Petersburg", with its anchor flag and gold map colour, led by Pyotr Dolgorukov (Kadets), guaranteed by Germany, with a non-aggression pact with Russia; Russia does not attack it later.
+8. Start a new game (the tag `SPB` is new) and check `error.log` for lines about `SPB` or `01_fork_countries.txt`.
 
 ## Unresolved questions
 

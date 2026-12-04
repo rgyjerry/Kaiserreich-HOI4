@@ -1,0 +1,5 @@
+# Kaiserreich fork: Free City of Saint Petersburg (decision 0015)
+graphical_culture = eastern_european_gfx
+graphical_culture_2d = eastern_european_2d
+color = rgb { 214 176 82 }
+color_ui = rgb { 240 210 130 }

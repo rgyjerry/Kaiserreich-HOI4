@@ -1,4 +1,4 @@
-# 0015 — Treaty of Moscow: Ukraine gets only Rostov, Central Asia is restored, the North Caucasus and the Far East become independent
+# 0015 — Treaty of Moscow: Ukraine gets only Rostov, Central Asia is restored, the North Caucasus, the Far East and Petrograd become independent
 
 **Status:** accepted and implemented on branch `treaty-of-moscow-terms` (2026-12-04). Not tested in game.
 
@@ -36,6 +36,17 @@ The user asked for four changes, and chose the names and the North Caucasus exte
   Rejected: "Union of the Caucasian Hosts and Mountain Peoples", "Elbrus Confederation"; "Free State of Primorye", "Amur Host State". German East Asia keeps its name (decision 0004), at the user's request.
 - Flags: copies of `MNR.tga` and its three socialist variants, and of `FER.tga`, in all three sizes, as in decision 0005. These cosmetics replace KR's own `FER` cosmetic (`FER_army` and the others) on purpose; naming rule 10 is about name fixes and does not apply.
 
+## Addition: the Free City of Saint Petersburg (2026-12-04)
+
+The user asked whether Petrograd could become a free city like Danzig, and then approved the recommended design. KR has no Petrograd country; its free-city precedents are the Baltic cosmetic "Free City of Riga" and the "Free State of East Prussia". Petrograd (state 195) has 6 provinces, about 3.75 million people, victory points 40, 5 military factories, 4 dockyards and a level 10 naval base. Under the treaty it went to `RSA`.
+
+- New country tag `SPB` ("Free City of Saint Petersburg", adjective "Petersburg"): `common/country_tags/01_fork_countries.txt`, `common/countries/zz_fork_Saint Petersburg.txt` (Eastern European graphics, a gold map colour), `history/countries/SPB - Saint Petersburg.txt` (capital Petrograd; a market liberal government with elections; the minimal technologies KR gives `MNR`). The tag file is named `01_fork_` because `zz_dynamic_countries.txt` declares every tag after it dynamic. "Saint Petersburg" was the user's choice over "Petrograd": the city's name before the 1914 Russification, fitting a city made free by a German peace. Rejected: "Free City of Petrograd", "Free Hanseatic City of Saint Petersburg".
+- `fork_tom_release_states` also moves Petrograd to `SPB` (with an `SPB` core), sets `fork_tom_free_city_released`, and Germany guarantees the city. Its leader is Pyotr Dolgorukov (`RUS_pyotr_dolgorukov`): the user asked for a Russian character rather than a generic one, and Dolgorukov is a Kadet prince born in Tsarskoye Selo near Petrograd, has a market liberal leader role with a large portrait and description, and is not used by the post-war Russia (Boldyrev's government). He is moved to `SPB` and promoted when Russia or `RSA` still has him.
+- `fork_tom_protect_far_east` gives `SPB` the same protection as the Amur-Ussuri Republic (white peace and a non-aggression pact with every `RSA` and `RUS`), and `common/ai_strategy/zz_fork_treaty_of_moscow.txt` bans the AI Russia's war on `SPB`. No KR focus, decision or event was found that takes Petrograd back after the treaty.
+- Party names: `localisation/replace/zz_fork_treaty_of_moscow_l_english.yml` points every `SPB` party name at Russia's (Kadets, VPP and so on).
+- Flag: drawn by script after the city's arms, a red field with two crossed silver anchors and a gold sceptre, in the three sizes. No ideology variants.
+- The tag is new, so a save made before this change may not load cleanly; start a new game to test.
+
 ## Upstream edits
 
 Every added line ends with `# fork 0015`:
@@ -50,4 +61,5 @@ Every added line ends with `# fork 0015`:
 - If the Far Eastern Army already exists at the treaty, it keeps everything it owns, including Siberian land beyond the five states, and is still renamed.
 - If the Mountain Republic exists at the treaty as an independent ally of Russia at war with Germany, the guarantee is given while they are at war.
 - In a save where the treaty has already happened, nothing changes.
+- If Dolgorukov is no longer Russian at the treaty (for example dead or moved by another event), the Free City keeps the generic leader the engine generates.
 - Not tested in game.

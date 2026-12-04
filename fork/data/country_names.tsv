@@ -3639,3 +3639,6 @@ FER_fork_amur_ussuri_syndicalist_DEF		the Amur-Ussuri Republic	user choice; deci
 FER_fork_amur_ussuri_radical_socialist		Amur-Ussuri Republic	user choice; decision 0015	high	yes
 FER_fork_amur_ussuri_radical_socialist_DEF		the Amur-Ussuri Republic	user choice; decision 0015	high	yes
 FER_fork_amur_ussuri_ADJ		Amurian	user choice; decision 0015	high	yes
+SPB		Free City of Saint Petersburg	user choice; decision 0015	high	yes
+SPB_DEF		the Free City of Saint Petersburg	user choice; decision 0015	high	yes
+SPB_ADJ		Petersburg	user choice; decision 0015	high	yes
