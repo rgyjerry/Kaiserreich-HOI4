@@ -2,6 +2,13 @@
 
 One entry per session, newest first.
 
+## 2026-12-04 — Stronger Russia game rule
+
+- Read-only first: KR's custom difficulty "Strengthen the Russian Republic" (`diff_strong_ai_generic`) adds no manpower, resources, factory output or aircraft, which is where an AI Russia had failed in play. Counted Russia's 1936 start from `history/states`: 104 states, none at infrastructure 5, 83 factories, about 233 free shared slots.
+- Branch `stronger-russia-rule` from `master`. New game rule `fork_stronger_russia` (Strong / Very Strong), AI Russia only, applied once from `on_startup`: infrastructure 5 everywhere, +50/+50 or +90/+90 civilian/military factories (European states first), rubber and coal in four Ural states, a national spirit (`conscription_factor`, `industrial_capacity_factory`) and a fighter production factor for the AI. Values chosen by the user. No upstream edit. First fork file in `common/ideas/`; `AGENTS.md` updated. Decision record 0014; in-game test added to the backlog. Not tested in game.
+- `check_fork_cosmetics.py`: three engine keywords added; it reports 0 problems.
+- Commits: `b0ac69e9` (the change), and the commit that adds this entry.
+
 ## 2026-12-03 — No British AI war on Halifax-released Scotland or Wales
 
 - Read-only first: every KR war, war goal, claim and annexation effect near Scottish, Welsh or Great Britain references was read. Britain's only war on them (`united_kingdom_events.134`) is reached through `GBR_demand_uk_state`, already hidden by 0013; the other chains exclude them or need them as subjects. The remaining risk is an ordinary AI war, and 0006's ban lapses when `fork_halifax_partition_in_force` is cleared.
