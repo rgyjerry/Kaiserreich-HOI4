@@ -50,6 +50,20 @@ Checked every week for `JAP`.
 - **The Entente accepts** (AI always): KR's faction-wide white peace, no territory.
 - Either acceptance starts the 10-year protection for `JAP`, and a world news event fires.
 
+### Revision: Japan leaves the war alone (2026-12-04)
+
+The user changed the terms after reading them: Japan alone should leave the war and dissolve the Co-Prosperity Sphere, while the other members keep fighting and do not surrender. The user then chose (1) Japan leaves every war it is fighting, not only the war with Germany's side; (2) Japan's subject states are freed and also make a white peace; (3) the cession of Taiwan, South Sakhalin and Dalian and the 10-year protection stay; (4) the Entente branch follows the same rules.
+
+This replaces the two acceptance bullets above:
+
+- New effect `fork_peace_JAP_leave_sphere`: every subject of Japan is set free (`autonomy_free`) and flagged `fork_peace_JAP_freed_subject`; then Japan dissolves its faction (`dismantle_faction`), or leaves it if it is only a member.
+- **Germany accepts:** after that, Japan and its freed subjects make a white peace with every country they are at war with, Chinese governments and the Entente included. Former faction members that were not Japanese subjects, Fengtian included unless it was a subject, keep all their wars. Taiwan, South Sakhalin and Dalian still go to `GER`, Korea stays Japanese.
+- **The Entente accepts:** the same, but Japan and its freed subjects make peace only with the Entente leader and its allies. KR's faction-wide `white_peace_with_ROOT` is no longer used. No territory changes.
+- Either acceptance still starts the 10-year protection.
+- Event and news texts (`fork_peace.21`, `.22`, `.23`, `.25`, `.32`, `.33`, `.35`) and the two tooltips describe the new terms.
+
+Limits of the revision: subjects freed by an Entente acceptance make peace only with the Entente's side, and stay at war with Germany if Germany later accepts. Whether the remaining members' wars survive when Japan, the leader of its side, leaves them needs an in-game test; nothing in the effect makes anyone surrender, but they can still capitulate in the normal way.
+
 ## 3. Ten-year protection
 
 `common/ai_strategy/zz_fork_long_war_peace.txt`: while the timed global flag `fork_peace_protect_ENG` or `fork_peace_protect_JAP` (3,650 days) is set, every other AI country has `declare_war` −10000 against that tag, the KR pattern from `common/ai_strategy/china.txt`. This covers the faction that just made peace. It does not stop players, or wars declared by KR's events, focuses and decision effects.
@@ -95,7 +109,7 @@ All in `events/ENT events (Entente).txt`. HOI4 cannot override a single event fr
 
 - Whether `force_capitulate` on the remaining Internationale members, right after Britain's white peace, opens a peace conference. Needs an in-game test.
 - Whether pairwise `white_peace` between non-leading war participants removes them from the war as expected. KR itself does this in `faction_collapse_member_peace_effect`.
-- When `GER` and `JAP` lead the two sides of one war, their direct `white_peace` may end that whole war, Germany's Chinese allies included, against the design. Needs an in-game test with a Chinese Reichspakt member in the same war as Germany.
+- When `GER` and `JAP` lead the two sides of one war, their direct `white_peace` may end that whole war, against the design. Since the 2026-12-04 revision this would wrongly end the wars of the former Co-Prosperity Sphere members. Needs an in-game test.
 - `war_length_with` is checked from the Entente leader's scope (`ENT = { war_length_with = { tag = ENG … } }`), because the documentation does not say whether a tag alias works as its `tag` value.
 - If Fengtian does not exist when the war starts, nothing is recorded and Japan's request never fires.
 - The Halifax partition runs only through KR's hand-back events, which fire only for German allies holding British or French land after the Union of Britain or the Commune is gone. If the Entente retakes Britain or France itself, nothing is partitioned.
