@@ -2,6 +2,13 @@
 
 One entry per session, newest first.
 
+## 2026-12-04 — Free City of Saint Petersburg
+
+- Read-only first: KR has no Petrograd country; its free-city precedents are "Free City of Riga" and the "Free State of East Prussia".
+- Branch `treaty-free-city` from `master`. New country tag `SPB`, the fork's first (tag, country and history files, a scripted flag, party names from Russia's). The Treaty of Moscow now also releases Petrograd as the "Free City of Saint Petersburg", guaranteed by Germany, protected from Russia like the Amur-Ussuri Republic, and led by Pyotr Dolgorukov, moved from Russia. Design approved by the user; leader chosen at the user's request for a Russian character. Recorded as an addition to decision 0015; `AGENTS.md` lists the new file locations. Not tested in game.
+- `check_fork_cosmetics.py`: `promote_leader` added; it reports 0 problems.
+- Commits: `699ca952` (the change), and the commit that adds this entry.
+
 ## 2026-12-04 — Treaty of Moscow terms
 
 - Read-only first: worked out which Russian states the Treaty of Moscow sends to the peace conference and drew maps for the user (outside the repository). Found that `RSA`'s states in the Baltic, Belarusian, Lithuanian and Ukrainian ambition areas always return to the conference, and that Central Asia is released, not sent to the conference, unless Russia is at war there.
