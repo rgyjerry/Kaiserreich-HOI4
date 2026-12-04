@@ -1,0 +1,61 @@
+###########################
+# Kaiserreich fork: choose Germany's political route by event
+# Decision record: fork/decisions/0016-german-politics-skip.md
+# Scope: GER. Route flags (set by fork_ger_politics.1):
+#   fork_ger_skip                      any route chosen
+#   fork_ger_skip_schleicher + _moderate / _hardline
+#   fork_ger_skip_goerdeler
+#   fork_ger_skip_swr + _dkp / _dvlp
+#   fork_ger_skip_du
+###########################
+
+# Close the Reichstag faction game (germany_schleicher_events.2) without a winner.
+fork_ger_politics_close_reichstag = {
+	remove_mission = GER_democratic_union_alignment_turn
+	remove_mission = GER_swr_alignment_turn
+	remove_targeted_decision = { target = 1 decision = GER_Defend_Reichstag_Faction }
+	remove_targeted_decision = { target = 2 decision = GER_Defend_Reichstag_Faction }
+	remove_targeted_decision = { target = 3 decision = GER_Defend_Reichstag_Faction }
+	remove_targeted_decision = { target = 4 decision = GER_Defend_Reichstag_Faction }
+	remove_targeted_decision = { target = 5 decision = GER_Defend_Reichstag_Faction }
+	remove_targeted_decision = { target = 6 decision = GER_Defend_Reichstag_Faction }
+	remove_targeted_decision = { target = 7 decision = GER_Defend_Reichstag_Faction }
+	remove_targeted_decision = { target = 8 decision = GER_Defend_Reichstag_Faction }
+	remove_targeted_decision = { target = 9 decision = GER_Defend_Reichstag_Faction }
+	remove_targeted_decision = { target = 10 decision = GER_Defend_Reichstag_Faction }
+	remove_targeted_decision = { target = 11 decision = GER_Defend_Reichstag_Faction }
+	remove_targeted_decision = { target = 12 decision = GER_Defend_Reichstag_Faction }
+	remove_targeted_decision = { target = 13 decision = GER_Defend_Reichstag_Faction }
+	remove_targeted_decision = { target = 14 decision = GER_Defend_Reichstag_Faction }
+}
+
+# End the Ruhrkampf the way KR does when it is won (GER_end_ruhrkampf_if_applicable):
+# strength 0 and the focus "Escalate Ruhrkampf Suppression" done, so that its two
+# follow-up focuses stay reachable. The focus is marked done without its reward
+# (its reward only opens Ruhrkampf decisions).
+fork_ger_politics_end_ruhrkampf = {
+	if = {
+		limit = { has_country_flag = GER_ruhrkampf_begun }
+		set_variable = { GER_ruhrkampf_strength = 0 }
+		if = {
+			limit = { NOT = { has_completed_focus = GER_ruhrkampf } }
+			unlock_national_focus = GER_ruhrkampf
+		}
+		GER_end_ruhrkampf_if_applicable = yes
+	}
+}
+
+# Called from germany_schleicher_events.42 (after the Enabling Act) on the
+# Schleicher and Goerdeler routes: the Reichsexekution on Brunswick succeeds,
+# which also ends the Ruhrkampf.
+fork_ger_politics_brunswick = {
+	set_variable = { GER_ruhrkampf_strength = 0 }
+	if = {
+		limit = {
+			has_country_flag = GER_ruhrkampf_begun
+			NOT = { has_completed_focus = GER_ruhrkampf }
+		}
+		unlock_national_focus = GER_ruhrkampf
+	}
+	country_event = germany_schleicher_events.43
+}

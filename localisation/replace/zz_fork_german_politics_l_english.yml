@@ -1,0 +1,32 @@
+﻿l_english:
+ # Kaiserreich fork: choose Germany's political route by event (decision 0016)
+
+ ### Game rule ###
+ FORK_GER_POLITICS_SKIP: "£KR_game_rule_flag_GER  German Politics: Choose Route by Event"
+ RULE_OPTION_FORK_GER_POLITICS_SKIP_OFF: "Off"
+ RULE_OPTION_FORK_GER_POLITICS_SKIP_OFF_DESC: "Germany's domestic politics play out as normal."
+ RULE_OPTION_FORK_GER_POLITICS_SKIP_ON: "On"
+ RULE_OPTION_FORK_GER_POLITICS_SKIP_ON_DESC: "If Germany is played by a human, an event in mid-January 1936 replaces the choice of the 1936 election campaign. Choose one of six political routes, or play normally. The chosen route's political mini-games are then settled automatically: the Reichstag faction game, the Ruhrkampf, the Hugenberg crisis, the coalition game and Prussian crisis of the Demokratische Union, and the Bavarian Nullification Crisis. The chosen government cannot be brought down. Economic, military and foreign focuses, decisions and events are not affected. Disables achievements."
+
+ ### Route choice ###
+ fork_ger_politics.1.t: "The Road Ahead"
+ fork_ger_politics.1.d: "The Empire's economy is faltering, and the Reichstag elections in April will produce no majority. Kurt von Schleicher stands ready to take the chancellery, while the parties of the left and of the right prepare to bring him down. Which road will Germany take?"
+ fork_ger_politics.1.o1: "Kabinett Schleicher - Moderate"
+ fork_ger_politics.1.o2: "Kabinett Schleicher - Hardline"
+ fork_ger_politics.1.o3: "Kabinett Goerdeler"
+ fork_ger_politics.1.o4: "Koalition S-W-R - DkP Dominant"
+ fork_ger_politics.1.o5: "Koalition S-W-R - DVLP Dominant"
+ fork_ger_politics.1.o6: "Demokratische Union"
+ fork_ger_politics.1.o7: "Let the election campaign decide."
+ fork_ger_politics_schleicher_moderate_tt: "The 1936 election campaign is skipped. After the election §YSchleicher§! stays in office without the Reichstag faction game, and the Ruhrkampf cannot bring him down. He passes the §YEnabling Act§! after Red Brunswick, as normal; the Reichsexekution on Brunswick then succeeds at once and ends the Ruhrkampf. If Bavaria declares nullification, Schleicher wins a week later.\nThe §YNew State§! stops at level 5, so the government stays §Yauthoritarian democrat§! when Schleicher resigns after the war."
+ fork_ger_politics_schleicher_hardline_tt: "The 1936 election campaign is skipped. After the election §YSchleicher§! stays in office without the Reichstag faction game, and the Ruhrkampf cannot bring him down. He passes the §YEnabling Act§! after Red Brunswick, as normal; the Reichsexekution on Brunswick then succeeds at once and ends the Ruhrkampf. If Bavaria declares nullification, Schleicher wins a week later.\nWhen Schleicher resigns after the war, the government turns §Ypaternal autocrat§!, whatever level the §YNew State§! has reached."
+ fork_ger_politics_goerdeler_tt: "The 1936 election campaign is skipped. About a month after the election Schleicher resigns, and §YCarl Friedrich Goerdeler§! takes over with the §YGoerdeler Compromise§!, without the Reichstag faction game. Bavaria does not declare nullification, and the Ruhrkampf cannot bring the government down. As after the compromise in KR, the Red General focuses that strengthen the Reich over the states, and The Schleicher Constitution, stay closed.\nThe §YEnabling Act§! is passed after Red Brunswick, as normal; the Reichsexekution on Brunswick then succeeds at once and ends the Ruhrkampf."
+ fork_ger_politics_swr_dkp_tt: "The 1936 election campaign is skipped. About a month after the election Schleicher loses a vote of no confidence, and §YKleist-Schmenzin§! forms a Schwarz-Weiß-Rot cabinet with a Reichstag majority of DVLP, DkP, Zentrum and the smaller parties. There is no Hugenberg crisis, the coalition cannot fall, and the Ruhrkampf ends after 60 days.\nWhen §YDie Konservative Revolution§! becomes available, the DkP focuses up to §YFoster Volkskonservatismus§! are completed with their rewards."
+ fork_ger_politics_swr_dvlp_tt: "The 1936 election campaign is skipped. About a month after the election Schleicher loses a vote of no confidence, and §YKleist-Schmenzin§! forms a Schwarz-Weiß-Rot cabinet with a Reichstag majority of DVLP, DkP, Zentrum and the smaller parties. There is no Hugenberg crisis, the coalition cannot fall, and the Ruhrkampf ends after 60 days.\nWhen §YDie Konservative Revolution§! becomes available, the DVLP focuses up to §YAbolish Universal Suffrage§! are completed with their rewards."
+ fork_ger_politics_du_tt: "The 1936 election campaign is skipped. About a month after the election Schleicher loses a vote of no confidence, and §YHermann Müller§! forms a Demokratische Union cabinet of SPD, LVP, Zentrum, the Polish list and the agrarians.\nThe relationships in the coalition and the Demand for Action are switched off, the government cannot fall, the Ruhrkampf ends after 60 days, the Prussian budget crisis is won two weeks after it starts, and the Brunswick Front does not paralyse the government. Whether the SPD or the CVP governs after the war is still decided at the post-war election."
+ fork_ger_politics_normal_tt: "The 1936 election campaign and all political mini-games play out as normal."
+
+ ### Schwarz-Weiß-Rot agenda ###
+ fork_ger_politics.4.t: "The Conservative Revolution"
+ fork_ger_politics.4.d: "With the economy recovering from Black Monday, the cabinet of Kleist-Schmenzin can at last turn to the transformation of the German state. The coalition has settled its course, and the programme of the Konservative Revolution is carried through the Reichstag."
+ fork_ger_politics.4.a: "Forward, for Kaiser and Reich."

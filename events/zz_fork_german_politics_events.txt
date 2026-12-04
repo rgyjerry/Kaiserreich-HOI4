@@ -1,0 +1,248 @@
+###########################
+# Kaiserreich fork: choose Germany's political route by event
+# Decision record: fork/decisions/0016-german-politics-skip.md
+# Game rule: fork_ger_politics_skip (common/game_rules/zz_fork_german_politics_rules.txt)
+# Hooks in KR files are marked "# fork 0016".
+###########################
+
+add_namespace = fork_ger_politics
+
+# The route choice. Fired by germany_events.6 (12 days after the start)
+# in place of the 1936 election campaign choice (germany_events.7).
+country_event = {
+	id = fork_ger_politics.1
+	title = fork_ger_politics.1.t
+	desc = fork_ger_politics.1.d
+	picture = GFX_report_event_GER_reichstagswahl
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = fork_ger_politics.1.o1
+		log = "[GetLogInfo]: event fork_ger_politics.1 option o1"
+		set_country_flag = fork_ger_skip
+		set_country_flag = fork_ger_skip_schleicher
+		set_country_flag = fork_ger_skip_moderate
+		custom_effect_tooltip = fork_ger_politics_schleicher_moderate_tt
+	}
+	option = {
+		name = fork_ger_politics.1.o2
+		log = "[GetLogInfo]: event fork_ger_politics.1 option o2"
+		set_country_flag = fork_ger_skip
+		set_country_flag = fork_ger_skip_schleicher
+		set_country_flag = fork_ger_skip_hardline
+		custom_effect_tooltip = fork_ger_politics_schleicher_hardline_tt
+	}
+	option = {
+		name = fork_ger_politics.1.o3
+		log = "[GetLogInfo]: event fork_ger_politics.1 option o3"
+		set_country_flag = fork_ger_skip
+		set_country_flag = fork_ger_skip_goerdeler
+		custom_effect_tooltip = fork_ger_politics_goerdeler_tt
+	}
+	option = {
+		name = fork_ger_politics.1.o4
+		log = "[GetLogInfo]: event fork_ger_politics.1 option o4"
+		set_country_flag = fork_ger_skip
+		set_country_flag = fork_ger_skip_swr
+		set_country_flag = fork_ger_skip_dkp
+		custom_effect_tooltip = fork_ger_politics_swr_dkp_tt
+	}
+	option = {
+		name = fork_ger_politics.1.o5
+		log = "[GetLogInfo]: event fork_ger_politics.1 option o5"
+		set_country_flag = fork_ger_skip
+		set_country_flag = fork_ger_skip_swr
+		set_country_flag = fork_ger_skip_dvlp
+		custom_effect_tooltip = fork_ger_politics_swr_dvlp_tt
+	}
+	option = {
+		name = fork_ger_politics.1.o6
+		log = "[GetLogInfo]: event fork_ger_politics.1 option o6"
+		set_country_flag = fork_ger_skip
+		set_country_flag = fork_ger_skip_du
+		custom_effect_tooltip = fork_ger_politics_du_tt
+	}
+	option = {
+		name = fork_ger_politics.1.o7
+		log = "[GetLogInfo]: event fork_ger_politics.1 option o7"
+		ai_chance = { base = 1 }
+		custom_effect_tooltip = fork_ger_politics_normal_tt
+		country_event = germany_events.7
+	}
+}
+
+# Start the chosen route. Fired by germany_schleicher_events.2 ("Matters of
+# National Stability", three days after the election) 28 days later: after the
+# vice-chancellor and Prussia events (germany_schleicher_events.3 to .6, which
+# end on day 14 plus the time the player takes to answer .4) and before the
+# first Reichstag turn (day 30).
+country_event = {
+	id = fork_ger_politics.2
+	hidden = yes
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	trigger = {
+		has_country_flag = fork_ger_skip
+		has_country_flag = GER_schleicher_mechanics_flag
+		NOT = { has_country_flag = GER_brunswick_rebelled }
+	}
+
+	option = {
+		log = "[GetLogInfo]: event fork_ger_politics.2 option 1"
+		fork_ger_politics_close_reichstag = yes
+		if = {
+			limit = { has_country_flag = fork_ger_skip_du }
+			# The Demokratische Union wins the Reichstag: LVP, Zentrum (left, centre
+			# and right), the Polish list and the agrarians join the SPD
+			# (read by germany_spd_events.1).
+			add_to_array = { GER.democratic_union_members_array = 3.id }
+			add_to_array = { GER.democratic_union_members_array = 4.id }
+			add_to_array = { GER.democratic_union_members_array = 7.id }
+			add_to_array = { GER.democratic_union_members_array = 8.id }
+			add_to_array = { GER.democratic_union_members_array = 9.id }
+			add_to_array = { GER.democratic_union_members_array = 10.id }
+			add_to_array = { GER.democratic_union_members_array = 11.id }
+			country_event = germany_schleicher_events.12
+		}
+		else_if = {
+			limit = { has_country_flag = fork_ger_skip_swr }
+			# The Schwarz-Weiss-Rot coalition wins the Reichstag: DkP, agrarians,
+			# Zentrum, the Polish list, the liberal splinters and the Guelphs join
+			# the DVLP (read by germany_swr_events.1).
+			add_to_array = { GER.swr_coalition_members_array = 5.id }
+			add_to_array = { GER.swr_coalition_members_array = 6.id }
+			add_to_array = { GER.swr_coalition_members_array = 7.id }
+			add_to_array = { GER.swr_coalition_members_array = 9.id }
+			add_to_array = { GER.swr_coalition_members_array = 10.id }
+			add_to_array = { GER.swr_coalition_members_array = 11.id }
+			add_to_array = { GER.swr_coalition_members_array = 12.id }
+			# The Hugenberg crisis is not started (germany_swr_events.1); Hugenberg
+			# retires, as when he is marginalised (germany_swr_events.29).
+			retire_character = GER_alfred_hugenberg
+			country_event = germany_schleicher_events.13
+		}
+		else_if = {
+			limit = { has_country_flag = fork_ger_skip_goerdeler }
+			# Schleicher resigns and Goerdeler takes over with the Goerdeler
+			# Compromise (germany_bavarian_crisis_events.6 and .7). Bavaria does
+			# not sue later (germany_bavarian_crisis_events.1 sets this flag).
+			set_country_flag = GER_bavaria_has_sued_schleicher
+			country_event = germany_bavarian_crisis_events.6
+		}
+		# Schleicher and Goerdeler routes: the Enabling Act comes with
+		# Red Brunswick as in KR (germany_schleicher_events.40, any
+		# authoritarian democrat government).
+	}
+}
+
+# End the Ruhrkampf on the Demokratische Union and Schwarz-Weiss-Rot routes.
+# Fired by germany_schleicher_events.14 (start of the Ruhrkampf) 60 days later.
+country_event = {
+	id = fork_ger_politics.3
+	hidden = yes
+
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_flag = GER_ruhrkampf_begun
+		OR = {
+			has_country_flag = fork_ger_skip_du
+			has_country_flag = fork_ger_skip_swr
+		}
+	}
+
+	option = {
+		log = "[GetLogInfo]: event fork_ger_politics.3 option 1"
+		fork_ger_politics_end_ruhrkampf = yes
+	}
+}
+
+# Schwarz-Weiss-Rot: complete the focuses up to the chosen capstone as soon as
+# "Die Konservative Revolution" becomes available (economic health -5 or better).
+country_event = {
+	id = fork_ger_politics.4
+	title = fork_ger_politics.4.t
+	desc = fork_ger_politics.4.d
+	picture = GFX_report_event_GER_reichstag
+
+	fire_only_once = yes
+
+	trigger = {
+		tag = GER
+		has_country_flag = fork_ger_skip_swr
+		GER_is_swr_path = yes
+		GER_ewald_von_kleist_schmenzin = { is_second_in_command = yes }
+		NOT = { has_country_flag = GER_failed_swr_government }
+		NOT = { check_variable = { GER_economic_health < -5 } }
+		NOT = { has_completed_focus = GER_people_conservatism }
+		NOT = { has_completed_focus = GER_abolish_universal_suffrage }
+	}
+
+	mean_time_to_happen = { days = 1 }
+
+	option = {
+		name = fork_ger_politics.4.a
+		log = "[GetLogInfo]: event fork_ger_politics.4 option a"
+		if = {
+			limit = { has_country_flag = fork_ger_skip_dkp }
+			set_variable = { GER_swr_coalition_balance = 0 }
+			GER_check_swr_coalition_strength = yes
+			if = { limit = { NOT = { has_completed_focus = GER_conservative_revolution } } complete_national_focus = GER_conservative_revolution }
+			if = { limit = { NOT = { has_completed_focus = GER_proclaim_new_conservatism } } complete_national_focus = GER_proclaim_new_conservatism }
+			if = { limit = { NOT = { has_completed_focus = GER_reichstag_cooperation } } complete_national_focus = GER_reichstag_cooperation }
+			if = { limit = { NOT = { has_completed_focus = GER_prussian_cooperation } } complete_national_focus = GER_prussian_cooperation }
+			if = { limit = { NOT = { has_completed_focus = GER_carrot_and_stick_federalism } } complete_national_focus = GER_carrot_and_stick_federalism }
+			complete_national_focus = GER_people_conservatism
+			set_variable = { GER_swr_coalition_balance = 0 }
+			GER_check_swr_coalition_strength = yes
+		}
+		else = {
+			set_variable = { GER_swr_coalition_balance = 100 }
+			GER_check_swr_coalition_strength = yes
+			if = { limit = { NOT = { has_completed_focus = GER_conservative_revolution } } complete_national_focus = GER_conservative_revolution }
+			if = { limit = { NOT = { has_completed_focus = GER_organic_statehood } } complete_national_focus = GER_organic_statehood }
+			if = { limit = { NOT = { has_completed_focus = GER_vanquish_parliamentarism } } complete_national_focus = GER_vanquish_parliamentarism }
+			complete_national_focus = GER_abolish_universal_suffrage
+			set_variable = { GER_swr_coalition_balance = 100 }
+			GER_check_swr_coalition_strength = yes
+		}
+		mark_focus_tree_layout_dirty = yes
+	}
+}
+
+# Demokratische Union: the Prussian budget crisis is won 15 days after it starts,
+# after any Prussia decision taken at once has run its 7 days.
+# Fired by germany_spd_events.15 ("Cabinet Meeting on the Prussia Question").
+country_event = {
+	id = fork_ger_politics.5
+	hidden = yes
+
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_flag = fork_ger_skip_du
+		has_active_mission = GER_SPD_prussian_budget_crisis_defeat
+	}
+
+	option = {
+		log = "[GetLogInfo]: event fork_ger_politics.5 option 1"
+		set_variable = { GER_prussia_victories = 3 }
+		remove_targeted_decision = { target = THIS decision = GER_SPD_prussia_mp_schleicher }
+		remove_targeted_decision = { target = THIS decision = GER_SPD_prussia_schleicher_negotiate }
+		remove_targeted_decision = { target = THIS decision = GER_SPD_prussia_agriculture_concessions }
+		remove_targeted_decision = { target = THIS decision = GER_SPD_prussia_national_liberals }
+		remove_targeted_decision = { target = THIS decision = GER_SPD_prussia_house_boycott }
+		remove_targeted_decision = { target = THIS decision = GER_SPD_prussia_adenauer_communication }
+		# The paralysis of the civil service ends with the crisis
+		# (germany_spd_events.37 adds 0.05 and then fires germany_spd_events.69).
+		if = {
+			limit = { has_dynamic_modifier = { modifier = GER_Government_Paralysis } }
+			set_variable = { GER_government_paralysis_factor = -0.05 }
+		}
+		country_event = germany_spd_events.37
+	}
+}

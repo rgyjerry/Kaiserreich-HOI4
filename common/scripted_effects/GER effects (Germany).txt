@@ -465,7 +465,10 @@ GER_increase_new_state = {
 		}
 	}
 	else_if = {
-		limit = { has_idea = GER_new_state_5 }
+		limit = { # fork 0016: was limit = { has_idea = GER_new_state_5 }
+			has_idea = GER_new_state_5 # fork 0016
+			NOT = { has_country_flag = fork_ger_skip_moderate } # fork 0016
+		} # fork 0016
 		swap_ideas = {
 			remove_idea = GER_new_state_5
 			add_idea = GER_new_state_6

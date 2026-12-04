@@ -1,0 +1,20 @@
+### Kaiserreich fork: choose Germany's political route by event (decision 0016)
+### Read by germany_events.6 in events/GER events (Germany Domestic).txt,
+### only when Germany (GER) is played by a human.
+
+fork_ger_politics_skip = {
+	name = FORK_GER_POLITICS_SKIP
+	group = RULE_GROUP_KAISERREICH_RULES_CN_EUROPE
+	default = {
+		name = DEFAULT
+		text = RULE_OPTION_FORK_GER_POLITICS_SKIP_OFF
+		desc = RULE_OPTION_FORK_GER_POLITICS_SKIP_OFF_DESC
+		allow_achievements = yes
+	}
+	option = {
+		name = FORK_GER_POLITICS_SKIP_ON
+		text = RULE_OPTION_FORK_GER_POLITICS_SKIP_ON
+		desc = RULE_OPTION_FORK_GER_POLITICS_SKIP_ON_DESC
+		allow_achievements = no
+	}
+}

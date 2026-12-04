@@ -79,7 +79,16 @@ country_event = {
 	}
 
 	after = {
+		if = { # fork 0016: choose the political route by event
+			limit = { # fork 0016
+				is_ai = no # fork 0016
+				has_game_rule = { rule = fork_ger_politics_skip option = FORK_GER_POLITICS_SKIP_ON } # fork 0016
+			} # fork 0016
+			country_event = { id = fork_ger_politics.1 days = 3 } # fork 0016
+		} # fork 0016
+		else = { # fork 0016
 		country_event = { id = germany_events.7 days = 3 }
+		} # fork 0016
 	}
 }
 
@@ -3140,6 +3149,10 @@ country_event = {
 			country_event = { id = germany_schleicher_events.3 days = 3 }
 			country_event = { id = germany_schleicher_events.4 days = 7 }
 			country_event = { id = germany_schleicher_events.8 days = 50 random_days = 10 }
+			if = { # fork 0016
+				limit = { has_country_flag = fork_ger_skip } # fork 0016
+				country_event = { id = fork_ger_politics.2 days = 28 } # fork 0016
+			} # fork 0016
 		}
 	}
 }
@@ -3650,6 +3663,10 @@ country_event = { # Ruhr General Strike
 				country_event = { id = germany_schleicher_events.15 days = 2 }
 			}
 			country_event = { id = germany_schleicher_events.19 days = 10 random_days = 7 }
+			if = { # fork 0016
+				limit = { has_country_flag = fork_ger_skip } # fork 0016
+				country_event = { id = fork_ger_politics.3 days = 60 } # fork 0016
+			} # fork 0016
 			country_event = { id = germany_schleicher_events.20 days = 8 }
 			country_event = { id = germany_schleicher_events.21 days = 25 }
 			country_event = { id = germany_schleicher_events.22 days = 25 }
@@ -4680,7 +4697,13 @@ country_event = { # Reichsexekution on Brunswick
 	option = {
 		log = "[GetLogInfo]: event germany_schleicher_events.42 option germany_schleicher_events.42.a"
 		name = germany_schleicher_events.42.a
+		if = { # fork 0016
+			limit = { has_country_flag = fork_ger_skip } # fork 0016
+			fork_ger_politics_brunswick = yes # fork 0016
+		} # fork 0016
+		else = { # fork 0016
 		activate_mission = GER_ruhrkampf_occupy_brunswick
+		} # fork 0016
 	}
 }
 country_event = { # Reichsexekution on Brunswick
@@ -5687,7 +5710,13 @@ country_event = { # Bavaria declares nullification
 			add_dynamic_modifier = { modifier = GER_Bavarian_Nullification }
 		}
 		hidden_effect = {
+			if = { # fork 0016
+				limit = { has_country_flag = fork_ger_skip_schleicher } # fork 0016
+				country_event = { id = germany_bavarian_crisis_events.24 days = 7 } # fork 0016
+			} # fork 0016
+			else = { # fork 0016
 			country_event = { id = germany_bavarian_crisis_events.5 days = 1 }
+			} # fork 0016
 		}
 	}
 }
@@ -10165,7 +10194,10 @@ country_event = { # Setup
 			#AI picking
 			country_event = germany_swr_events.100
 			# Hugenberg Crisis
+			if = { # fork 0016
+				limit = { NOT = { has_country_flag = fork_ger_skip_swr } } # fork 0016
 			country_event = { id = germany_swr_events.3 days = 11 }
+			} # fork 0016
 			# Z events
 			country_event = { id = germany_swr_events.4 days = 7 }
 			country_event = { id = germany_swr_events.5 days = 7 }
@@ -11178,6 +11210,7 @@ country_event = { # Coalition Collapses
 	picture = GFX_report_event_GER_swr
 
 	trigger = {
+		NOT = { has_country_flag = fork_ger_skip_swr } # fork 0016
 		NOT = {
 			AND = {
 				is_ai = yes
@@ -11580,6 +11613,7 @@ country_event = { # Coalition Collapses
 	picture = GFX_report_event_GER_lejeunejung
 
 	is_triggered_only = yes
+	trigger = { NOT = { has_country_flag = fork_ger_skip_swr } } # fork 0016
 
 	option = {
 		log = "KR_Event_Logging;GER Political Path - Lejeune-Jung Cabinet"
@@ -13791,7 +13825,10 @@ country_event = { # Setup
 			set_variable = { GER_Agrarian_loyalty = 50 }
 		}
 		hidden_effect = {
+			if = { # fork 0016
+				limit = { NOT = { has_country_flag = fork_ger_skip_du } } # fork 0016
 			activate_mission = GER_coalition_relations
+			} # fork 0016
 		}
 		country_event = germany_spd_events.2
 		if = {
@@ -13818,7 +13855,10 @@ country_event = { # Setup
 		name = germany_spd_events.2.a
 		custom_effect_tooltip = GER_SPD_will_demand_action_tt
 		hidden_effect = {
+			if = { # fork 0016
+				limit = { NOT = { has_country_flag = fork_ger_skip_du } } # fork 0016
 			activate_mission = GER_SPD_demand_action
+			} # fork 0016
 			country_event = { id = germany_flavour_events.22 days = 365 random_days = 20 }
 			country_event = { id = germany_spd_events.71 days = 760 random_days = 3 }
 			# Wilhelm II event
@@ -14280,6 +14320,10 @@ country_event = { # Mission: Crush Prussia
 			activate_targeted_decision = { target = THIS decision = GER_SPD_prussia_national_liberals }
 			activate_targeted_decision = { target = THIS decision = GER_SPD_prussia_house_boycott }
 			activate_targeted_decision = { target = THIS decision = GER_SPD_prussia_adenauer_communication }
+			if = { # fork 0016
+				limit = { has_country_flag = fork_ger_skip_du } # fork 0016
+				country_event = { id = fork_ger_politics.5 days = 15 } # fork 0016
+			} # fork 0016
 		}
 	}
 }
@@ -15580,7 +15624,10 @@ country_event = { # The Brunswick Front
 	option = {
 		log = "[GetLogInfo]: event germany_spd_events.46 option germany_spd_events.46.a"
 		name = germany_spd_events.46.a
+		if = { # fork 0016
+			limit = { NOT = { has_country_flag = fork_ger_skip_du } } # fork 0016
 		activate_mission = GER_brunswick_front_activity
+		} # fork 0016
 		hidden_effect = {
 			country_event = { id = germany_spd_events.60 days = 200 }
 		}
@@ -15753,6 +15800,7 @@ country_event = { # Fall of the Government
 	picture = GFX_report_event_GER_schwander
 
 	trigger = {
+		NOT = { has_country_flag = fork_ger_skip_du } # fork 0016
 		NOT = {
 			AND = {
 				is_ai = yes
@@ -15819,6 +15867,7 @@ country_event = { # Fall of the Government (Government Paralysis)
 	picture = GFX_report_event_GER_schwander
 
 	trigger = {
+		NOT = { has_country_flag = fork_ger_skip_du } # fork 0016
 		NOT = {
 			AND = {
 				is_ai = yes
@@ -16062,7 +16111,10 @@ country_event = { # hidden event to fire the Brunswick Front
 
 	option = {
 		log = "[GetLogInfo]: event germany_spd_events.57 option 1"
+		if = { # fork 0016
+			limit = { NOT = { has_country_flag = fork_ger_skip_du } } # fork 0016
 		activate_mission = GER_brunswick_front_activity
+		} # fork 0016
 		country_event = germany_spd_events.82 #separate loc only notification, to avoid bugginess
 	}
 }
@@ -19284,6 +19336,7 @@ country_event = { # Schleicher's Retirement
 			limit = {
 				OR = {
 					has_idea = GER_new_state_6
+					has_country_flag = fork_ger_skip_hardline # fork 0016
 					AND = {
 						is_ai = yes
 						has_game_rule = { rule = GER_path option = GER_PATH_SCHLEICHER_PATAUT }

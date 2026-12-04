@@ -108,6 +108,19 @@ Not tested in game. Play Germany to a Russian defeat (or set it up with the cons
 7. Petrograd belongs to the "Free City of Saint Petersburg", with its anchor flag and gold map colour, led by Pyotr Dolgorukov (Kadets), guaranteed by Germany, with a non-aggression pact with Russia; Russia does not attack it later.
 8. Start a new game (the tag `SPB` is new) and check `error.log` for lines about `SPB` or `01_fork_countries.txt`.
 
+### Choose Germany's political route by event (decision 0016)
+
+Not tested in game. Start a new game as Germany with "German Politics: Choose Route by Event" on, once per route, and check:
+1. `error.log` has nothing about `zz_fork_german_politics_*` files, `fork_ger_politics` events or effects, `remove_targeted_decision`, `unlock_national_focus` or `complete_national_focus`.
+2. In mid-January 1936 "The Road Ahead" appears instead of "Reichstagswahl 1936"; "Let the election campaign decide" brings the normal campaign. With the rule off, or with Germany AI, nothing changes.
+3. On every route, about a month after the April election the "Kabinett Schleicher" missions and Target decisions are gone, and the Ruhrkampf never brings the government down.
+4. Demokratische Union (about a month after the election): Müller governs with LVP, Zentrum, the Polish list and the agrarians; no "Relationships in the Coalition" or "Demand for Action"; the Ruhrkampf ends about two months after it starts and "Escalate Ruhrkampf Suppression" shows as done; the Prussian budget crisis ends with "Turning a New Leaf" two weeks after it starts and the Government Paralysis modifier goes; the government never falls to Schwander.
+5. Schwarz-Weiß-Rot: Kleist-Schmenzin governs with a majority (about 253 seats); no Hugenberg events; Hugenberg is retired; when "Die Konservative Revolution" becomes available (about October 1937), "The Conservative Revolution" completes the focuses up to "Foster Volkskonservatismus" (DkP) or "Abolish Universal Suffrage" (DVLP), Ulrich von Hassell's trait is the matching "DVLP Chairman" extreme, and Kleist-Schmenzin has the "Harbinger of Normalcy" or "Harbinger of Reaction" trait.
+6. Schleicher (both) and Goerdeler: Red Brunswick and "The Enabling Act" fire in November 1936; "End of the Brunswick Revolution" follows at once with no Brunswick mission, and the Ruhrkampf ends. Goerdeler: "The Goerdeler Compromise" comes about five weeks after the election, and Red Brunswick still fires under Goerdeler.
+   Also: start researching "Die Konservative Revolution" (S-W-R) or "Escalate Ruhrkampf Suppression" just before the automatic step, and check that the reward comes once and the focus slot is freed.
+7. Schleicher moderate and hardline: if Bavaria declares nullification, "Bavaria's Defeat" follows a week later. Moderate: the fifth New State decision does not add "The New State" level 6. Hardline: after "The Schleicher Constitution", "The Reichskanzler's Resignation" makes the government paternal autocrat even below level 6.
+8. No focus or decision of the chosen route is left unavailable that would be available in KR at the same point (compare with the decision record's list of what is left to the player).
+
 ## Unresolved questions
 
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.

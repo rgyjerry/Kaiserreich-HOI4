@@ -243,6 +243,7 @@ GER_ruhrkampf_mechanics_category = {
 						has_country_flag = GER_enabling_act
 					}
 					is_ai = no # AI can only die to the Reichstag mechanics.
+					NOT = { has_country_flag = fork_ger_skip } # fork 0016
 					check_variable = { GER_democratic_union_seats < 223 }
 					check_variable = { GER_swr_coalition_seats < 223 }
 				}
@@ -256,6 +257,7 @@ GER_ruhrkampf_mechanics_category = {
 						has_country_flag = GER_enabling_act
 					}
 					is_ai = no # AI can only die to the Reichstag mechanics.
+					NOT = { has_country_flag = fork_ger_skip } # fork 0016
 					check_variable = { GER_democratic_union_seats < 223 }
 					check_variable = { GER_swr_coalition_seats < 223 }
 				}
