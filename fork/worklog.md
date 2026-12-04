@@ -9,6 +9,7 @@ One entry per session, newest first.
 - `check_fork_cosmetics.py` reports 0 problems.
 - Commits: `8ffd8f02` (the change), and the commit that adds this entry.
 - Then, at the user's request, the Entente is offered peace only after Germany accepts; Germany's peace leaves the war with the Entente running until the Entente decides, and a German refusal means no Entente offer. Commit `1d85e342` and the commit that updates this entry.
+- At the user's request, fast-forwarded `master` to `japan-leaves-sphere` and pushed it.
 
 ## 2026-12-04 — Free City of Saint Petersburg
 
