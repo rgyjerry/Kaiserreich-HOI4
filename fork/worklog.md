@@ -8,6 +8,7 @@ One entry per session, newest first.
 - Branch `japan-leaves-sphere` from `master`. On acceptance Japan now frees its subjects, dissolves the Co-Prosperity Sphere and, with its freed subjects, makes a white peace with every enemy (Germany's acceptance) or with the Entente's side (the Entente's acceptance); other former members keep their wars. The colonies cession and the 10-year protection stay. Event texts and tooltips rewritten. Choices by the user; recorded as a revision in decision 0006, backlog test 3 updated. Not tested in game.
 - `check_fork_cosmetics.py` reports 0 problems.
 - Commits: `8ffd8f02` (the change), and the commit that adds this entry.
+- Then, at the user's request, the Entente is offered peace only after Germany accepts; Germany's peace leaves the war with the Entente running until the Entente decides, and a German refusal means no Entente offer. Commit `1d85e342` and the commit that updates this entry.
 
 ## 2026-12-04 — Free City of Saint Petersburg
 
