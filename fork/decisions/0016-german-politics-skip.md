@@ -1,6 +1,6 @@
 # 0016 — Choose Germany's political route by event
 
-**Status:** accepted and implemented on branch `german-politics-skip` (2026-12-04). Not tested in game.
+**Status:** accepted and implemented on branch `german-politics-skip` (2026-12-04). Revised the same day: the S-W-R focus completion became a decision. Not tested in game.
 
 ## Context
 
@@ -66,7 +66,7 @@ The user chose the following (2026-12-04):
 - The Hugenberg crisis is never started.
 - "The Fraying Coalition" (`.32`) and the resignation event (`.46`) cannot fire.
 - The Ruhrkampf ends after 60 days.
-- When "Die Konservative Revolution" becomes available (economic health −5 or better), `fork_ger_politics.4` sets the balance to 0 (DkP) or 100 (DVLP). It then completes the focuses up to the capstone, with their rewards, and sets the balance again:
+- A new decision, "Settle the Coalition's Course" (`fork_ger_politics_swr_course`, `common/decisions/zz_fork_german_politics_decisions.txt`), is added to KR's category "Die Konservative Revolution". It costs nothing, the AI never takes it, and it can be taken once "Die Konservative Revolution" is available (economic health −5 or better) while Kleist-Schmenzin governs. It fires `fork_ger_politics.4`, which sets the balance to 0 (DkP) or 100 (DVLP), completes the focuses up to the capstone with their rewards, and sets the balance again:
   - DkP: "Die Konservative Revolution", "New German Conservatism", "Expand Cross-Partisan Cooperation", "New Prussian-Imperial Partnership", "Carrot-and-Stick Federalism", "Foster Volkskonservatismus";
   - DVLP: "Die Konservative Revolution", "Organic Statehood", "Vanquish Decadent Democracy", "Abolish Universal Suffrage".
 
@@ -102,7 +102,7 @@ Every added line ends with `# fork 0016`. Where an existing KR line is wrapped i
 - Most political focus trees:
   - Schleicher's Red General focuses and decisions. Most are economic or military, and five of them start the Bavarian crisis. (On the Goerdeler route most are closed, see above.)
   - The Demokratische Union focus tree: coalition demand ladders, welfare state, constitution.
-  - The S-W-R focuses outside the path to the capstone, as far as the chosen extreme allows. Completing the capstone and pinning the balance at 0 or 100 closes, as soon as "Die Konservative Revolution" opens, the Kleist line ("Restore the Privy Civil Cabinet", "Engine of the Conservative Revolution", "Suum Cuique", which need a balanced coalition and no capstone) and the other wing's focuses. In KR a player could take some of them while the coalition was still balanced (found in review; open question for the user).
+  - The S-W-R focuses outside the path to the capstone. Until the player takes "Settle the Coalition's Course", the Kleist line ("Restore the Privy Civil Cabinet", "Engine of the Conservative Revolution", "Suum Cuique", which need a balanced coalition and no capstone) and the other wing's focuses can be taken as in KR; the decision then closes them, as reaching the capstone does in KR. A first version completed the capstone automatically as soon as the tree opened, which closed them at once (found in review); the user chose the decision instead (2026-12-04).
 - The agrarian decisions on every route (the Agrarian Crisis), the anti-socialist and anti-sedition laws, the Iron Front, and civil-service reform.
 - Schleicher's cabinet-phase focuses ("The Man in the High Castle" and its branch). They need the Reichstag game flag, so, as in KR, they close with the Enabling Act. Until then the "Kabinett Schleicher" decision category stays visible but empty on the Schleicher and Goerdeler routes.
 
@@ -111,5 +111,5 @@ Every added line ends with `# fork 0016`. Where an existing KR line is wrapped i
 - `unlock_national_focus` marks a focus done without its reward, and `complete_national_focus` runs the reward. KR uses both this way in `germany_swr_events.23`.
 - `remove_targeted_decision` removes the 14 Target decisions and the six Prussian decisions.
 - The hidden `germany_events.6` runs its `after` block for a human, so the route event appears.
-- On the S-W-R route the focus event fires once economic health reaches −5. With decision 0007's Black Monday timing that is about October 1937.
+- On the S-W-R route the decision becomes available once economic health reaches −5. With decision 0007's Black Monday timing that is about October 1937. The category is visible only while Ulrich von Hassell is the political advisor; if he is dismissed, the decision is hidden and the capstone focuses must be taken by hand.
 - `complete_national_focus` or `unlock_national_focus` on a focus the player is researching at that moment ("Die Konservative Revolution" on the S-W-R route, "Escalate Ruhrkampf Suppression" on any route) gives its reward once and frees the focus slot (found in review; not verified).

@@ -9,6 +9,7 @@ One entry per session, newest first.
 - An adversarial review (sub-agent, Opus, high) found no script errors; fixed from it: route start moved from day 15 to day 28 after the election set-up (Prussia events race), the Prussian crisis win from 7 to 15 days, the January event text, and the record's Goerdeler and S-W-R notes. Open: the S-W-R capstone closes the Kleist line and the other wing as soon as the tree opens.
 - `check_fork_cosmetics.py` reports 0 problems.
 - Commits: `ec183e73` (the change), and the commit that adds this entry.
+- At the user's choice, the S-W-R focus completion became a decision, "Settle the Coalition's Course", so the Kleist line and the other wing stay open until the player takes it. `check_fork_cosmetics.py` checks the new decision file like every `common/*/zz_fork_*` file; `fire_only_once` added to its built-ins, and it reports 0 problems. Commit: the one that updates this entry.
 
 ## 2026-12-04 — Japan leaves the Co-Prosperity Sphere when it makes peace
 

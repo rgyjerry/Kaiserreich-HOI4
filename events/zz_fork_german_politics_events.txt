@@ -161,14 +161,18 @@ country_event = {
 	}
 }
 
-# Schwarz-Weiss-Rot: complete the focuses up to the chosen capstone as soon as
-# "Die Konservative Revolution" becomes available (economic health -5 or better).
+# Schwarz-Weiss-Rot: complete the focuses up to the chosen capstone.
+# Fired by the decision fork_ger_politics_swr_course
+# (common/decisions/zz_fork_german_politics_decisions.txt), which the player
+# can take once "Die Konservative Revolution" is available (economic health
+# -5 or better), so the Kleist line and the other wing stay open until then.
 country_event = {
 	id = fork_ger_politics.4
 	title = fork_ger_politics.4.t
 	desc = fork_ger_politics.4.d
 	picture = GFX_report_event_GER_reichstag
 
+	is_triggered_only = yes
 	fire_only_once = yes
 
 	trigger = {
@@ -177,12 +181,9 @@ country_event = {
 		GER_is_swr_path = yes
 		GER_ewald_von_kleist_schmenzin = { is_second_in_command = yes }
 		NOT = { has_country_flag = GER_failed_swr_government }
-		NOT = { check_variable = { GER_economic_health < -5 } }
 		NOT = { has_completed_focus = GER_people_conservatism }
 		NOT = { has_completed_focus = GER_abolish_universal_suffrage }
 	}
-
-	mean_time_to_happen = { days = 1 }
 
 	option = {
 		name = fork_ger_politics.4.a
