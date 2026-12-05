@@ -66,6 +66,11 @@ fork_tom_release_states = {
 				promote_leader = yes
 			}
 		}
+		# Decision 0022: the Finnish king instead, if the Kingdom of Finland is gone
+		if = {
+			limit = { fork_spb_finnish_kingdom_gone = yes }
+			SPB = { fork_spb_crown_finnish_king = yes }
+		}
 	}
 
 	### Central Asia: every state that is a core of Kazakhstan, Turkestan, Bukhara or Khiva goes back to that country
@@ -162,6 +167,51 @@ fork_tom_protect_far_east = {
 				relation = non_aggression_pact
 				active = yes
 			}
+		}
+	}
+}
+
+# Decision 0022. SPB scope. Once the Kingdom of Finland is gone, the Finnish king leads
+# the Free City: Fredrik Kaarle I if alive, otherwise Vaino I (Wolfgang). The city is
+# then governed by authoritarian democrats (the king's KR ideology), elections kept.
+# Each king is crowned only once (flags), so a later election result is respected.
+fork_spb_crown_finnish_king = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = fork_spb_crowned_fredrik }
+			NOT = { has_country_flag = fork_spb_crowned_vaino }
+			FIN_friedrich_karl_von_hessen_kassel = { is_dead = no }
+		}
+		set_country_flag = fork_spb_crowned_fredrik
+		set_politics = { ruling_party = authoritarian_democrat elections_allowed = yes }
+		FIN_friedrich_karl_von_hessen_kassel = {
+			set_nationality = SPB
+			promote_character = authoritarian_democrat_subtype
+		}
+	}
+	else_if = {
+		limit = {
+			NOT = { has_country_flag = fork_spb_crowned_vaino }
+			FIN_wolfgang_von_hessen_kassel = { is_dead = no }
+			OR = {
+				# first king of the city
+				NOT = { has_country_flag = fork_spb_crowned_fredrik }
+				# succession after Fredrik Kaarle's death, while the king's party still rules
+				AND = {
+					FIN_friedrich_karl_von_hessen_kassel = { is_dead = yes }
+					has_government = authoritarian_democrat
+				}
+			}
+		}
+		if = {
+			limit = { NOT = { has_country_flag = fork_spb_crowned_fredrik } }
+			set_politics = { ruling_party = authoritarian_democrat elections_allowed = yes }
+		}
+		set_country_flag = fork_spb_crowned_vaino
+		FIN_wolfgang_von_hessen_kassel = {
+			set_nationality = SPB
+			set_character_name = FIN_wolfgang_von_hessen_kassel_regnal
+			promote_character = authoritarian_democrat_subtype
 		}
 	}
 }

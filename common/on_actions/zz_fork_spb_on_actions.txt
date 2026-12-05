@@ -1,0 +1,17 @@
+# Kaiserreich fork: the Finnish king leads the Free City of Saint Petersburg once the
+# Kingdom of Finland is gone (decision 0022). Checked every week for SPB; the Treaty
+# of Moscow also checks once when it releases the city (fork_tom_release_states).
+
+on_actions = {
+	on_weekly_SPB = {
+		effect = {
+			if = {
+				limit = {
+					fork_spb_finnish_kingdom_gone = yes
+					NOT = { has_country_flag = fork_spb_crowned_vaino }
+				}
+				fork_spb_crown_finnish_king = yes
+			}
+		}
+	}
+}

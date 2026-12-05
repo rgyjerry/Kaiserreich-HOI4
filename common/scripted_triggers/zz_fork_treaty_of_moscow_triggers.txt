@@ -26,3 +26,13 @@ fork_tom_is_amur_ussuri_state = {
 		state = 657 #Blagoveshchensk
 	}
 }
+
+# Decision 0022: the Kingdom of Finland is gone when Finland no longer exists or has
+# lost KR's monarchy cosmetic (dropped by the 1936 revolution events and by
+# FIN_puppet_setup for a non-monarch puppet).
+fork_spb_finnish_kingdom_gone = {
+	OR = {
+		NOT = { country_exists = FIN }
+		FIN = { NOT = { has_cosmetic_tag = FIN_monarchy } }
+	}
+}

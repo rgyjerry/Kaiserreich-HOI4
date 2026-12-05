@@ -157,6 +157,14 @@ Not tested in game. Defeat a Savinkov Russia as Germany (with branch `savinkov-b
 5. Two years later "The Generals Step Aside" fires; the general is no longer leader, the party's own leader returns, and elections are allowed.
 6. With Boldyrev's Free Russian Army allied to Germany, or a Russia that did not lose Savinkov to the coup, nothing changes.
 
+### The Finnish king in Saint Petersburg (decision 0022)
+
+Not tested in game. Run Germany to the Treaty of Moscow twice: once with the Kingdom of Finland intact, once after a 1936 Finnish revolution (or with the console: `drop_cosmetic_tag` on Finland), and check:
+1. `error.log` has nothing about `fork_spb_*` triggers or effects or `zz_fork_spb_on_actions.txt`.
+2. Kingdom intact: the Free City is led by Pyotr Dolgorukov, as before.
+3. Kingdom gone: the city is led by Fredrik Kaarle I (before about June 1940) or Väinö I, as authoritarian democrat, with elections allowed; the name stays "Free City of Saint Petersburg".
+4. If the kingdom goes later, the king takes over within a week; if Fredrik Kaarle dies while leading the city, Väinö I succeeds him.
+
 ## Unresolved questions
 
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.

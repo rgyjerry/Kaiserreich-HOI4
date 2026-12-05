@@ -156,7 +156,7 @@ def main():
         for p in walk_txt(os.path.join("common", sub)):
             scripted |= top_level_names(read(p))
     all_text = "\n".join(texts.values())
-    refs = [("character", set(re.findall(r"(?:has_character|character)\s*=\s*([A-Za-z0-9_]+)", all_text)),
+    refs = [("character", set(re.findall(r"(?<![A-Za-z0-9_])(?:has_character|character)\s*=\s*([A-Za-z0-9_]+)", all_text)),
              characters),
             ("focus", set(re.findall(r"has_completed_focus\s*=\s*([A-Za-z0-9_]+)", all_text)), foci),
             ("tag", set(re.findall(r"(?:original_tag|\btag)\s*=\s*([A-Za-z0-9_]+)", all_text)),
