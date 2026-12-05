@@ -22813,6 +22813,7 @@ country_event = { #Imperial Govt
 unit_leader_event = { #Wrangel's regency
 	id = russia_monarchist_events.80
 	title = russia_monarchist_events.80.t
+	trigger = { NOT = { has_global_flag = fork_postwar_junta } } # fork 0021: Wrangel heads the post-war military government instead
 	desc = russia_monarchist_events.80.d
 	picture = GFX_report_event_RUS_wrangel2
 	fire_only_once = yes

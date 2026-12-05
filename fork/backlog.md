@@ -131,6 +131,16 @@ Not tested in game. Play Germany with Finland out of every faction (or use the c
 5. If Russia stalls, Finland still sues for peace a year after the war began.
 6. With Germany guaranteeing Finland, or Finland in a faction, nothing happens; with Russia played by a human, nothing happens.
 
+### Military government after the Treaty of Moscow (decision 0021)
+
+Not tested in game. Defeat a Savinkov Russia as Germany (with branch `savinkov-bomb` merged, the death reads as a bomb plot) until the Treaty of Moscow, then check:
+1. `error.log` has nothing about `zz_fork_postwar_junta_*` files, `fork_junta` or `fork_postwar_junta_*`.
+2. The new Russia keeps the ruling party KR chose (by Germany's government), but its leader is Wrangel (if he led the coup) or Markov, elections are off, and it has "Republic Under Watch".
+3. Its political focuses (e.g. "Agreement with the Army", the party branch) can be taken as in KR.
+4. Wrangel's regency ("Wrangel's Regency" monarchist event) does not fire after the treaty.
+5. Two years later "The Generals Step Aside" fires; the general is no longer leader, the party's own leader returns, and elections are allowed.
+6. With Boldyrev's Free Russian Army allied to Germany, or a Russia that did not lose Savinkov to the coup, nothing changes.
+
 ## Unresolved questions
 
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.
