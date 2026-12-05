@@ -2,6 +2,10 @@
 
 One entry per session, newest first.
 
+## 2026-12-05 — Military government after the Treaty of Moscow
+
+- Branch `postwar-junta` from `master`. When Savinkov died in the army coup, the new Russia (`RSA`) keeps the ruling party KR chooses after the Treaty of Moscow, so its focus tree works as in KR, but the coup general (Wrangel or Markov) leads it, elections are off and it gets "Republic Under Watch"; two years later "The Generals Step Aside" restores the party's leader and elections. Not applied to Boldyrev's Russia. Wrangel's regency cannot fire after the treaty. Design (option A, two years) chosen by the user. Upstream edits marked `# fork 0021`. Decision record 0021; in-game test added to the backlog. `check_fork_cosmetics.py`: `elections_allowed` added; 0 problems. Commit `8904c095`. Not tested in game.
+
 ## 2026-12-05 — Russo-Finnish war before the Second Weltkrieg
 
 - Read-only first: traced KR's chain from "Petrograd Security" and "Pressure Finland" through Finland's answer, the declaration, the 180-day missions and "The Russians are Winning"; found six points where the war may not happen, the 180-day stalemate that hands Karelia to Finland, and that KR's `.42` makes peace with Russia only in its tooltip.
