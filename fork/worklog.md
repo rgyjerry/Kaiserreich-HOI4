@@ -7,6 +7,7 @@ One entry per session, newest first.
 - Read-only first: Finland's kings (Fredrik Kaarle I, then Väinö I from about May 1940), KR's `FIN_monarchy` cosmetic as the marker of the kingdom, and what happens to the kings when it falls.
 - Branch `spb-finnish-king` from `master`. Once the Kingdom of Finland is gone (at the treaty or later, checked weekly), the living Finnish king leads the Free City of Saint Petersburg as authoritarian democrat, elections kept; otherwise Dolgorukov stays. Options chosen by the user (all as recommended). Fork files only. Decision record 0022; in-game test added to the backlog. `check_fork_cosmetics.py`: `promote_character = <ideology>` no longer read as a character; 0 problems.
 - Commits: `4de60f50` (the change), and the commit that adds this entry.
+- At the user's request, fast-forwarded `master` to `spb-finnish-king` and pushed it.
 
 ## 2026-12-05 — Military government after the Treaty of Moscow
 
