@@ -131,6 +131,14 @@ Not tested in game. Play Germany with Finland out of every faction (or use the c
 5. If Russia stalls, Finland still sues for peace a year after the war began.
 6. With Germany guaranteeing Finland, or Finland in a faction, nothing happens; with Russia played by a human, nothing happens.
 
+### Brest and Polesia start in Belarus (decision 0019)
+
+Not tested in game. Start a new game and check:
+1. `error.log` has nothing about states 93 or 997, `UKR_great_western`, `UKR_secure_brest` or the Ukrainian revolt events.
+2. Brest and Polesia belong to Belarus, with Belarusian and Ukrainian cores.
+3. As Ukraine: "Great Western Railway" can be taken without Brest and builds a level-2 railway from Kyiv into Volhynia.
+4. If the peasant revolt (VDR) breaks out: no "Rebels in Brest and Polesia" event, no "Secure Brest" decision on Brest, and no Belarusian state becomes a demilitarised zone.
+
 ## Unresolved questions
 
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.

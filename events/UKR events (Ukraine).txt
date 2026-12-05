@@ -3760,6 +3760,7 @@ country_event = { # Rebels in Brest and Polesia
 	trigger = {
 		has_country_flag = UKR_hetman_side
 		NOT = { has_country_flag = UKR_revolt_over }
+		OR = { owns_state = 93 owns_state = 997 } # fork 0019: Brest and Polesia may belong to Belarus
 	}
 
 	option = {
@@ -3800,9 +3801,11 @@ country_event = { # Brest Saved
 		change_ruling_party_popularity = yes
 		hidden_effect = {
 			POL = { country_event = ukraine_revolt_events.5 }
+			if = { limit = { 997 = { is_owned_by = ROOT } } # fork 0019
 			997 = {
 				set_demilitarized_zone = yes
 			}
+			} # fork 0019
 		}
 	}
 	option = {
@@ -3828,12 +3831,16 @@ country_event = { # Brest Fallen
 		log = "[GetLogInfo]: event ukraine_revolt_events.6 option ukraine_revolt_events.6.a"
 		name = ukraine_revolt_events.6.a
 		hidden_effect = {
+			if = { limit = { 93 = { is_owned_by = ROOT } } # fork 0019
 			93 = {
 				set_demilitarized_zone = yes
 			}
+			} # fork 0019
+			if = { limit = { 997 = { is_owned_by = ROOT } } # fork 0019
 			997 = {
 				set_demilitarized_zone = yes
 			}
+			} # fork 0019
 		}
 		set_temp_variable = { UKR_strength_change = 5 }
 		UKR_change_vdr_strength = yes
@@ -6172,7 +6179,9 @@ country_event = { #Land reform event 2, Split Large Estates
 		set_temp_variable = { UKR_influence_change = 4 }
 		UKR_reform_score = yes
 		add_political_power = -30
+		if = { limit = { 997 = { is_owned_by = ROOT } } # fork 0019
 		997 = { increase_state_category_by_one_level = yes } #Polesia
+		} # fork 0019
 	}
 }
 
