@@ -5,6 +5,7 @@ One entry per session, newest first.
 ## 2026-12-05 — Military government after the Treaty of Moscow
 
 - Branch `postwar-junta` from `master`. When Savinkov died in the army coup, the new Russia (`RSA`) keeps the ruling party KR chooses after the Treaty of Moscow, so its focus tree works as in KR, but the coup general (Wrangel or Markov) leads it, elections are off and it gets "Republic Under Watch"; two years later "The Generals Step Aside" restores the party's leader and elections. Not applied to Boldyrev's Russia. Wrangel's regency cannot fire after the treaty. Design (option A, two years) chosen by the user. Upstream edits marked `# fork 0021`. Decision record 0021; in-game test added to the backlog. `check_fork_cosmetics.py`: `elections_allowed` added; 0 problems. Commit `8904c095`. Not tested in game.
+- At the user's request, merged `savinkov-bomb`, `ukraine-hook-belarus`, `russia-homeland-1943` and `postwar-junta` into `master` (the worklog, backlog, `AGENTS.md` and `check_fork_cosmetics.py` conflicts resolved by keeping both sides) and pushed it.
 
 ## 2026-12-05 — "Defence of the Motherland" for AI Russia
 
