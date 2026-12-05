@@ -1,6 +1,6 @@
-# 0019 — Brest and Polesia start as part of Belarus
+# 0019 — Brest starts in Poland, Polesia in Belarus
 
-**Status:** accepted and implemented on branch `ukraine-hook-belarus` (2026-12-05). Not tested in game.
+**Status:** accepted and implemented on branch `ukraine-hook-belarus` (2026-12-05). The first version gave both states to Belarus; corrected the same day, at the user's request, to Brest for Poland. Not tested in game.
 
 ## Context
 
@@ -11,7 +11,7 @@ At the 1936 start, Ukraine's westernmost land forms a hook running north-west fr
 | Brest (93) | 5 | 4 | 246,239 |
 | Polesia (997) | 1 | 2 | 247,012 |
 
-The user asked what giving the hook to Belarus and Poland would affect. I first proposed Brest to Poland and Polesia to Belarus. The user chose the alternative: both states go to Belarus, Belarus gets cores, and Ukraine keeps its cores (2026-12-05).
+The user asked what giving the hook to Belarus and Poland would affect. I proposed Brest to Poland (next to Lublin and Chelm; Poland already has a railway decision to Brest) and Polesia to Belarus (next to Pinsk). The new owners get cores, and Ukraine keeps its cores (2026-12-05). I first misread the user's answer and gave both states to Belarus; the user corrected this.
 
 The map is outside the repository: `Ukraine_hook_split_map.png` in the Hearts of Iron IV folder.
 
@@ -37,14 +37,17 @@ No unit, air wing or ship starts in either state.
 
 ## Decision
 
-- `history/states/93 - Brest.txt` and `history/states/997 - Polesia.txt`: `owner = BLR`, plus `add_core_of = BLR`. Ukraine's core stays. A state cannot be given its history from a second file, so both files are edited in place.
+- `history/states/93 - Brest.txt`: `owner = POL`, plus `add_core_of = POL`.
+- `history/states/997 - Polesia.txt`: `owner = BLR`, plus `add_core_of = BLR`.
+- Ukraine's cores stay. A state cannot be given its history from a second file, so both files are edited in place.
+- With Brest Polish from the start, Poland's "To Brest and Beyond" railway needs Poland to own and control Brest, and the Commonwealth decision's Brest requirement is already met. Poland's claim on Brest when Ukraine revolts is skipped, because Poland already has a core.
 - `ukraine_revolt_events.4` fires only if Ukraine owns Brest or Polesia.
 - `.5` and `.6` make each state a demilitarised zone only if Ukraine owns it.
 - "Secure Brest" targets Brest only if Ukraine owns it, and makes Polesia a demilitarised zone only if Ukraine owns it.
 - "Great Western Railway" needs control of Brest only if Ukraine owns it. Without Brest, the level-2 line runs from Kyiv to the western end of Volhynia (province 11441) instead of to Brest.
 - The Polesia option of the land reform event raises the state category only if Ukraine owns Polesia.
 
-Effects on strength: Ukraine loses about 0.49 million manpower and 6 victory points at the start, and Belarus gains them.
+Effects on strength: Ukraine loses about 0.49 million manpower and 6 victory points at the start. Poland gains Brest (about 0.25 million, 5 victory points, an air base of level 4); Belarus gains Polesia (about 0.25 million, 1 victory point).
 
 ## Upstream edits
 
