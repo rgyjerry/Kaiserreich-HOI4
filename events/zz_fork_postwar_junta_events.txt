@@ -1,0 +1,27 @@
+###########################
+# Kaiserreich fork: a military government after the Treaty of Moscow
+# Decision record: fork/decisions/0021-postwar-junta.md
+###########################
+
+add_namespace = fork_junta
+
+# Two years after the Treaty of Moscow: the military government hands power
+# back. Sent by fork_postwar_junta_apply.
+country_event = {
+	id = fork_junta.1
+	title = fork_junta.1.t
+	desc = fork_junta.1.d
+	picture = GFX_report_event_RUS_army2
+
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_flag = fork_postwar_junta
+	}
+
+	option = {
+		name = fork_junta.1.a
+		log = "[GetLogInfo]: event fork_junta.1 option a"
+		fork_postwar_junta_end = yes
+	}
+}

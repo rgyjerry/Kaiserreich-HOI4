@@ -1,0 +1,257 @@
+###########################
+# Kaiserreich fork: a military government after the Treaty of Moscow
+# Decision record: fork/decisions/0021-postwar-junta.md
+###########################
+
+# Called at the end of RUS_set_up_peace_conference_with_germany (Germany's
+# scope), after the new Russia (RSA) has its post-war government from
+# RUS_setup_demrus_postwar. Only when Savinkov was killed in the army coup
+# ("The Death of Savinkov", flag RUS_savinkov_suicide) and the new Russia is
+# not Boldyrev's. The government keeps KR's ideology, so its focus tree works
+# as in KR, but the general who led the coup heads it, elections are off and
+# the army watches over it ("Republic Under Watch"). Two years later
+# fork_junta.1 hands power back (fork_postwar_junta_end).
+fork_postwar_junta_apply = {
+	if = {
+		limit = {
+			RUS = { has_country_flag = RUS_savinkov_suicide }
+			country_exists = RSA
+			RSA = { NOT = { RUS_boldyrev = yes } }
+		}
+		# Also stops Wrangel's regency (russia_monarchist_events.80) from firing later.
+		set_global_flag = fork_postwar_junta
+		# The coup leader, as chosen by RUS_military_restore_republic:
+		# Wrangel if he was army chief, otherwise Markov.
+		if = {
+			limit = {
+				RUS = {
+					has_character = RUS_pyotr_wrangel
+					has_country_leader = { character = RUS_pyotr_wrangel }
+				}
+			}
+			RUS_pyotr_wrangel = { set_nationality = RSA }
+			RSA = { set_country_flag = fork_junta_wrangel }
+		}
+		else_if = {
+			limit = { RSA = { has_character = RUS_sergey_markov } }
+			RSA = { set_country_flag = fork_junta_markov }
+		}
+		RSA = {
+			set_country_flag = fork_postwar_junta
+			if = {
+				limit = {
+					NOT = { has_idea = RUS_republic_under_watch }
+					NOT = { has_idea = RUS_republic_under_watch_2 }
+				}
+				add_ideas = RUS_republic_under_watch
+			}
+			if = {
+				limit = { has_government = social_democrat }
+				set_politics = { ruling_party = social_democrat elections_allowed = no }
+				if = {
+					limit = { has_country_flag = fork_junta_wrangel }
+					RUS_pyotr_wrangel = {
+						add_country_leader_role = {
+							country_leader = {
+								desc = RUS_pyotr_wrangel_leader_desc
+								ideology = social_democrat_subtype
+							}
+							promote_leader = yes
+						}
+					}
+				}
+				else_if = {
+					limit = { has_country_flag = fork_junta_markov }
+					RUS_sergey_markov = {
+						add_country_leader_role = {
+							country_leader = {
+								desc = RUS_sergey_markov_leader_desc
+								ideology = social_democrat_subtype
+							}
+							promote_leader = yes
+						}
+					}
+				}
+			}
+			else_if = {
+				limit = { has_government = social_liberal }
+				set_politics = { ruling_party = social_liberal elections_allowed = no }
+				if = {
+					limit = { has_country_flag = fork_junta_wrangel }
+					RUS_pyotr_wrangel = {
+						add_country_leader_role = {
+							country_leader = {
+								desc = RUS_pyotr_wrangel_leader_desc
+								ideology = social_liberal_subtype
+							}
+							promote_leader = yes
+						}
+					}
+				}
+				else_if = {
+					limit = { has_country_flag = fork_junta_markov }
+					RUS_sergey_markov = {
+						add_country_leader_role = {
+							country_leader = {
+								desc = RUS_sergey_markov_leader_desc
+								ideology = social_liberal_subtype
+							}
+							promote_leader = yes
+						}
+					}
+				}
+			}
+			else_if = {
+				limit = { has_government = market_liberal }
+				set_politics = { ruling_party = market_liberal elections_allowed = no }
+				if = {
+					limit = { has_country_flag = fork_junta_wrangel }
+					RUS_pyotr_wrangel = {
+						add_country_leader_role = {
+							country_leader = {
+								desc = RUS_pyotr_wrangel_leader_desc
+								ideology = market_liberal_subtype
+							}
+							promote_leader = yes
+						}
+					}
+				}
+				else_if = {
+					limit = { has_country_flag = fork_junta_markov }
+					RUS_sergey_markov = {
+						add_country_leader_role = {
+							country_leader = {
+								desc = RUS_sergey_markov_leader_desc
+								ideology = market_liberal_subtype
+							}
+							promote_leader = yes
+						}
+					}
+				}
+			}
+			else_if = {
+				limit = { has_government = social_conservative }
+				set_politics = { ruling_party = social_conservative elections_allowed = no }
+				if = {
+					limit = { has_country_flag = fork_junta_wrangel }
+					RUS_pyotr_wrangel = {
+						add_country_leader_role = {
+							country_leader = {
+								desc = RUS_pyotr_wrangel_leader_desc
+								ideology = social_conservative_subtype
+							}
+							promote_leader = yes
+						}
+					}
+				}
+				else_if = {
+					limit = { has_country_flag = fork_junta_markov }
+					RUS_sergey_markov = {
+						add_country_leader_role = {
+							country_leader = {
+								desc = RUS_sergey_markov_leader_desc
+								ideology = social_conservative_subtype
+							}
+							promote_leader = yes
+						}
+					}
+				}
+			}
+			else_if = {
+				limit = { has_government = authoritarian_democrat }
+				set_politics = { ruling_party = authoritarian_democrat elections_allowed = no }
+				if = {
+					limit = { has_country_flag = fork_junta_wrangel }
+					RUS_pyotr_wrangel = {
+						add_country_leader_role = {
+							country_leader = {
+								desc = RUS_pyotr_wrangel_leader_desc
+								ideology = authoritarian_democrat_subtype
+							}
+							promote_leader = yes
+						}
+					}
+				}
+				else_if = {
+					limit = { has_country_flag = fork_junta_markov }
+					RUS_sergey_markov = {
+						add_country_leader_role = {
+							country_leader = {
+								desc = RUS_sergey_markov_leader_desc
+								ideology = authoritarian_democrat_subtype
+							}
+							promote_leader = yes
+						}
+					}
+				}
+			}
+			else_if = {
+				limit = { has_government = national_populist }
+				set_politics = { ruling_party = national_populist elections_allowed = no }
+				if = {
+					limit = { has_country_flag = fork_junta_wrangel }
+					RUS_pyotr_wrangel = {
+						add_country_leader_role = {
+							country_leader = {
+								desc = RUS_pyotr_wrangel_leader_desc
+								ideology = national_populist_subtype
+							}
+							promote_leader = yes
+						}
+					}
+				}
+				else_if = {
+					limit = { has_country_flag = fork_junta_markov }
+					RUS_sergey_markov = {
+						add_country_leader_role = {
+							country_leader = {
+								desc = RUS_sergey_markov_leader_desc
+								ideology = national_populist_subtype
+							}
+							promote_leader = yes
+						}
+					}
+				}
+			}
+			country_event = { id = fork_junta.1 days = 730 }
+		}
+	}
+}
+
+# Two years later (fork_junta.1, RSA's scope): the general steps down, the
+# ruling party's own leader takes over again and elections are allowed.
+fork_postwar_junta_end = {
+	clr_country_flag = fork_postwar_junta
+	if = {
+		limit = { has_country_flag = fork_junta_wrangel }
+		RUS_pyotr_wrangel = { remove_all_country_leader_roles = yes }
+	}
+	else_if = {
+		limit = { has_country_flag = fork_junta_markov }
+		RUS_sergey_markov = { remove_all_country_leader_roles = yes }
+	}
+	if = {
+		limit = { has_government = social_democrat }
+		set_politics = { ruling_party = social_democrat elections_allowed = yes }
+	}
+	else_if = {
+		limit = { has_government = social_liberal }
+		set_politics = { ruling_party = social_liberal elections_allowed = yes }
+	}
+	else_if = {
+		limit = { has_government = market_liberal }
+		set_politics = { ruling_party = market_liberal elections_allowed = yes }
+	}
+	else_if = {
+		limit = { has_government = social_conservative }
+		set_politics = { ruling_party = social_conservative elections_allowed = yes }
+	}
+	else_if = {
+		limit = { has_government = authoritarian_democrat }
+		set_politics = { ruling_party = authoritarian_democrat elections_allowed = yes }
+	}
+	else_if = {
+		limit = { has_government = national_populist }
+		set_politics = { ruling_party = national_populist elections_allowed = yes }
+	}
+}

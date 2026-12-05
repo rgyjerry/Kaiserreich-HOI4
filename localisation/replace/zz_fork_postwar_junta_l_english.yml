@@ -1,0 +1,7 @@
+﻿l_english:
+ # Kaiserreich fork: a military government after the Treaty of Moscow (decision 0021)
+
+ ### Russia ###
+ fork_junta.1.t: "The Generals Step Aside"
+ fork_junta.1.d: "Two years have passed since the army took power over the ruins of Savinkov's Russia. The generals who signed the peace have kept order, kept the country together and kept the ballot boxes locked away. Now, under growing pressure from the parties, the press and the officers themselves, [ROOT.GetLeader] has announced that the military government will step down. The Duma will sit again, and Russians will be allowed to choose who governs them - though the army has made it clear that it will be watching."
+ fork_junta.1.a: "Russia returns to its civilian government."

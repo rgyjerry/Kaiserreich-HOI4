@@ -7719,6 +7719,7 @@ RUS_set_up_peace_conference_with_germany = {
 		}
 
 		fork_tom_protect_far_east = yes # fork 0015
+		fork_postwar_junta_apply = yes # fork 0021
 
 		### news event
 		news_event = { id = russia_news_events.13 days = 2 }
