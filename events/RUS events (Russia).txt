@@ -35266,6 +35266,10 @@ country_event = { #Russia's Demands #for FIN
 				factor = 0
 				has_game_rule = { rule = FIN_forpol option = FIN_FORPOL_GER }
 			}
+			modifier = { # fork 0017: the forced crisis of 1938 always ends in war
+				add = 100 # fork 0017
+				has_country_flag = fork_finwar_forced # fork 0017
+			} # fork 0017
 		}
 		add_war_support = 0.15
 		custom_effect_tooltip = {
@@ -35292,6 +35296,7 @@ country_event = { #Russia's Demands #for FIN
 		}
 		ai_chance = {
 			base = 10
+			modifier = { factor = 0 has_country_flag = fork_finwar_forced } # fork 0017
 			modifier = {
 				factor = 5
 				RUS = { has_country_flag = RUS_demanded_karelia }
@@ -35309,6 +35314,7 @@ country_event = { #Russia's Demands #for FIN
 		name = russia_foreign_policy_events.31.c #Accept the demands
 		ai_chance = {
 			base = 10
+			modifier = { factor = 0 has_country_flag = fork_finwar_forced } # fork 0017
 			modifier = {
 				factor = 0
 				RUS = { has_country_flag = RUS_demanded_karelia }
@@ -35834,25 +35840,13 @@ country_event = { #Russians are winning
 	option = {
 		log = "[GetLogInfo]: event russia_foreign_policy_events.40 option russia_foreign_policy_events.40.a"
 		name = russia_foreign_policy_events.40.a #We have no choice
-		ai_chance = {
-			base = 1
-			modifier = {
-				factor = 0
-				GER = { exists = no }
-			}
-		}
+		ai_chance = { base = 100 } # fork 0017: was base 1, factor 0 if Germany does not exist
 		RUS = { country_event = russia_foreign_policy_events.41 }
 	}
 	option = {
 		log = "[GetLogInfo]: event russia_foreign_policy_events.40 option russia_foreign_policy_events.40.b"
 		name = russia_foreign_policy_events.40.b #Never! We will fight to the last man!
-		ai_chance = {
-			base = 1
-			modifier = {
-				factor = 0
-				GER = { exists = yes }
-			}
-		}
+		ai_chance = { base = 0 } # fork 0017: was base 1, factor 0 if Germany exists
 		add_war_support = -0.20
 		add_stability = -0.10
 	}
@@ -35953,6 +35947,7 @@ country_event = { #Russians agree to peace
 		}
 		146 = { enable_state_integration_50_compliance = yes }
 		effect_tooltip = { RUS = { white_peace_with_ROOT = yes } }
+		hidden_effect = { RUS = { white_peace_with_ROOT = yes } } # fork 0017: KR ends the war only with Russia's allies here; make sure Russia itself makes peace
 		hidden_effect = {
 			every_enemy_country = {
 				limit = {

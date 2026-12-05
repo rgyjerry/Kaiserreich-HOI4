@@ -1,0 +1,131 @@
+###########################
+# Kaiserreich fork: the Russo-Finnish war before the Second Weltkrieg
+# Decision record: fork/decisions/0017-finland-winter-war.md
+# Hooks in KR's events/RUS events (Russia).txt are marked "# fork 0017".
+###########################
+
+add_namespace = fork_finwar
+
+# From 1 January 1938 until the Second Weltkrieg, an AI Russia demands Karelia
+# from a Finland that is in no faction and not guaranteed by Germany, as in
+# "Demands to Finland" (russia_foreign_policy_events.30, option b). Finland then
+# always refuses in "Moscow Demands Border Adjustment" (russia_foreign_policy_events.31,
+# which reads fork_finwar_forced), and Russia declares war in
+# "Finland Refuses Demands" (russia_foreign_policy_events.39).
+country_event = {
+	id = fork_finwar.1
+	hidden = yes
+	fire_only_once = yes
+
+	trigger = {
+		tag = RUS
+		is_ai = yes
+		date > 1937.12.31
+		second_weltkrieg_has_begun = no
+		is_subject = no
+		NOT = { has_war_with = FIN }
+		NOT = { any_enemy_country = { is_actual_major = yes } }
+		can_declare_war_on = FIN
+		NOT = { has_non_aggression_pact_with = FIN }
+		FIN = {
+			exists = yes
+			is_subject = no
+			is_in_faction = no
+			owns_state = 146 # Viipuri
+			NOT = { is_guaranteed_by = GER }
+		}
+	}
+
+	mean_time_to_happen = { days = 1 }
+
+	option = {
+		log = "[GetLogInfo]: event fork_finwar.1 option 1"
+		clr_country_flag = RUS_demanded_treaty
+		set_country_flag = RUS_demanded_karelia
+		set_temp_variable = { RUS_power_change = -5 }
+		RUS_change_projection = yes
+		FIN = {
+			set_country_flag = fork_finwar_forced
+			country_event = { id = russia_foreign_policy_events.31 days = 14 }
+		}
+	}
+}
+
+# Once Russia and Finland are at war through "Finland Refuses Demands" (the only
+# event that starts "Crush the Finns" and "Survive"), whatever started the
+# crisis: no 180-day stalemate, and Finland cannot join or create a faction until
+# the war ends, so it stays a valid peace target for "The Russians are Winning".
+country_event = {
+	id = fork_finwar.2
+	hidden = yes
+	fire_only_once = yes
+
+	trigger = {
+		tag = RUS
+		has_war_with = FIN
+		has_active_mission = RUS_defeat_finland
+	}
+
+	mean_time_to_happen = { days = 1 }
+
+	option = {
+		log = "[GetLogInfo]: event fork_finwar.2 option 1"
+		remove_mission = RUS_defeat_finland
+		FIN = {
+			remove_mission = FIN_survive_russia
+			set_rule = { can_join_factions = no }
+			set_rule = { can_create_factions = no }
+			set_country_flag = fork_finwar_no_factions
+			if = {
+				limit = { is_ai = yes }
+				country_event = { id = fork_finwar.4 days = 365 }
+			}
+		}
+	}
+}
+
+# The war is over: Finland may join and create factions again.
+country_event = {
+	id = fork_finwar.3
+	hidden = yes
+
+	trigger = {
+		tag = FIN
+		has_country_flag = fork_finwar_no_factions
+		NOT = { has_war_with = RUS }
+	}
+
+	mean_time_to_happen = { days = 1 }
+
+	option = {
+		log = "[GetLogInfo]: event fork_finwar.3 option 1"
+		clear_rule = { can_join_factions = yes }
+		clear_rule = { can_create_factions = yes }
+		clr_country_flag = fork_finwar_no_factions
+	}
+}
+
+# Safety net: if an AI Finland is still at war with Russia a year after the war
+# began (Russia never got far enough for "The Russians are Winning"), Finland
+# sues for peace anyway (russia_foreign_policy_events.41, as option a of .40).
+country_event = {
+	id = fork_finwar.4
+	hidden = yes
+
+	is_triggered_only = yes
+
+	trigger = {
+		tag = FIN
+		is_ai = yes
+		has_war_with = RUS
+		has_capitulated = no
+		is_in_faction = no
+		is_valid_peace_target = yes
+		RUS = { is_valid_peace_target = yes }
+	}
+
+	option = {
+		log = "[GetLogInfo]: event fork_finwar.4 option 1"
+		RUS = { country_event = russia_foreign_policy_events.41 }
+	}
+}

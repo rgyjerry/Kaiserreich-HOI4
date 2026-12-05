@@ -121,6 +121,16 @@ Not tested in game. Start a new game as Germany with "German Politics: Choose Ro
 7. Schleicher moderate and hardline: if Bavaria declares nullification, "Bavaria's Defeat" follows a week later. Moderate: the fifth New State decision does not add "The New State" level 6. Hardline: after "The Schleicher Constitution", "The Reichskanzler's Resignation" makes the government paternal autocrat even below level 6.
 8. No focus or decision of the chosen route is left unavailable that would be available in KR at the same point (compare with the decision record's list of what is left to the player).
 
+### Russo-Finnish war before the Second Weltkrieg (decision 0017)
+
+Not tested in game. Play Germany with Finland out of every faction (or use the console to make it leave the Reichspakt), keep Germany's guarantee off Finland, and check:
+1. `error.log` has nothing about `zz_fork_finland_war_events.txt`, `fork_finwar` events, `set_rule` or `clear_rule`.
+2. Soon after 1 January 1938 (if the Second Weltkrieg has not begun), Finland receives "Moscow Demands Border Adjustment", refuses, and Russia declares war ("Finland Refuses Demands"); Germany gets no appeal for help.
+3. No "Crush the Finns" or "Survive" mission is running; Finland cannot join a faction while the war lasts (try inviting it to the Reichspakt).
+4. When Finland has lost Viipuri and passed 30% surrender progress, it asks for peace ("The Russians are Winning"), Russia accepts, Finland cedes Viipuri and the Russian-claimed states, the war ends (no lingering Russo-Finnish war) and Finland stays independent; afterwards it can join factions again.
+5. If Russia stalls, Finland still sues for peace a year after the war began.
+6. With Germany guaranteeing Finland, or Finland in a faction, nothing happens; with Russia played by a human, nothing happens.
+
 ## Unresolved questions
 
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.
