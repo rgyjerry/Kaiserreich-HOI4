@@ -2,6 +2,12 @@
 
 One entry per session, newest first.
 
+## 2026-12-05 — "Defence of the Motherland" for AI Russia
+
+- Branch `russia-homeland-1943` from `master`. From 1 January 1943, an AI Russia at war in the Second Weltkrieg gets "Defence of the Motherland" (the modifiers of KR's second "Great Patriotic War") while an enemy holds any of its states outside Murmansk, Petsamo, White Karelia, Olonets and Karelia; it lasts until peace. Options chosen by the user. New fork idea, on_action and localisation files; no KR file changed. Decision record 0020; in-game test added to the backlog. `check_fork_cosmetics.py`: `always` and `has_war` added; 0 problems. Commit `27cfbb8f`. Not tested in game.
+- Also corrected decision 0019 on `ukraine-hook-belarus`: Brest goes to Poland, Polesia to Belarus (commit `fdecddb2`).
+- Read-only: whether a post-war military government could use the democratic focus tree; options put to the user.
+
 ## 2026-12-05 — Savinkov's death, Brest and Polesia, post-war Russian government
 
 - Read-only first: "The Death of Savinkov" always precedes the Treaty of Moscow; the military takes power there, but the treaty's new Russia (`RSA`) gets a democratic government chosen from Germany's government (`RUS_setup_demrus_postwar`). Ukraine's western "hook" is Brest (93) and Polesia (997); listed what refers to them and drew a map (outside the repository).

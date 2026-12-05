@@ -1,0 +1,40 @@
+# Kaiserreich fork: AI Russia defends its homeland after 1943.
+# Decision record: fork/decisions/0020-russia-homeland-1943.md
+# Checked every week for Russia (RUS).
+
+on_actions = {
+	on_weekly_RUS = {
+		effect = {
+			# From 1 January 1943, during the Second Weltkrieg, an AI Russia that
+			# has lost control of one of its own states to an enemy gets the
+			# national spirit. Losses only in the north-west (Murmansk, Petsamo,
+			# White Karelia, Olonets, Karelia) do not count, whoever holds them.
+			if = {
+				limit = {
+					is_ai = yes
+					date > 1942.12.31
+					second_weltkrieg_has_begun = yes
+					has_war = yes
+					NOT = { has_idea = fork_rus_homeland_defence }
+					any_owned_state = {
+						NOT = { state = 213 } # Murmansk
+						NOT = { state = 722 } # Petsamo
+						NOT = { state = 215 } # White Karelia
+						NOT = { state = 216 } # Olonets
+						NOT = { state = 146 } # Karelia
+						controller = { has_war_with = ROOT }
+					}
+				}
+				add_ideas = fork_rus_homeland_defence
+			}
+			# The spirit lasts until Russia is at peace.
+			else_if = {
+				limit = {
+					has_idea = fork_rus_homeland_defence
+					has_war = no
+				}
+				remove_ideas = fork_rus_homeland_defence
+			}
+		}
+	}
+}
