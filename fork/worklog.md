@@ -2,6 +2,12 @@
 
 One entry per session, newest first.
 
+## 2026-12-05 — The Finnish king in Saint Petersburg
+
+- Read-only first: Finland's kings (Fredrik Kaarle I, then Väinö I from about May 1940), KR's `FIN_monarchy` cosmetic as the marker of the kingdom, and what happens to the kings when it falls.
+- Branch `spb-finnish-king` from `master`. Once the Kingdom of Finland is gone (at the treaty or later, checked weekly), the living Finnish king leads the Free City of Saint Petersburg as authoritarian democrat, elections kept; otherwise Dolgorukov stays. Options chosen by the user (all as recommended). Fork files only. Decision record 0022; in-game test added to the backlog. `check_fork_cosmetics.py`: `promote_character = <ideology>` no longer read as a character; 0 problems.
+- Commits: `4de60f50` (the change), and the commit that adds this entry.
+
 ## 2026-12-05 — Military government after the Treaty of Moscow
 
 - Branch `postwar-junta` from `master`. When Savinkov died in the army coup, the new Russia (`RSA`) keeps the ruling party KR chooses after the Treaty of Moscow, so its focus tree works as in KR, but the coup general (Wrangel or Markov) leads it, elections are off and it gets "Republic Under Watch"; two years later "The Generals Step Aside" restores the party's leader and elections. Not applied to Boldyrev's Russia. Wrangel's regency cannot fire after the treaty. Design (option A, two years) chosen by the user. Upstream edits marked `# fork 0021`. Decision record 0021; in-game test added to the backlog. `check_fork_cosmetics.py`: `elections_allowed` added; 0 problems. Commit `8904c095`. Not tested in game.
