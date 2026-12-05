@@ -2,6 +2,13 @@
 
 One entry per session, newest first.
 
+## 2026-12-05 — Russo-Finnish war before the Second Weltkrieg
+
+- Read-only first: traced KR's chain from "Petrograd Security" and "Pressure Finland" through Finland's answer, the declaration, the 180-day missions and "The Russians are Winning"; found six points where the war may not happen, the 180-day stalemate that hands Karelia to Finland, and that KR's `.42` makes peace with Russia only in its tooltip.
+- Branch `finland-winter-war` from `master`. From 1 January 1938 (date chosen by the user), an AI Russia demands Karelia from a Finland in no faction and not guaranteed by Germany; Finland always refuses without appealing to Berlin; during the war there is no 180-day timer and Finland cannot join or create a faction; AI Finland always asks for peace, with a one-year safety net; Russia explicitly makes peace in `.42`. Options chosen by the user (all as recommended). Upstream edits in `events/RUS events (Russia).txt`, marked `# fork 0017`. Decision record 0017; in-game test added to the backlog. Not tested in game.
+- `check_fork_cosmetics.py` reports 0 problems.
+- Commits: `508170f0` (the change), and the commit that adds this entry.
+
 ## 2026-12-04 — Choose Germany's political route by event
 
 - Read-only first: three sub-agents (Opus, medium) traced the Schleicher, Schwarz-Weiß-Rot and Demokratische Union/Goerdeler routes; the main session read the shared election start and checked their findings against the files.
