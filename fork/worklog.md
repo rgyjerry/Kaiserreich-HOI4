@@ -2,6 +2,14 @@
 
 One entry per session, newest first.
 
+## 2026-12-05 — Savinkov's death, Brest and Polesia, post-war Russian government
+
+- Read-only first: "The Death of Savinkov" always precedes the Treaty of Moscow; the military takes power there, but the treaty's new Russia (`RSA`) gets a democratic government chosen from Germany's government (`RUS_setup_demrus_postwar`). Ukraine's western "hook" is Brest (93) and Polesia (997); listed what refers to them and drew a map (outside the repository).
+- Branch `savinkov-bomb` from `master`: Savinkov is killed by an army bomb plot instead of a morphine overdose or suicide (two localisation overrides). Decision record 0018. Commit `9ab299ea`.
+- Branch `ukraine-hook-belarus` from `master`: Brest and Polesia start in Belarus with Belarusian cores, Ukraine keeps its cores; Ukraine's revolt events, "Secure Brest", "Great Western Railway" and a land reform option check ownership. Choices by the user. Upstream edits marked `# fork 0019`. Decision record 0019; in-game test added to the backlog. Commit `bac8255b`. Not tested in game.
+- Second read-only investigation (user's choice): the post-war Russian focus tree is built for elected parties; under a permanent paternal-autocrat junta most party branches stay closed. Options put to the user; nothing changed.
+- `check_fork_cosmetics.py` reports 0 problems.
+
 ## 2026-12-05 — Russo-Finnish war before the Second Weltkrieg
 
 - Read-only first: traced KR's chain from "Petrograd Security" and "Pressure Finland" through Finland's answer, the declaration, the 180-day missions and "The Russians are Winning"; found six points where the war may not happen, the 180-day stalemate that hands Karelia to Finland, and that KR's `.42` makes peace with Russia only in its tooltip.
