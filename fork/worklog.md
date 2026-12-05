@@ -2,6 +2,12 @@
 
 One entry per session, newest first.
 
+## 2026-12-05 — "Defence of the Motherland" for AI Russia
+
+- Branch `russia-homeland-1943` from `master`. From 1 January 1943, an AI Russia at war in the Second Weltkrieg gets "Defence of the Motherland" (the modifiers of KR's second "Great Patriotic War") while an enemy holds any of its states outside Murmansk, Petsamo, White Karelia, Olonets and Karelia; it lasts until peace. Options chosen by the user. New fork idea, on_action and localisation files; no KR file changed. Decision record 0020; in-game test added to the backlog. `check_fork_cosmetics.py`: `always` and `has_war` added; 0 problems. Commit `27cfbb8f`. Not tested in game.
+- Also corrected decision 0019 on `ukraine-hook-belarus`: Brest goes to Poland, Polesia to Belarus (commit `fdecddb2`).
+- Read-only: whether a post-war military government could use the democratic focus tree; options put to the user.
+
 ## 2026-12-05 — Russo-Finnish war before the Second Weltkrieg
 
 - Read-only first: traced KR's chain from "Petrograd Security" and "Pressure Finland" through Finland's answer, the declaration, the 180-day missions and "The Russians are Winning"; found six points where the war may not happen, the 180-day stalemate that hands Karelia to Finland, and that KR's `.42` makes peace with Russia only in its tooltip.
