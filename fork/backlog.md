@@ -131,6 +131,14 @@ Not tested in game. Play Germany with Finland out of every faction (or use the c
 5. If Russia stalls, Finland still sues for peace a year after the war began.
 6. With Germany guaranteeing Finland, or Finland in a faction, nothing happens; with Russia played by a human, nothing happens.
 
+### "Defence of the Motherland" for AI Russia (decision 0020)
+
+Not tested in game. With Germany at war with an AI Russia:
+1. `error.log` has nothing about `zz_fork_russia_homeland_*` files or `fork_rus_homeland_defence`.
+2. Before 1943 an occupied Russian state gives nothing; from 1 January 1943 (within a week) Russia shows "Defence of the Motherland" if an enemy holds any Russian state outside Murmansk, Petsamo, White Karelia, Olonets and Karelia.
+3. Holding only those five states (e.g. from Finland) gives nothing.
+4. The spirit stays after Russia retakes its land and goes once Russia makes peace.
+
 ## Unresolved questions
 
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.

@@ -1,0 +1,6 @@
+﻿l_english:
+ # Kaiserreich fork: AI Russia defends its homeland after 1943 (decision 0020)
+
+ ### Russia ###
+ fork_rus_homeland_defence: "Defence of the Motherland"
+ fork_rus_homeland_defence_desc: "The enemy stands on Russian soil once more. After years of war, every factory, every village and every regiment has been turned to a single task: driving the invader from the Motherland."
