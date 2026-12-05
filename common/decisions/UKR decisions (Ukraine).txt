@@ -1998,6 +1998,7 @@ UKR_AntiHetmanRevolt_vdr = {
 		target_trigger = {
 			FROM = {
 				is_demilitarized_zone = no
+				is_owned_by = ROOT # fork 0019
 			}
 		}
 
@@ -2013,7 +2014,9 @@ UKR_AntiHetmanRevolt_vdr = {
 				days = 30
 			}
 			FROM = { set_demilitarized_zone = yes }
+			if = { limit = { 997 = { is_owned_by = ROOT } } # fork 0019
 			997 = { set_demilitarized_zone = yes }
+			} # fork 0019
 			if = {
 				limit = { has_completed_focus = UKR_peasant_warrior }
 				set_temp_variable = { UKR_strength_change = -10 }
@@ -3929,8 +3932,11 @@ UKR_industrialisation_category = {
 			201 = { is_demilitarized_zone = no }
 			has_full_control_of_state = 792
 			792 = { is_demilitarized_zone = no }
+			if = { # fork 0019: Brest may belong to Belarus
+				limit = { owns_state = 93 } # fork 0019
 			has_full_control_of_state = 93
 			93 = { is_demilitarized_zone = no }
+			} # fork 0019
 			num_of_civilian_factories_available_for_projects > 2
 		}
 
@@ -4018,12 +4024,23 @@ UKR_industrialisation_category = {
 		remove_effect = {
 			log = "[GetLogRoot]: Decision remove UKR_great_western"
 			set_country_flag = completed_great_western
+			if = { # fork 0019: without Brest the line ends in Volhynia
+				limit = { owns_state = 93 } # fork 0019
 			build_railway = {
 				level = 2
 				path = { 525 3543 441 11477 9493 6520 11543 6435 474 3412 11441 6546 3392 }
 				start_province = 525
 				target_province = 3392
 			}
+			} # fork 0019
+			else = { # fork 0019
+				build_railway = { # fork 0019
+					level = 2 # fork 0019
+					path = { 525 3543 441 11477 9493 6520 11543 6435 474 3412 11441 } # fork 0019
+					start_province = 525 # fork 0019
+					target_province = 11441 # fork 0019
+				} # fork 0019
+			} # fork 0019
 			set_temp_variable = { UKR_influence_change = 5 }
 			UKR_industrial_score = yes
 			UKR_industrial_score_bonuses = yes
