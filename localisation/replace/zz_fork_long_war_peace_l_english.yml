@@ -5,7 +5,7 @@
  ### Tooltips ###
  fork_peace_france_has_fallen_tt: "The §YCommune of France§! has capitulated or no longer exists"
  fork_peace_ENG_holds_great_britain_tt: "[ENG.GetNameDefCap] fully controls every state on the island of Great Britain"
- fork_peace_JAP_fengtian_invaded_tt: "[GER.GetNameDefCap] or its allies have entered land that [FNG.GetNameDef] held before the war with [GER.GetNameDef]"
+ fork_peace_JAP_fengtian_invaded_tt: "[GER.GetNameDefCap] or its allies have entered land that [FNG.GetNameDef] held at the start of 1936"
  fork_peace_cooldown_tt: "We can raise the question of peace again in §Yone year§!."
  fork_peace_ENG_make_peace_tt: "[FROM.GetNameDefCap] leaves its faction and makes a §Ywhite peace§! with our side.\nThe members of its faction still at war with us will §Rcapitulate§!."
  fork_peace_protect_ENG_tt: "For §Y10 years§!, AI nations will not declare war on [FROM.GetNameDef]."

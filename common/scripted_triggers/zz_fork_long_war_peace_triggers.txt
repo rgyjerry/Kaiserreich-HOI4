@@ -56,7 +56,7 @@ fork_peace_ENG_can_ask_GER = {
 	country_exists = GER
 	has_war_with = GER
 	war_length_with = { tag = GER months > 47 }
-	NOT = { has_country_flag = fork_peace_ENG_cooldown_GER }
+	NOT = { has_country_flag = { flag = fork_peace_ENG_cooldown_GER value > 0 } }
 }
 
 # ENG scope. May ask the Entente leader for peace.
@@ -65,7 +65,7 @@ fork_peace_ENG_can_ask_ENT = {
 	country_exists = ENT
 	has_war_with = ENT
 	ENT = { war_length_with = { tag = ENG months > 47 } } #scoped, as the alias may not work as a tag value
-	NOT = { has_country_flag = fork_peace_ENG_cooldown_ENT }
+	NOT = { has_country_flag = { flag = fork_peace_ENG_cooldown_ENT value > 0 } }
 }
 
 ### Japan ###
@@ -78,16 +78,28 @@ fork_peace_is_german_side = {
 	}
 }
 
-# Any scope. Germany's side has entered a state that Fengtian owned when Japan and Germany went to war.
+# Any scope. Germany's side has entered a state owned by Fengtian on 1 January 1936.
 # The engine cannot tell who controls each province of a state, so this is true when either
 # - Germany's side controls most of the state, or
 # - the state is not fully held by its owner and every enemy of the owner is on Germany's side.
 fork_peace_JAP_fengtian_invaded = {
 	custom_trigger_tooltip = {
 		tooltip = fork_peace_JAP_fengtian_invaded_tt
-		has_global_flag = fork_peace_FNG_prewar_recorded
-		any_of_scopes = {
-			array = global.fork_peace_FNG_prewar_states
+		any_state_of = {
+			# Opening owners come from history/states. Keep this list in sync with the 1936 setup.
+			target = {
+				328 # Andong
+				610 # Rehe
+				714 # Qiqihar
+				715 # Liaobei
+				716 # Liaoning
+				717 # Hejiang
+				883 # Aigun
+				884 # Songling
+				885 # Songjiang
+				886 # Jilin
+				996 # Barga
+			}
 			owner = { NOT = { has_war_with = JAP } }
 			OR = {
 				controller = { fork_peace_is_german_side = yes }
@@ -110,5 +122,5 @@ fork_peace_JAP_can_ask_GER = {
 	country_exists = GER
 	has_war_with = GER
 	fork_peace_JAP_fengtian_invaded = yes
-	NOT = { has_country_flag = fork_peace_JAP_cooldown }
+	NOT = { has_country_flag = { flag = fork_peace_JAP_cooldown value > 0 } }
 }

@@ -36,8 +36,8 @@ The opponent decides. AI: always accepts. On acceptance:
 
 Checked every week for `JAP`.
 
-- **Fengtian's pre-war territory** is the states `FNG` owns when `JAP` and `GER` go to war. They are recorded in `global.fork_peace_FNG_prewar_states` from `on_war_relation_added`, with a weekly fallback; ownership does not change during a war. The record is cleared when the war ends.
-- **Trigger:** `JAP` and `GER` are at war, `JAP` has not capitulated, there is no waiting request or cooldown, and Germany's side (`GER` or a country `is_ally_with = GER`) has entered a recorded state whose owner is not at war with Japan. Only Germany's side counts (the user's choice, 2026-11-29, after review): a Russian or non-allied Chinese advance into Manchuria does not trigger the request. The engine has no trigger for who controls each province of a state, so "entered" means either:
+- **Fengtian's opening territory** is the 11 states that `history/states` assigns to `FNG` on 1 January 1936. They are Andong (328), Rehe (610), Qiqihar (714), Liaobei (715), Liaoning (716), Hejiang (717), Aigun (883), Songling (884), Songjiang (885), Jilin (886) and Barga (996). The trigger checks this fixed list. Later conquests such as Linyi and Weixian are outside the list.
+- **Trigger:** `JAP` and `GER` are at war, `JAP` has not capitulated, there is no waiting request or cooldown, and Germany's side (`GER` or a country `is_ally_with = GER`) has entered an opening state whose current owner is not at war with Japan. Only Germany's side counts (the user's choice, 2026-11-29, after review): a Russian or non-allied Chinese advance into Manchuria does not trigger the request. The engine has no trigger for who controls each province of a state, so "entered" means either:
   - a German-side country controls most of the state (`controller`); or
   - the state is not fully controlled by its owner, and every enemy of the owner is on Germany's side, so the missing provinces can only be German-held.
 
@@ -63,6 +63,8 @@ This replaces the two acceptance bullets above:
 - Event and news texts (`fork_peace.21`, `.22`, `.23`, `.25`, `.32`, `.33`, `.35`) and the two tooltips describe the new terms.
 
 **Order (2026-12-04, same day):** the user then required that the Entente can accept only after Germany has. Japan's request (`fork_peace.21`) now goes to Germany alone. When Germany accepts, Japan and its freed subjects make peace with every enemy except the Entente leader and its allies; Japan's notice of acceptance (`fork_peace.23`) then sends the Entente its offer (`fork_peace.32`) if Japan is still at war with it, so the event's FROM stays Japan. If the Entente accepts, Japan and the subjects it freed (flagged for 60 days) make peace with the Entente's side; the faction is already dissolved. If Germany refuses, the Entente is never asked. If the Entente refuses, it is not asked again: Japan's weekly request needs a war with Germany, which is over.
+
+**Trigger and cooldown revision (2026-12-09).** The old trigger recorded ownership when Germany and Japan went to war, which could include later Fengtian conquests. The fixed list removes the need for a war-start snapshot, so older saves use the new territorial filter as soon as they load. Japan's cooldown and both British cooldowns now set a flag to `value = 1` for 365 days. The weekly checks require a positive flag value to block a request.
 
 Limits of the revision: whether the remaining members' wars survive when Japan, the leader of its side, leaves them needs an in-game test; nothing in the effect makes anyone surrender, but they can still capitulate in the normal way.
 
@@ -113,6 +115,5 @@ All in `events/ENT events (Entente).txt`. HOI4 cannot override a single event fr
 - Whether pairwise `white_peace` between non-leading war participants removes them from the war as expected. KR itself does this in `faction_collapse_member_peace_effect`.
 - When `GER` and `JAP` lead the two sides of one war, their direct `white_peace` may end that whole war, against the design. Since the 2026-12-04 revision this would wrongly end the wars of the former Co-Prosperity Sphere members. Needs an in-game test.
 - `war_length_with` is checked from the Entente leader's scope (`ENT = { war_length_with = { tag = ENG … } }`), because the documentation does not say whether a tag alias works as its `tag` value.
-- If Fengtian does not exist when the war starts, nothing is recorded and Japan's request never fires.
 - The Halifax partition runs only through KR's hand-back events, which fire only for German allies holding British or French land after the Union of Britain or the Commune is gone. If the Entente retakes Britain or France itself, nothing is partitioned.
 - Since 2026-12-04 the Japan request to the Entente goes out only after Germany accepts, and only once.

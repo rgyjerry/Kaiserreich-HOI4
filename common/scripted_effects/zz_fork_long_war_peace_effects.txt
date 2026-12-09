@@ -3,16 +3,18 @@
 
 ### Weekly checks ###
 
+# Give timed flags an explicit positive value so the weekly checks respect the cooldown.
+
 # ENG scope, from on_weekly_ENG.
 fork_peace_ENG_weekly = {
 	if = {
 		limit = { fork_peace_ENG_can_ask_GER = yes }
-		set_country_flag = { flag = fork_peace_ENG_cooldown_GER days = 365 }
+		set_country_flag = { flag = fork_peace_ENG_cooldown_GER days = 365 value = 1 }
 		country_event = { id = fork_peace.1 }
 	}
 	if = {
 		limit = { fork_peace_ENG_can_ask_ENT = yes }
-		set_country_flag = { flag = fork_peace_ENG_cooldown_ENT days = 365 }
+		set_country_flag = { flag = fork_peace_ENG_cooldown_ENT days = 365 value = 1 }
 		country_event = { id = fork_peace.11 }
 	}
 }
@@ -20,40 +22,10 @@ fork_peace_ENG_weekly = {
 # JAP scope, from on_weekly_JAP.
 fork_peace_JAP_weekly = {
 	if = {
-		limit = { has_war_with = GER }
-		if = {
-			limit = { NOT = { has_global_flag = fork_peace_FNG_prewar_recorded } }
-			fork_peace_record_FNG_prewar_states = yes
-		}
-		if = {
-			limit = { fork_peace_JAP_can_ask_GER = yes }
-			set_country_flag = { flag = fork_peace_JAP_cooldown days = 365 }
-			country_event = { id = fork_peace.21 }
-		}
+		limit = { fork_peace_JAP_can_ask_GER = yes }
+		set_country_flag = { flag = fork_peace_JAP_cooldown days = 365 value = 1 }
+		country_event = { id = fork_peace.21 }
 	}
-	else_if = {
-		limit = { has_global_flag = fork_peace_FNG_prewar_recorded }
-		fork_peace_clear_FNG_prewar_states = yes
-	}
-}
-
-# Any scope. Records the states Fengtian owns now as its pre-war territory.
-fork_peace_record_FNG_prewar_states = {
-	clear_array = global.fork_peace_FNG_prewar_states
-	if = {
-		limit = { country_exists = FNG }
-		FNG = {
-			every_owned_state = {
-				add_to_array = { global.fork_peace_FNG_prewar_states = THIS }
-			}
-		}
-	}
-	set_global_flag = fork_peace_FNG_prewar_recorded
-}
-
-fork_peace_clear_FNG_prewar_states = {
-	clear_array = global.fork_peace_FNG_prewar_states
-	clr_global_flag = fork_peace_FNG_prewar_recorded
 }
 
 ### Union of Britain peace ###
