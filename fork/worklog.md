@@ -2,6 +2,13 @@
 
 One entry per session, newest first.
 
+## 2026-12-09 — Fengtian opening territory and peace cooldowns
+
+- Branch `fix-fengtian-peace-trigger` from `master`. Japan's offer checks the 11 states Fengtian owns on 1 January 1936. The mod no longer records or reads a later ownership snapshot.
+- The Japanese offer and the two British offers set a positive 365-day cooldown. Each weekly trigger checks the value of its own flag. Updated the tooltip, decision 0006 and the backlog.
+- Static checks verified the state list against opening ownership and passed for all three cooldowns. The name and script audits reported zero problems. The backlog records the remaining in-game checks.
+- Commit `1592e311` implements the change.
+
 ## 2026-12-05 — The Finnish king in Saint Petersburg
 
 - Read-only first: Finland's kings (Fredrik Kaarle I, then Väinö I from about May 1940), KR's `FIN_monarchy` cosmetic as the marker of the kingdom, and what happens to the kings when it falls.
