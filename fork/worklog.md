@@ -2,6 +2,15 @@
 
 One entry per session, newest first.
 
+## 2026-12-10 — Kaiserreich 1.7.2a for game version 1.20.2
+
+- Read-only first: the game updated to 1.20.2.0 and upstream released 1.7.2a (one commit, `820044d7`). It sets `supported_version = "1.20.2.*"` and renames five doctrine and technology bonuses from `max_strength` to the new `max_strength_factor`. None of its 12 files is changed by the fork, so the merge had no conflicts. The new sprite `GFX_idea_ROM_figurehead_king_nicholas` has no texture in upstream and is not used yet.
+- Branch `kr-1.7.2a` from `master`, merged `upstream/master` (`3e4ba73f`), and fast-forwarded `master` to it. Merged `master` into `fix-fengtian-peace-trigger`.
+- Set `supported_version="1.20.2.*"` in the launcher file `../Kaiserreich-HOI4.mod`, outside the repository, so the launcher no longer reports a version mismatch.
+- Checked the 2026-12-09 branch against the current files. The 11 states in the Fengtian list are exactly the states that `history/states` gives to `FNG`, and the `any_state_of` and flag `value` syntax matches the game documentation and existing KR scripts.
+- `audit_country_names.py`: 0 override problems. `check_fork_cosmetics.py`: 441 cosmetic tags, 0 problems.
+- Not pushed and not tested in game.
+
 ## 2026-12-09 — Fengtian opening territory and peace cooldowns
 
 - Branch `fix-fengtian-peace-trigger` from `master`. Japan's offer checks the 11 states Fengtian owns on 1 January 1936. The mod no longer records or reads a later ownership snapshot.
