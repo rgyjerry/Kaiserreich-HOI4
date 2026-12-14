@@ -45,3 +45,28 @@ fork_china_front_push = {
 	date < 1945.1.1
 	has_war_with = GXC
 }
+
+# Decision 0024. The United Front keeps reinforcing the contested axis
+# even after the Japanese offensive is suspended.
+fork_china_front_defender = {
+	has_global_flag = fork_china_front_active
+	date < 1945.1.1
+	OR = {
+		tag = GXC
+		AND = {
+			OR = { tag = CHI tag = YUN }
+			is_in_faction_with = GXC
+		}
+	}
+	OR = { has_war_with = JAP has_war_with = FNG }
+}
+
+fork_china_front_regional_demand = {
+	OR = {
+		fork_china_front_defender = yes
+		AND = {
+			OR = { tag = JAP tag = FNG }
+			fork_china_front_push = yes
+		}
+	}
+}

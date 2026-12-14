@@ -1,10 +1,25 @@
-# Decision 0023. Adjust demand and target selection on the existing front.
+# Decisions 0023 and 0024. Share regional front demand across both sides.
+# Offensive targets and the halt order belong only to Japan and Fengtian.
 fork_china_front_avoid_northwest = {
-	allowed = { OR = { original_tag = JAP original_tag = FNG } }
+	allowed = {
+		OR = {
+			original_tag = JAP
+			original_tag = FNG
+			original_tag = GXC
+			original_tag = CHI
+			original_tag = YUN
+		}
+	}
 	enable = {
 		has_global_flag = fork_china_front_active
 		date < 1945.1.1
-		has_war_with = GXC
+		OR = {
+			AND = {
+				OR = { tag = JAP tag = FNG }
+				has_war_with = GXC
+			}
+			fork_china_front_defender = yes
+		}
 	}
 	abort_when_not_enabled = yes
 	ai_strategy = {
@@ -33,9 +48,17 @@ fork_china_front_avoid_northwest = {
 }
 
 fork_china_front_north = {
-	allowed = { OR = { original_tag = JAP original_tag = FNG } }
+	allowed = {
+		OR = {
+			original_tag = JAP
+			original_tag = FNG
+			original_tag = GXC
+			original_tag = CHI
+			original_tag = YUN
+		}
+	}
 	enable = {
-		fork_china_front_push = yes
+		fork_china_front_regional_demand = yes
 		fork_china_north_secured = no
 	}
 	abort_when_not_enabled = yes
@@ -45,23 +68,40 @@ fork_china_front_north = {
 		value = 150
 	}
 	ai_strategy = {
-		type = force_concentration_target_weight
-		state = 608 # Beijing
-		state = 609 # Tianjin
-		state = 614 # Tangshan
-		value = 150
-	}
-	ai_strategy = {
 		type = front_unit_request
 		strategic_region = 211 # Loess Plateau
 		value = 30
 	}
 }
 
-fork_china_front_yangtze = {
+fork_china_front_north_objectives = {
 	allowed = { OR = { original_tag = JAP original_tag = FNG } }
 	enable = {
 		fork_china_front_push = yes
+		fork_china_north_secured = no
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = force_concentration_target_weight
+		state = 608 # Beijing
+		state = 609 # Tianjin
+		state = 614 # Tangshan
+		value = 150
+	}
+}
+
+fork_china_front_yangtze = {
+	allowed = {
+		OR = {
+			original_tag = JAP
+			original_tag = FNG
+			original_tag = GXC
+			original_tag = CHI
+			original_tag = YUN
+		}
+	}
+	enable = {
+		fork_china_front_regional_demand = yes
 		fork_china_north_secured = yes
 		fork_china_yangtze_secured = no
 	}
@@ -78,6 +118,17 @@ fork_china_front_yangtze = {
 		strategic_region = 213 # Middle Yangtze
 		value = 80
 	}
+}
+
+fork_china_front_yangtze_objectives = {
+	allowed = { OR = { original_tag = JAP original_tag = FNG } }
+	enable = {
+		fork_china_front_push = yes
+		fork_china_north_secured = yes
+		fork_china_yangtze_secured = no
+	}
+	abort_when_not_enabled = yes
+	# Keep the route across Shandong and Henan attractive until the river is reached.
 	ai_strategy = {
 		type = force_concentration_target_weight
 		state = 597 # Jinan
@@ -91,9 +142,17 @@ fork_china_front_yangtze = {
 }
 
 fork_china_front_south = {
-	allowed = { OR = { original_tag = JAP original_tag = FNG } }
+	allowed = {
+		OR = {
+			original_tag = JAP
+			original_tag = FNG
+			original_tag = GXC
+			original_tag = CHI
+			original_tag = YUN
+		}
+	}
 	enable = {
-		fork_china_front_push = yes
+		fork_china_front_regional_demand = yes
 		fork_china_north_secured = yes
 		fork_china_yangtze_secured = yes
 	}
@@ -110,6 +169,16 @@ fork_china_front_south = {
 		strategic_region = 216 # Lingnan
 		value = 40
 	}
+}
+
+fork_china_front_south_objectives = {
+	allowed = { OR = { original_tag = JAP original_tag = FNG } }
+	enable = {
+		fork_china_front_push = yes
+		fork_china_north_secured = yes
+		fork_china_yangtze_secured = yes
+	}
+	abort_when_not_enabled = yes
 	ai_strategy = {
 		type = force_concentration_target_weight
 		state = 602 # Changsha
@@ -165,5 +234,21 @@ fork_china_front_respect_neutrality = {
 		type = declare_war
 		id = SIK
 		value = -10000
+	}
+}
+
+fork_china_front_defensive_orders = {
+	allowed = { OR = { original_tag = GXC original_tag = CHI original_tag = YUN } }
+	enable = { fork_china_front_defender = yes }
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = front_control
+		tag = JAP
+		tag = FNG
+		priority = 120
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = yes
 	}
 }

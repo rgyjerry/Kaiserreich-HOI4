@@ -16,6 +16,23 @@ fork_china_front_settlement = {
 			add_to_temp_array = { fork_china_rear = THIS }
 		}
 	}
+	# Stage returning United Front units behind the North China front.
+	# Check control at execution time, including each province in the state.
+	every_state = {
+		limit = {
+			OR = {
+				state = 1072 # Taiyuan
+				state = 1061 # Shimen
+				state = 1059 # Kaifeng
+				state = 607 # Luoyang
+			}
+			OR = {
+				is_fully_controlled_by = GXC
+				AND = { is_fully_controlled_by = CHI CHI = { is_in_faction_with = GXC } }
+			}
+		}
+		add_to_temp_array = { fork_china_defence_rear = THIS }
+	}
 	every_state = {
 		limit = {
 			OR = {
@@ -33,9 +50,15 @@ fork_china_front_settlement = {
 		else = {
 			teleport_armies = { limit = { OR = { tag = JAP tag = FNG } } }
 		}
-		# The engine defaults to each army's capital.
-		teleport_armies = {
-			limit = { OR = { tag = GXC tag = YUN tag = CHI } }
+		if = {
+			limit = { has_variable = fork_china_defence_rear^num }
+			teleport_armies = {
+				limit = { OR = { tag = GXC tag = YUN tag = CHI } }
+				to_state_array = fork_china_defence_rear
+			}
+		}
+		else = {
+			teleport_armies = { limit = { OR = { tag = GXC tag = YUN tag = CHI } } }
 		}
 	}
 	# Recall Xinjiang's units from the other side of the border.
