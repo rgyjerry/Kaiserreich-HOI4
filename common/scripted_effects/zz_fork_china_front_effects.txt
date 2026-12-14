@@ -1,0 +1,98 @@
+# Decision 0023. The opt-in marker lives in a separate save.
+# Country scope. Do this before changing any controllers or military access.
+fork_china_front_settlement = {
+	# Rear areas only. Avoid dropping armies on a contested province.
+	FNG = {
+		every_owned_state = {
+			limit = {
+				is_fully_controlled_by = FNG
+				OR = {
+					state = 716 # Liaoning
+					state = 715 # Liaobei
+					state = 328 # Andong
+					state = 886 # Jilin
+				}
+			}
+			add_to_temp_array = { fork_china_rear = THIS }
+		}
+	}
+	every_state = {
+		limit = {
+			OR = {
+				fork_china_outer_mongolia = yes
+				fork_china_xinjiang = yes
+			}
+		}
+		if = {
+			limit = { has_variable = fork_china_rear^num }
+			teleport_armies = {
+				limit = { OR = { tag = JAP tag = FNG } }
+				to_state_array = fork_china_rear
+			}
+		}
+		else = {
+			teleport_armies = { limit = { OR = { tag = JAP tag = FNG } } }
+		}
+		# The engine defaults to each army's capital.
+		teleport_armies = {
+			limit = { OR = { tag = GXC tag = YUN tag = CHI } }
+		}
+	}
+	# Recall Xinjiang's units from the other side of the border.
+	every_state = {
+		limit = {
+			fork_china_xinjiang = no
+			SIK = { divisions_in_state = { state = PREV size > 0 } }
+		}
+		teleport_armies = { limit = { tag = SIK } to_state = 619 }
+	}
+
+	# Clear CUF membership markers before peace callbacks evaluate them.
+	SIK = {
+		clr_country_flag = was_in_united_front
+		clr_country_flag = china_united_front_can_join_factions
+		if = { limit = { is_in_faction = yes } leave_faction = yes }
+		fork_china_front_neutral = yes
+		if = { limit = { has_war_with = SIA } white_peace = SIA }
+		if = { limit = { has_war_with = FNG } white_peace = FNG }
+		if = { limit = { has_war_with = JAP } white_peace = JAP }
+		every_owned_state = {
+			limit = {
+				fork_china_xinjiang = yes
+				NOT = { is_fully_controlled_by = SIK }
+			}
+			set_state_province_controller = {
+				controller = SIK
+				limit = { OR = { tag = FNG tag = JAP tag = SIA } }
+			}
+		}
+	}
+	# Explicit states exclude MON's cores in Inner Mongolia.
+	330 = { transfer_state_to = MON }
+	FNG = {
+		every_owned_state = {
+			limit = { fork_china_outer_mongolia = yes }
+			transfer_state_to = MON
+		}
+	}
+	MON = {
+		if = { limit = { is_in_faction = yes } leave_faction = yes }
+		set_capital = { state = 330 remember_old_capital = no }
+		fork_china_front_neutral = yes
+	}
+	set_global_flag = fork_china_front_active
+	clr_global_flag = fork_china_front_pending
+	log = "[GetLogRoot]: fork_china_front settlement applied"
+}
+
+fork_china_front_neutral = {
+	set_rule = { can_join_factions = no }
+	set_rule = { can_create_factions = no }
+	set_rule = { can_not_declare_war = yes }
+}
+
+fork_china_front_end_neutrality = {
+	clear_rule = { can_join_factions = yes }
+	clear_rule = { can_create_factions = yes }
+	clear_rule = { can_not_declare_war = yes }
+}

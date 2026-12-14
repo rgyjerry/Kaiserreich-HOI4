@@ -1,0 +1,47 @@
+# Decision 0023. State scope.
+fork_china_outer_mongolia = {
+	OR = {
+		state = 330
+		state = 1084
+		state = 1114
+		state = 1115
+		state = 1116
+	}
+}
+fork_china_xinjiang = {
+	OR = {
+		state = 287
+		state = 617
+		state = 618
+		state = 619
+		state = 1083
+		state = 1085
+	}
+}
+fork_china_sphere_control = {
+	OR = { is_controlled_by = FNG is_controlled_by = JAP }
+}
+
+# Country scope. Re-evaluate the axis if the front moves back north.
+fork_china_north_secured = {
+	608 = { fork_china_sphere_control = yes } # Beijing
+	609 = { fork_china_sphere_control = yes } # Tianjin
+}
+fork_china_yangtze_secured = {
+	1048 = { fork_china_sphere_control = yes } # Wuhan
+	OR = {
+		613 = { fork_china_sphere_control = yes } # Nanjing
+		# An outside power can hold Nanjing. Use two inland hubs instead.
+		AND = {
+			613 = { controller = { NOT = { OR = { tag = GXC is_in_faction_with = GXC } } } }
+			1047 = { fork_china_sphere_control = yes } # Xuzhou
+			1050 = { fork_china_sphere_control = yes } # Bengbu
+		}
+	}
+}
+fork_china_front_push = {
+	has_global_flag = fork_china_front_active
+	NOT = { has_global_flag = fork_china_front_hold }
+	date < 1945.1.1
+	has_war_with = GXC
+}

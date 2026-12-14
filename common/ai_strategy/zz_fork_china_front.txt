@@ -1,0 +1,169 @@
+# Decision 0023. Adjust demand and target selection on the existing front.
+fork_china_front_avoid_northwest = {
+	allowed = { OR = { original_tag = JAP original_tag = FNG } }
+	enable = {
+		has_global_flag = fork_china_front_active
+		date < 1945.1.1
+		has_war_with = GXC
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = front_unit_request
+		strategic_region = 152 # Outer Mongolia
+		strategic_region = 265 # Dzungaria
+		strategic_region = 221 # Tarim Basin
+		value = -95
+	}
+	ai_strategy = {
+		type = front_unit_request
+		strategic_region = 222 # Inner Mongolia
+		value = -65
+	}
+	ai_strategy = {
+		type = front_unit_request
+		strategic_region = 220 # Xibei
+		value = -60
+	}
+	ai_strategy = {
+		type = force_concentration_target_weight
+		strategic_region = 222
+		strategic_region = 220
+		value = -75
+	}
+}
+
+fork_china_front_north = {
+	allowed = { OR = { original_tag = JAP original_tag = FNG } }
+	enable = {
+		fork_china_front_push = yes
+		fork_china_north_secured = no
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = front_unit_request
+		strategic_region = 209 # North China Plain
+		value = 150
+	}
+	ai_strategy = {
+		type = force_concentration_target_weight
+		state = 608 # Beijing
+		state = 609 # Tianjin
+		state = 614 # Tangshan
+		value = 150
+	}
+	ai_strategy = {
+		type = front_unit_request
+		strategic_region = 211 # Loess Plateau
+		value = 30
+	}
+}
+
+fork_china_front_yangtze = {
+	allowed = { OR = { original_tag = JAP original_tag = FNG } }
+	enable = {
+		fork_china_front_push = yes
+		fork_china_north_secured = yes
+		fork_china_yangtze_secured = no
+	}
+	abort_when_not_enabled = yes
+	# Keep the route across Shandong and Henan attractive until the river is reached.
+	ai_strategy = {
+		type = front_unit_request
+		strategic_region = 209
+		strategic_region = 212 # Lower Yangtze
+		value = 100
+	}
+	ai_strategy = {
+		type = front_unit_request
+		strategic_region = 213 # Middle Yangtze
+		value = 80
+	}
+	ai_strategy = {
+		type = force_concentration_target_weight
+		state = 597 # Jinan
+		state = 1059 # Kaifeng
+		state = 1047 # Xuzhou
+		state = 1050 # Bengbu
+		state = 613 # Nanjing
+		state = 1048 # Wuhan
+		value = 100
+	}
+}
+
+fork_china_front_south = {
+	allowed = { OR = { original_tag = JAP original_tag = FNG } }
+	enable = {
+		fork_china_front_push = yes
+		fork_china_north_secured = yes
+		fork_china_yangtze_secured = yes
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = front_unit_request
+		strategic_region = 214 # Upper Yangtze
+		value = 20
+	}
+	ai_strategy = {
+		type = front_unit_request
+		strategic_region = 213
+		strategic_region = 217 # Southeast
+		strategic_region = 216 # Lingnan
+		value = 40
+	}
+	ai_strategy = {
+		type = force_concentration_target_weight
+		state = 602 # Changsha
+		state = 1044 # Nanchang
+		state = 600 # Ganzhou
+		state = 800 # Shaoguan
+		value = 60
+	}
+}
+
+fork_china_front_hold_line = {
+	allowed = { OR = { original_tag = JAP original_tag = FNG } }
+	enable = {
+		has_global_flag = fork_china_front_active
+		has_global_flag = fork_china_front_hold
+		date < 1945.1.1
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = front_control
+		tag = GXC
+		tag = YUN
+		tag = CHI
+		priority = 300
+		ordertype = front
+		execution_type = careful
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = front_control
+		tag = GXC
+		tag = YUN
+		tag = CHI
+		priority = 300
+		ordertype = invasion
+		execute_order = no
+	}
+}
+
+fork_china_front_respect_neutrality = {
+	enable = {
+		has_global_flag = fork_china_front_active
+		date < 1945.1.1
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = declare_war
+		id = MON
+		value = -10000
+	}
+	ai_strategy = {
+		type = declare_war
+		id = SIK
+		value = -10000
+	}
+}

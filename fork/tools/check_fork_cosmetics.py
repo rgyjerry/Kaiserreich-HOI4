@@ -41,7 +41,10 @@ BUILTIN = {"drop_cosmetic_tag",
            # decision 0020
            "always", "has_war",
            # decision 0021
-           "elections_allowed"}
+           "elections_allowed",
+           # decision 0023: diplomatic rules, capital and front control fields
+           "can_create_factions", "can_join_factions", "can_not_declare_war",
+           "remember_old_capital", "execute_order", "manual_attack"}
 # Scope keywords that may stand where a tag is expected (`tag = FROM`).
 SCOPE_KEYWORDS = {"ROOT", "FROM", "PREV", "THIS", "OWNER", "CONTROLLER"}
 COMMENT = re.compile(r"#.*")

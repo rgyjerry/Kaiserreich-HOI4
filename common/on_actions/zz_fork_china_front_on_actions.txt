@@ -1,0 +1,44 @@
+# Decision 0023. No startup effect or game rule for other campaigns.
+on_actions = {
+	on_daily_GER = {
+		effect = {
+			if = {
+				limit = {
+					has_global_flag = fork_china_front_pending
+					NOT = { has_global_flag = fork_china_front_active }
+					date < 1945.1.1
+					NOT = { country_exists = MON }
+					FNG = { owns_state = 330 is_in_faction_with = JAP }
+					SIK = { owns_state = 619 is_faction_leader = no }
+				}
+				fork_china_front_settlement = yes
+			}
+			if = {
+				limit = { has_global_flag = fork_china_front_active }
+				if = {
+					limit = { date > 1944.12.31 }
+					MON = { fork_china_front_end_neutrality = yes }
+					SIK = { fork_china_front_end_neutrality = yes }
+					clr_global_flag = fork_china_front_active
+					clr_global_flag = fork_china_front_hold
+					log = "[GetLogRoot]: fork_china_front restrictions expired"
+				}
+				else_if = {
+					limit = {
+						NOT = { has_global_flag = fork_china_front_hold }
+						OR = {
+							800 = { fork_china_sphere_control = yes } # Shaoguan
+							593 = { fork_china_sphere_control = yes } # Qingyuan
+							1012 = { fork_china_sphere_control = yes } # Huiyang
+							801 = { fork_china_sphere_control = yes } # Shantou
+							592 = { fork_china_sphere_control = yes } # Guangzhou
+							GXC = { surrender_progress > 0.55 }
+						}
+					}
+					set_global_flag = fork_china_front_hold
+					log = "[GetLogRoot]: fork_china_front defensive phase"
+				}
+			}
+		}
+	}
+}
