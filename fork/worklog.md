@@ -2,6 +2,11 @@
 
 One entry per session, newest first.
 
+## 2026-12-14 — Optional China front settlement
+
+- Branch `china-front-balance`, commit `ba382371` (decision 0023). Added an opt-in settlement for Mongolia and Xinjiang, army withdrawals and time-limited Japanese and Fengtian AI priorities.
+- Checked the marker gate, state lists, offensive phases, third-party control of Nanjing, hold conditions and expiry with simulated trigger inputs. The fork script audit reported zero problems. In-game validation remains pending.
+
 ## 2026-12-10 — Kaiserreich 1.7.2a for game version 1.20.2
 
 - Read-only first: the game updated to 1.20.2.0 and upstream released 1.7.2a (one commit, `820044d7`). It sets `supported_version = "1.20.2.*"` and renames five doctrine and technology bonuses from `max_strength` to the new `max_strength_factor`. None of its 12 files is changed by the fork, so the merge had no conflicts. The new sprite `GFX_idea_ROM_figurehead_king_nicholas` has no texture in upstream and is not used yet.
