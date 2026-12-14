@@ -2,6 +2,11 @@
 
 One entry per session, newest first.
 
+## 2026-12-14 — United Front defence
+
+- Branch `china-front-defence` from `china-front-balance`, commit `2817d066` (decision 0024). Shared regional requests, separate offensive objectives and defensive orders, and friendly rear areas for returning Chinese troops.
+- The fork audit reported zero problems. Simulated triggers covered inactive saves, northern and Yangtze control changes, fallback to the north, the defensive halt and expiry. In-game behaviour remains unverified.
+
 ## 2026-12-14 — Optional China front settlement
 
 - Branch `china-front-balance`, commit `ba382371` (decision 0023). Added an opt-in settlement for Mongolia and Xinjiang, army withdrawals and time-limited Japanese and Fengtian AI priorities.
