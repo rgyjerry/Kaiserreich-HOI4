@@ -1,0 +1,22 @@
+# Decision 0025. Reconcile a completed turkey_events.76 after war began.
+on_actions = {
+	on_daily_SYR = {
+		effect = {
+			if = {
+				limit = { has_global_flag = fork_syria_accept_status_quo_pending }
+				if = {
+					limit = { has_war_with = TUR }
+					white_peace = TUR
+				}
+				# Only consume the marker and apply option b once peace is effective.
+				if = {
+					limit = { NOT = { has_war_with = TUR } }
+					clr_global_flag = fork_syria_accept_status_quo_pending
+					remove_wargoal = { target = TUR type = take_core_state }
+					add_war_support = -0.1
+					log = "[GetLogRoot]: fork_syria_accept_status_quo applied"
+				}
+			}
+		}
+	}
+}
