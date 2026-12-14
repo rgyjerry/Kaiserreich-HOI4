@@ -2,6 +2,11 @@
 
 One entry per session, newest first.
 
+## 2026-12-14 — Syrian status quo
+
+- Branch `syria-accept-status-quo` from `china-front-defence`, commit `e22714aa` (decision 0025). Opt-in bilateral peace and the war support effect of the acceptance option.
+- Fork script audit passed. Simulated immediate and delayed peace completion, repeat ticks and an unmarked control. In-game verification remains pending.
+
 ## 2026-12-14 — United Front defence
 
 - Branch `china-front-defence` from `china-front-balance`, commit `2817d066` (decision 0024). Shared regional requests, separate offensive objectives and defensive orders, and friendly rear areas for returning Chinese troops.
