@@ -1,0 +1,56 @@
+# Decision 0026. State scope. Exclude Hainan and Outer Mongolia.
+fork_mainland_first_state = {
+	OR = {
+		is_core_china = yes
+		region = 221 # Tarim Basin
+		region = 265 # Dzungaria
+		state = 322 # Lhasa
+		state = 693 # Chamdo
+		state = 748 # Tsonyi
+		state = 1086 # Gartok
+	}
+	NOT = { state = 591 }
+}
+
+# Country scope, evaluated on an opponent of the AI country.
+fork_mainland_first_japanese_side = {
+	OR = {
+		tag = JAP
+		is_in_faction_with = JAP
+		is_ally_with = JAP
+	}
+}
+
+# Country scope. Check the controller, then troops on allied or contested land.
+# num_divisions_in_states takes a literal list. Keep it aligned with the state trigger.
+fork_mainland_first_active = {
+	is_ai = yes
+	has_war_with = JAP
+	any_enemy_country = {
+		fork_mainland_first_japanese_side = yes
+		OR = {
+			any_controlled_state = { fork_mainland_first_state = yes }
+			num_divisions_in_states = {
+				count > 0
+				states = {
+					322 693 748 1086 # Tibet
+					597 608 609 611 614 744 1060 1061 1062 1063 1064 1065 1068 # North China
+					717 885 886 # Jilin
+					615 622 1072 # Loess Plateau
+					596 598 606 607 613 743 1014 1047 1050 1058 1059 1075 # Lower Yangtze
+					602 620 799 1013 1048 1049 # Middle Yangtze
+					601 605 650 661 788 1015 # Upper Yangtze
+					325 603 816 1051 1052 # Yungui
+					326 592 593 594 599 728 729 800 801 1012 1054 1055 1056 # Lingnan
+					595 600 746 747 802 803 1044 1046 1066 1067 1069 # Southeast
+					328 610 715 716 745 # Fengtian and Dalian
+					714 883 884 996 # Heilongjiang
+					283 353 604 774 1045 1120 # Northwest
+					287 619 897 1085 # Tarim Basin
+					348 612 616 621 # Inner Mongolia
+					617 618 1083 # Dzungaria
+				}
+			}
+		}
+	}
+}

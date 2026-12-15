@@ -1,0 +1,117 @@
+# Decision 0026. All AI belligerents, including countries entering mid-war.
+fork_mainland_first = {
+	enable = { fork_mainland_first_active = yes }
+	abort_when_not_enabled = yes
+
+	# Suppress planning as well as execution. Pausing execution alone ties up divisions.
+	ai_strategy = {
+		type = invasion_unit_request
+		state_trigger = {
+			fork_mainland_first_state = no
+			controller = { fork_mainland_first_japanese_side = yes }
+		}
+		value = -9999
+	}
+	ai_strategy = {
+		type = front_control
+		ordertype = invasion
+		strategic_region = 154 # Eastern Japan
+		strategic_region = 273 # Western Japan
+		priority = 1000
+		execute_order = no
+	}
+	# Avoid shifting the operation to another offshore target. Keep defending
+	# existing positions and leave mixed mainland fronts free to advance.
+	ai_strategy = {
+		type = front_control
+		ordertype = invasion
+		state_trigger = {
+			fork_mainland_first_state = no
+			controller = { fork_mainland_first_japanese_side = yes }
+		}
+		priority = 990
+		execute_order = no
+	}
+	ai_strategy = {
+		type = front_control
+		ordertype = front
+		state_trigger = {
+			fork_mainland_first_state = no
+			controller = { fork_mainland_first_japanese_side = yes }
+		}
+		ratio = 0.99
+		priority = 990
+		execute_order = no
+		manual_attack = no
+	}
+	ai_strategy = {
+		type = area_priority
+		id = china
+		value = 350
+	}
+	ai_strategy = {
+		type = front_unit_request
+		state_trigger = { fork_mainland_first_state = yes }
+		value = 250
+	}
+	ai_strategy = {
+		type = force_concentration_target_weight
+		state_trigger = {
+			fork_mainland_first_state = yes
+			controller = { fork_mainland_first_japanese_side = yes }
+		}
+		value = 150
+	}
+}
+
+# Counter GEA_take_the_fight_to_japan while another hostile mainland coast
+# is available. If Japan alone holds the coast, preserve access to its Chinese
+# ports and let the destination filters above exclude the home islands.
+fork_mainland_first_limit_japan = {
+	enable = {
+		fork_mainland_first_active = yes
+		OR = {
+			JAP = {
+				NOT = {
+					any_controlled_state = {
+						fork_mainland_first_state = yes
+						is_coastal = yes
+					}
+				}
+			}
+			any_enemy_country = {
+				NOT = { tag = JAP }
+				fork_mainland_first_japanese_side = yes
+				any_controlled_state = {
+					fork_mainland_first_state = yes
+					is_coastal = yes
+				}
+			}
+		}
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = invade
+		id = JAP
+		value = -10000
+	}
+}
+
+# Let allies deploy on German East Asia's mainland front when it exists.
+fork_mainland_first_support_gea = {
+	enable = {
+		fork_mainland_first_active = yes
+		NOT = { tag = GEA }
+		is_in_faction_with = GEA
+		GEA = {
+			has_war_with = JAP
+			any_controlled_state = { fork_mainland_first_state = yes }
+		}
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = force_defend_ally_borders
+		id = GEA
+		value = 100
+	}
+}
