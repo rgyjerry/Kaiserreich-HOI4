@@ -37,11 +37,7 @@ The opponent decides. AI: always accepts. On acceptance:
 Checked every week for `JAP`.
 
 - **Fengtian's opening territory** is the 11 states that `history/states` assigns to `FNG` on 1 January 1936. They are Andong (328), Rehe (610), Qiqihar (714), Liaobei (715), Liaoning (716), Hejiang (717), Aigun (883), Songling (884), Songjiang (885), Jilin (886) and Barga (996). The trigger checks this fixed list. Later conquests such as Linyi and Weixian are outside the list.
-- **Trigger:** `JAP` and `GER` are at war, `JAP` has not capitulated, there is no waiting request or cooldown, and Germany's side (`GER` or a country `is_ally_with = GER`) has entered an opening state whose current owner is not at war with Japan. Only Germany's side counts (the user's choice, 2026-11-29, after review): a Russian or non-allied Chinese advance into Manchuria does not trigger the request. The engine has no trigger for who controls each province of a state, so "entered" means either:
-  - a German-side country controls most of the state (`controller`); or
-  - the state is not fully controlled by its owner, and every enemy of the owner is on Germany's side, so the missing provinces can only be German-held.
-
-  When the owner also fights someone else, a German-side foothold smaller than half the state is therefore not seen.
+- **Trigger** (revised in [decision 0029](0029-fengtian-footholds.md)). Japan and Germany are at war, Japan has not capitulated and the cooldown has expired. In an opening state whose owner is not at war with Japan, Germany or an ally must either control the state or hold at least one province in a contested state whose owner is fighting Germany. Other opponents of the owner can fight independently.
 - `JAP` gets an event (AI always sends; a player can decline; 365-day cooldown). It goes to `GER`, and to `ENT` if Japan is at war with the Entente leader.
 - **Germany accepts** (AI always):
   - every country on Japan's side (`JAP` and everyone `is_ally_with = JAP`) makes a white peace with every country on Germany's side (`GER` and everyone `is_ally_with = GER`) except Chinese governments (`is_chinese_tag`; Mongolia, Tibet and the other non-Chinese tags of `is_tag_in_china_area` do make peace). KR's faction-wide `white_peace_with_ROOT` is not used here, because its clean-up step would also end the war with Germany's Chinese allies.

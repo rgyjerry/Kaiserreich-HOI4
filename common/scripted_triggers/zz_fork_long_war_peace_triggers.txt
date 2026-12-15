@@ -78,10 +78,253 @@ fork_peace_is_german_side = {
 	}
 }
 
-# Any scope. Germany's side has entered a state owned by Fengtian on 1 January 1936.
-# The engine cannot tell who controls each province of a state, so this is true when either
-# - Germany's side controls most of the state, or
-# - the state is not fully held by its owner and every enemy of the owner is on Germany's side.
+# Decision 0029. Country scope inside any_country. PREV is the contested state.
+# Match the province to that same state so another front cannot satisfy this check.
+fork_peace_holds_fengtian_province = {
+	OR = {
+		AND = {
+			PREV = { state = 328 } # Andong
+			OR = {
+				controls_province = 800
+				controls_province = 861
+				controls_province = 927
+				controls_province = 945
+				controls_province = 3888
+				controls_province = 3949
+				controls_province = 3970
+				controls_province = 6804
+				controls_province = 6860
+				controls_province = 6868
+				controls_province = 6905
+				controls_province = 6910
+				controls_province = 6981
+				controls_province = 9759
+				controls_province = 9803
+				controls_province = 9841
+				controls_province = 9848
+				controls_province = 11781
+			}
+		}
+		AND = {
+			PREV = { state = 610 } # Rehe
+			OR = {
+				controls_province = 814
+				controls_province = 881
+				controls_province = 934
+				controls_province = 972
+				controls_province = 1508
+				controls_province = 3814
+				controls_province = 3828
+				controls_province = 3881
+				controls_province = 3934
+				controls_province = 3955
+				controls_province = 3978
+				controls_province = 4514
+				controls_province = 6852
+				controls_province = 6898
+				controls_province = 6937
+				controls_province = 6969
+				controls_province = 6988
+				controls_province = 7575
+				controls_province = 7633
+				controls_province = 9768
+				controls_province = 9873
+				controls_province = 10331
+				controls_province = 10426
+				controls_province = 10429
+				controls_province = 10499
+				controls_province = 11801
+				controls_province = 11855
+				controls_province = 12469
+				controls_province = 12478
+			}
+		}
+		AND = {
+			PREV = { state = 714 } # Qiqihar
+			OR = {
+				controls_province = 1588
+				controls_province = 1645
+				controls_province = 4506
+				controls_province = 4592
+				controls_province = 4649
+				controls_province = 7526
+				controls_province = 7582
+				controls_province = 12485
+			}
+		}
+		AND = {
+			PREV = { state = 715 } # Liaobei
+			OR = {
+				controls_province = 846
+				controls_province = 887
+				controls_province = 916
+				controls_province = 930
+				controls_province = 1499
+				controls_province = 1558
+				controls_province = 1627
+				controls_province = 1638
+				controls_province = 3849
+				controls_province = 3877
+				controls_province = 4561
+				controls_province = 4633
+				controls_province = 4642
+				controls_province = 6893
+				controls_province = 7812
+				controls_province = 9831
+				controls_province = 9927
+				controls_province = 11808
+				controls_province = 11836
+				controls_province = 11903
+				controls_province = 12337
+			}
+		}
+		AND = {
+			PREV = { state = 716 } # Liaoning
+			OR = {
+				controls_province = 836
+				controls_province = 892
+				controls_province = 964
+				controls_province = 987
+				controls_province = 3783
+				controls_province = 3839
+				controls_province = 3895
+				controls_province = 6851
+				controls_province = 6918
+				controls_province = 6951
+				controls_province = 7790
+				controls_province = 9781
+				controls_province = 9788
+				controls_province = 9835
+				controls_province = 9854
+				controls_province = 9885
+				controls_province = 11764
+				controls_province = 11771
+				controls_province = 11815
+				controls_province = 11886
+			}
+		}
+		AND = {
+			PREV = { state = 717 } # Hejiang
+			OR = {
+				controls_province = 1545
+				controls_province = 1571
+				controls_province = 1732
+				controls_province = 3815
+				controls_province = 4551
+				controls_province = 6863
+				controls_province = 7569
+				controls_province = 9623
+				controls_province = 9798
+				controls_province = 10215
+				controls_province = 10368
+				controls_province = 10379
+				controls_province = 10463
+				controls_province = 10519
+				controls_province = 10521
+				controls_province = 12342
+				controls_province = 12443
+				controls_province = 12500
+			}
+		}
+		AND = {
+			PREV = { state = 883 } # Aigun
+			OR = {
+				controls_province = 1693
+				controls_province = 7613
+				controls_province = 7767
+				controls_province = 7832
+				controls_province = 7848
+				controls_province = 7897
+				controls_province = 10675
+				controls_province = 10698
+				controls_province = 12548
+				controls_province = 12618
+			}
+		}
+		AND = {
+			PREV = { state = 884 } # Songling
+			OR = {
+				controls_province = 1502
+				controls_province = 1776
+				controls_province = 1847
+				controls_province = 4809
+				controls_province = 4876
+				controls_province = 7697
+				controls_province = 7873
+				controls_province = 7894
+				controls_province = 10541
+				controls_province = 10567
+				controls_province = 12537
+				controls_province = 13150
+			}
+		}
+		AND = {
+			PREV = { state = 885 } # Songjiang
+			OR = {
+				controls_province = 783
+				controls_province = 944
+				controls_province = 973
+				controls_province = 3791
+				controls_province = 3929
+				controls_province = 3944
+				controls_province = 6806
+				controls_province = 6811
+				controls_province = 6964
+				controls_province = 7670
+				controls_province = 9766
+				controls_province = 9897
+				controls_province = 10376
+				controls_province = 10433
+				controls_province = 10503
+				controls_province = 11823
+				controls_province = 11893
+				controls_province = 11906
+				controls_province = 12355
+				controls_province = 12412
+				controls_province = 12482
+			}
+		}
+		AND = {
+			PREV = { state = 886 } # Jilin
+			OR = {
+				controls_province = 946
+				controls_province = 1567
+				controls_province = 3913
+				controls_province = 3932
+				controls_province = 3947
+				controls_province = 4503
+				controls_province = 4572
+				controls_province = 6947
+				controls_province = 7523
+				controls_province = 7591
+				controls_province = 7652
+				controls_province = 7663
+				controls_province = 9782
+				controls_province = 9866
+				controls_province = 9883
+				controls_province = 9913
+				controls_province = 9928
+				controls_province = 11744
+				controls_province = 11850
+				controls_province = 11862
+				controls_province = 11864
+			}
+		}
+		AND = {
+			PREV = { state = 996 } # Barga
+			OR = {
+				controls_province = 4745
+				controls_province = 4852
+				controls_province = 7743
+				controls_province = 10612
+				controls_province = 10638
+				controls_province = 12690
+			}
+		}
+	}
+}
+
+# Any scope. Check the state controller first, then individual footholds.
 fork_peace_JAP_fengtian_invaded = {
 	custom_trigger_tooltip = {
 		tooltip = fork_peace_JAP_fengtian_invaded_tt
@@ -105,9 +348,10 @@ fork_peace_JAP_fengtian_invaded = {
 				controller = { fork_peace_is_german_side = yes }
 				AND = {
 					NOT = { is_fully_controlled_by = owner }
-					owner = {
-						has_war_with = GER
-						all_enemy_country = { fork_peace_is_german_side = yes }
+					owner = { has_war_with = GER }
+					any_country = {
+						fork_peace_is_german_side = yes
+						fork_peace_holds_fengtian_province = yes
 					}
 				}
 			}
