@@ -49,6 +49,16 @@ fork_mainland_first = {
 		id = china
 		value = 350
 	}
+}
+
+# Chinese defenders already have phase-specific weights through 1944.
+# Stacking a flat mainland bonus would overwhelm the northwest reduction.
+fork_mainland_first_reinforce = {
+	enable = {
+		fork_mainland_first_active = yes
+		fork_china_front_defender = no
+	}
+	abort_when_not_enabled = yes
 	ai_strategy = {
 		type = front_unit_request
 		state_trigger = { fork_mainland_first_state = yes }

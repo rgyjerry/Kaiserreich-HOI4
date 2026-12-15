@@ -18,11 +18,51 @@ fork_china_xinjiang = {
 		state = 1085
 	}
 }
-fork_china_sphere_control = {
-	OR = { is_controlled_by = FNG is_controlled_by = JAP }
+# Decision 0027. Fengtian can also fight against Japan in other campaigns.
+fork_china_front_japanese_side = {
+	OR = {
+		tag = JAP
+		AND = {
+			tag = FNG
+			fork_mainland_first_japanese_side = yes
+		}
+	}
 }
 
-# Country scope. Re-evaluate the axis if the front moves back north.
+fork_china_sphere_control = {
+	controller = { fork_china_front_japanese_side = yes }
+}
+
+# Country scope. Test belligerents independently of who leads the United Front.
+fork_china_front_opposition = {
+	has_war_with = JAP
+	is_chinese_tag = yes
+	any_controlled_state = { fork_mainland_first_state = yes }
+}
+
+fork_china_front_attacker = {
+	date < 1945.1.1
+	fork_china_front_japanese_side = yes
+	any_enemy_country = { fork_china_front_opposition = yes }
+}
+
+fork_china_front_defender = {
+	date < 1945.1.1
+	fork_china_front_opposition = yes
+}
+
+fork_china_front_push = {
+	fork_china_front_attacker = yes
+	NOT = { has_global_flag = fork_china_front_hold }
+}
+
+fork_china_front_regional_demand = {
+	OR = {
+		fork_china_front_defender = yes
+		fork_china_front_push = yes
+	}
+}
+
 fork_china_north_secured = {
 	608 = { fork_china_sphere_control = yes } # Beijing
 	609 = { fork_china_sphere_control = yes } # Tianjin
@@ -31,42 +71,40 @@ fork_china_yangtze_secured = {
 	1048 = { fork_china_sphere_control = yes } # Wuhan
 	OR = {
 		613 = { fork_china_sphere_control = yes } # Nanjing
-		# An outside power can hold Nanjing. Use two inland hubs instead.
 		AND = {
-			613 = { controller = { NOT = { OR = { tag = GXC is_in_faction_with = GXC } } } }
+			613 = { controller = { fork_china_front_opposition = no } }
 			1047 = { fork_china_sphere_control = yes } # Xuzhou
 			1050 = { fork_china_sphere_control = yes } # Bengbu
 		}
 	}
 }
-fork_china_front_push = {
-	has_global_flag = fork_china_front_active
-	NOT = { has_global_flag = fork_china_front_hold }
-	date < 1945.1.1
-	has_war_with = GXC
+
+# Evaluate on the actual coalition leader, or the Guangzhou government
+# when there is no United Front leader fighting Japan.
+fork_china_front_leader_at_risk = {
+	fork_china_front_opposition = yes
+	surrender_progress > 0.55
 }
 
-# Decision 0024. The United Front keeps reinforcing the contested axis
-# even after the Japanese offensive is suspended.
-fork_china_front_defender = {
-	has_global_flag = fork_china_front_active
-	date < 1945.1.1
+fork_china_front_reached_limit = {
 	OR = {
-		tag = GXC
+		800 = { fork_china_sphere_control = yes } # Shaoguan
+		593 = { fork_china_sphere_control = yes } # Qingyuan
+		1012 = { fork_china_sphere_control = yes } # Huiyang
+		801 = { fork_china_sphere_control = yes } # Shantou
+		592 = { fork_china_sphere_control = yes } # Guangzhou
 		AND = {
-			OR = { tag = CHI tag = YUN }
-			is_in_faction_with = GXC
+			has_event_target = china_united_front_leader
+			event_target:china_united_front_leader = { fork_china_front_leader_at_risk = yes }
 		}
-	}
-	OR = { has_war_with = JAP has_war_with = FNG }
-}
-
-fork_china_front_regional_demand = {
-	OR = {
-		fork_china_front_defender = yes
 		AND = {
-			OR = { tag = JAP tag = FNG }
-			fork_china_front_push = yes
+			NOT = {
+				AND = {
+					has_event_target = china_united_front_leader
+					event_target:china_united_front_leader = { fork_china_front_opposition = yes }
+				}
+			}
+			592 = { owner = { fork_china_front_leader_at_risk = yes } }
 		}
 	}
 }

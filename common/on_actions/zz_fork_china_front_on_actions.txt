@@ -1,4 +1,4 @@
-# Decision 0023. No startup effect or game rule for other campaigns.
+# The diplomatic settlement (0023) still requires explicit opt-in.
 on_actions = {
 	on_daily_GER = {
 		effect = {
@@ -14,30 +14,35 @@ on_actions = {
 				fork_china_front_settlement = yes
 			}
 			if = {
-				limit = { has_global_flag = fork_china_front_active }
-				if = {
-					limit = { date > 1944.12.31 }
-					MON = { fork_china_front_end_neutrality = yes }
-					SIK = { fork_china_front_end_neutrality = yes }
-					clr_global_flag = fork_china_front_active
-					clr_global_flag = fork_china_front_hold
-					log = "[GetLogRoot]: fork_china_front restrictions expired"
+				limit = {
+					has_global_flag = fork_china_front_active
+					date > 1944.12.31
 				}
-				else_if = {
+				MON = { fork_china_front_end_neutrality = yes }
+				SIK = { fork_china_front_end_neutrality = yes }
+				clr_global_flag = fork_china_front_active
+				log = "[GetLogRoot]: fork_china_front restrictions expired"
+			}
+		}
+	}
+
+	# Decision 0027. A hold persists through counterattacks in the same war.
+	on_daily_JAP = {
+		effect = {
+			if = {
+				limit = { fork_china_front_attacker = yes }
+				if = {
 					limit = {
 						NOT = { has_global_flag = fork_china_front_hold }
-						OR = {
-							800 = { fork_china_sphere_control = yes } # Shaoguan
-							593 = { fork_china_sphere_control = yes } # Qingyuan
-							1012 = { fork_china_sphere_control = yes } # Huiyang
-							801 = { fork_china_sphere_control = yes } # Shantou
-							592 = { fork_china_sphere_control = yes } # Guangzhou
-							GXC = { surrender_progress > 0.55 }
-						}
+						fork_china_front_reached_limit = yes
 					}
 					set_global_flag = fork_china_front_hold
 					log = "[GetLogRoot]: fork_china_front defensive phase"
 				}
+			}
+			else_if = {
+				limit = { has_global_flag = fork_china_front_hold }
+				clr_global_flag = fork_china_front_hold
 			}
 		}
 	}

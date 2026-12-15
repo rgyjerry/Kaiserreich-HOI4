@@ -1,23 +1,10 @@
-# Decisions 0023 and 0024. Share regional front demand across both sides.
+# Decision 0027. Share regional demand in every Sino-Japanese war through 1944.
 # Offensive targets and the halt order belong only to Japan and Fengtian.
 fork_china_front_avoid_northwest = {
-	allowed = {
-		OR = {
-			original_tag = JAP
-			original_tag = FNG
-			original_tag = GXC
-			original_tag = CHI
-			original_tag = YUN
-		}
-	}
+	allowed = { OR = { original_tag = JAP original_tag = TAI is_chinese_or_potential_chinese_tag = yes } }
 	enable = {
-		has_global_flag = fork_china_front_active
-		date < 1945.1.1
 		OR = {
-			AND = {
-				OR = { tag = JAP tag = FNG }
-				has_war_with = GXC
-			}
+			fork_china_front_attacker = yes
 			fork_china_front_defender = yes
 		}
 	}
@@ -48,15 +35,7 @@ fork_china_front_avoid_northwest = {
 }
 
 fork_china_front_north = {
-	allowed = {
-		OR = {
-			original_tag = JAP
-			original_tag = FNG
-			original_tag = GXC
-			original_tag = CHI
-			original_tag = YUN
-		}
-	}
+	allowed = { OR = { original_tag = JAP original_tag = TAI is_chinese_or_potential_chinese_tag = yes } }
 	enable = {
 		fork_china_front_regional_demand = yes
 		fork_china_north_secured = no
@@ -91,15 +70,7 @@ fork_china_front_north_objectives = {
 }
 
 fork_china_front_yangtze = {
-	allowed = {
-		OR = {
-			original_tag = JAP
-			original_tag = FNG
-			original_tag = GXC
-			original_tag = CHI
-			original_tag = YUN
-		}
-	}
+	allowed = { OR = { original_tag = JAP original_tag = TAI is_chinese_or_potential_chinese_tag = yes } }
 	enable = {
 		fork_china_front_regional_demand = yes
 		fork_china_north_secured = yes
@@ -142,15 +113,7 @@ fork_china_front_yangtze_objectives = {
 }
 
 fork_china_front_south = {
-	allowed = {
-		OR = {
-			original_tag = JAP
-			original_tag = FNG
-			original_tag = GXC
-			original_tag = CHI
-			original_tag = YUN
-		}
-	}
+	allowed = { OR = { original_tag = JAP original_tag = TAI is_chinese_or_potential_chinese_tag = yes } }
 	enable = {
 		fork_china_front_regional_demand = yes
 		fork_china_north_secured = yes
@@ -192,16 +155,13 @@ fork_china_front_south_objectives = {
 fork_china_front_hold_line = {
 	allowed = { OR = { original_tag = JAP original_tag = FNG } }
 	enable = {
-		has_global_flag = fork_china_front_active
+		fork_china_front_attacker = yes
 		has_global_flag = fork_china_front_hold
-		date < 1945.1.1
 	}
 	abort_when_not_enabled = yes
 	ai_strategy = {
 		type = front_control
-		tag = GXC
-		tag = YUN
-		tag = CHI
+		country_trigger = { fork_china_front_opposition = yes }
 		priority = 300
 		ordertype = front
 		execution_type = careful
@@ -210,9 +170,7 @@ fork_china_front_hold_line = {
 	}
 	ai_strategy = {
 		type = front_control
-		tag = GXC
-		tag = YUN
-		tag = CHI
+		country_trigger = { fork_china_front_opposition = yes }
 		priority = 300
 		ordertype = invasion
 		execute_order = no
@@ -238,13 +196,12 @@ fork_china_front_respect_neutrality = {
 }
 
 fork_china_front_defensive_orders = {
-	allowed = { OR = { original_tag = GXC original_tag = CHI original_tag = YUN } }
+	allowed = { OR = { original_tag = TAI is_chinese_or_potential_chinese_tag = yes } }
 	enable = { fork_china_front_defender = yes }
 	abort_when_not_enabled = yes
 	ai_strategy = {
 		type = front_control
-		tag = JAP
-		tag = FNG
+		country_trigger = { fork_china_front_japanese_side = yes }
 		priority = 120
 		ordertype = front
 		execution_type = careful
