@@ -2,6 +2,11 @@
 
 One entry per session, newest first.
 
+## 2026-12-15 — Global China campaign AI
+
+- Branch `global-china-campaign`, commit `0dea9a44` (decision 0027). Enabled the China AI phases independently of the optional settlement. Updated the leader and belligerent checks and removed overlapping reinforcement bonuses.
+- Checked existing saves and simulated alternate leaders, sides, regional changes, peace, renewed mainland presence and the 1945 transition. The fork script audit reported zero problems. Actual in-game AI assignments remain unverified.
+
 ## 2026-12-15 — Mainland China before Japan
 
 - Branch `mainland-before-japan`, commit `faa4b97f` (decision 0026). AI opponents of Japan prioritise the mainland until hostile control and troop presence there end.
