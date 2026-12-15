@@ -2,6 +2,11 @@
 
 One entry per session, newest first.
 
+## 2026-12-15 — China campaign AI in all years
+
+- Branch `china-front-all-years`, commit `d00b8ca9` (decision 0028). Removed the 1945 cutoff from the campaign AI and kept the separate diplomatic settlement timer.
+- The fork audit reported zero problems. Trigger simulations covered three existing saves, objectives and defence across the former cutoff, a persistent hold, peace and renewed war. In-game behaviour remains unverified.
+
 ## 2026-12-15 — Global China campaign AI
 
 - Branch `global-china-campaign`, commit `0dea9a44` (decision 0027). Enabled the China AI phases independently of the optional settlement. Updated the leader and belligerent checks and removed overlapping reinforcement bonuses.
