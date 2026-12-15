@@ -46,7 +46,9 @@ BUILTIN = {"drop_cosmetic_tag",
            "can_create_factions", "can_join_factions", "can_not_declare_war",
            "remember_old_capital", "execute_order", "manual_attack",
            # decision 0026: state trigger for naval invasion eligibility
-           "is_coastal"}
+           "is_coastal",
+           # decision 0030: keep domestic focuses when undoing a rival government
+           "uncomplete_children"}
 # Scope keywords that may stand where a tag is expected (`tag = FROM`).
 SCOPE_KEYWORDS = {"ROOT", "FROM", "PREV", "THIS", "OWNER", "CONTROLLER"}
 COMMENT = re.compile(r"#.*")

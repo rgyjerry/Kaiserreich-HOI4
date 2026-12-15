@@ -169,3 +169,11 @@ Not tested in game. Run Germany to the Treaty of Moscow twice: once with the Kin
 
 - Dead or orphan keys left in place: `LIB_GER_subject`, `TRK_subject_RUS`, upstream `FRP_governorate_paternal_autocrat*`. Decided on 2026-11-28 to leave them: nothing shows them, and removing an upstream key is not possible from an override file.
 - The audit lists 95 name keys (as of decision 0005) that still lack a government-form word; most are the cases above, descriptors kept on purpose, or minor cosmetics (run `python3 -I fork/tools/audit_country_names.py --short`).
+
+### Treaty settlement regression checks (decision 0030)
+
+These checks supersede the conflicting portions of 0015, 0021 and 0022 above. In-game tests remain open.
+
+1. With a monarchist German victor and a post-coup junta, check for the Russian Republic, a military leader, no imperial popularity and an elected civilian government after 730 days. Repeat with Boldyrev and without the coup to check the original routes.
+2. With protected FER, check the regional branch without Irkutsk and the industrial and military focuses. Verify that the rival government and Moscow focuses stay closed. Load a rival-government save with an active Last Crusade and check the weekly cleanup, claims and independence through the former deadline. Confirm the unprotected route still works.
+3. Release SPB with Finland still a kingdom, after the kingdom falls, and after Fredrik Kaarle dies. Check Dolgorukov, Fredrik Kaarle and Väinö respectively. Check succession after a transfer, error logs for invalid scopes, and that later elections are respected.
