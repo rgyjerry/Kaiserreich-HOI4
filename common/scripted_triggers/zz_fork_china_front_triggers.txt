@@ -41,14 +41,8 @@ fork_china_front_opposition = {
 }
 
 fork_china_front_attacker = {
-	date < 1945.1.1
 	fork_china_front_japanese_side = yes
 	any_enemy_country = { fork_china_front_opposition = yes }
-}
-
-fork_china_front_defender = {
-	date < 1945.1.1
-	fork_china_front_opposition = yes
 }
 
 fork_china_front_push = {
@@ -58,7 +52,7 @@ fork_china_front_push = {
 
 fork_china_front_regional_demand = {
 	OR = {
-		fork_china_front_defender = yes
+		fork_china_front_opposition = yes
 		fork_china_front_push = yes
 	}
 }

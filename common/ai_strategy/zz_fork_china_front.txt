@@ -1,11 +1,11 @@
-# Decision 0027. Share regional demand in every Sino-Japanese war through 1944.
+# Decision 0028. Share regional demand for the duration of the war.
 # Offensive targets and the halt order belong only to Japan and Fengtian.
 fork_china_front_avoid_northwest = {
 	allowed = { OR = { original_tag = JAP original_tag = TAI is_chinese_or_potential_chinese_tag = yes } }
 	enable = {
 		OR = {
 			fork_china_front_attacker = yes
-			fork_china_front_defender = yes
+			fork_china_front_opposition = yes
 		}
 	}
 	abort_when_not_enabled = yes
@@ -197,7 +197,7 @@ fork_china_front_respect_neutrality = {
 
 fork_china_front_defensive_orders = {
 	allowed = { OR = { original_tag = TAI is_chinese_or_potential_chinese_tag = yes } }
-	enable = { fork_china_front_defender = yes }
+	enable = { fork_china_front_opposition = yes }
 	abort_when_not_enabled = yes
 	ai_strategy = {
 		type = front_control

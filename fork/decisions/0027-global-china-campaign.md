@@ -1,5 +1,7 @@
 # 0027 — China campaign AI in new and existing games
 
+Update: [decision 0028](0028-china-front-all-years.md) supersedes the campaign AI expiry described below.
+
 Decisions 0023 and 0024 now apply their AI strategies automatically through 1944. The optional diplomatic settlement and one-time army withdrawals still require the pending flag. Only saves that ran that settlement lift its neutrality rules at expiry.
 
 Japan and allied Fengtian share the northern, Yangtze and southern phases with Chinese governments at war with Japan that control mainland territory. Fengtian can instead be a defender when it fights Japan. The Nanjing fallback uses the controller's participation in the war. The daily check runs on Japan and follows the current United Front leader for the surrender threshold, falling back to the owner of Guangzhou when there is no participating leader. A hold survives counterattacks and clears when the campaign ends or 1945 begins.
