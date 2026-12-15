@@ -2,6 +2,11 @@
 
 One entry per session, newest first.
 
+## 2026-12-15 — Treaty of Moscow settlement
+
+- Branch `treaty-settlement-0030`, commit `66e64344` (decision 0030). Keep the military transition republican, protect Amur-Ussuri from the rival government and annexation routes, and handle the Finnish succession in Saint Petersburg.
+- Both fork audits reported zero problems in the overrides. Static checks covered script nesting, the two treaty setup paths, five FER focuses, three events, the weekly cleanup, both coronations and the succession event. In-game checks remain open in the backlog.
+
 ## 2026-12-15 — China campaign AI in all years
 
 - Branch `china-front-all-years`, commit `d00b8ca9` (decision 0028). Removed the 1945 cutoff from the campaign AI and kept the separate diplomatic settlement timer.
