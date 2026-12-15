@@ -2,6 +2,11 @@
 
 One entry per session, newest first.
 
+## 2026-12-15 — Fengtian footholds in a multi-sided war
+
+- Branch `fengtian-province-peace`, commit `0fa36328` (decision 0029). Use province control to detect a partial German-side occupation even when other countries fight separately.
+- Checked all 184 provinces in the 11 opening states against state history. Simulated mixed and independent advances and verified the existing request gates. The fork audit reported zero problems. In-game verification remains pending.
+
 ## 2026-12-15 — China campaign AI in all years
 
 - Branch `china-front-all-years`, commit `d00b8ca9` (decision 0028). Removed the 1945 cutoff from the campaign AI and kept the separate diplomatic settlement timer.
