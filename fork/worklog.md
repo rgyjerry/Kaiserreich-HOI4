@@ -2,6 +2,11 @@
 
 One entry per session, newest first.
 
+## 2026-12-15 — Mainland China before Japan
+
+- Branch `mainland-before-japan`, commit `faa4b97f` (decision 0026). AI opponents of Japan prioritise the mainland until hostile control and troop presence there end.
+- Verified all 102 state IDs against the map, simulated entry, expiry, re-entry, separate peace and coastal exceptions, and ran the fork audit with zero problems. In-game order allocation remains unverified.
+
 ## 2026-12-14 — Syrian status quo
 
 - Branch `syria-accept-status-quo` from `china-front-defence`, commit `e22714aa` (decision 0025). Opt-in bilateral peace and the war support effect of the acceptance option.
