@@ -1,0 +1,11 @@
+# Decision 0030. Catch an earlier rival government or a later cosmetic change.
+on_actions = {
+	on_weekly_FER = {
+		effect = {
+			if = {
+				limit = { has_global_flag = fork_tom_far_east_protected }
+				fork_tom_secure_far_east = yes
+			}
+		}
+	}
+}

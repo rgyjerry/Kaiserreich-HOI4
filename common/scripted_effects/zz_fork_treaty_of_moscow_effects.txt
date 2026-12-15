@@ -51,25 +51,26 @@ fork_tom_release_states = {
 		limit = { country_exists = SPB }
 		set_global_flag = fork_tom_free_city_released
 		SPB = { ROOT = { give_guarantee = PREV } }
+		# Move from the current owner's roster, then promote in the destination.
 		if = {
-			limit = {
-				OR = {
-					RUS = { has_character = RUS_pyotr_dolgorukov }
-					AND = {
-						country_exists = RSA
-						RSA = { has_character = RUS_pyotr_dolgorukov }
-					}
-				}
-			}
-			RUS_pyotr_dolgorukov = {
-				set_nationality = SPB
-				promote_leader = yes
-			}
+			limit = { has_character = RUS_pyotr_dolgorukov }
+			RUS_pyotr_dolgorukov = { set_nationality = SPB }
 		}
-		# Decision 0022: the Finnish king instead, if the Kingdom of Finland is gone
-		if = {
-			limit = { fork_spb_finnish_kingdom_gone = yes }
-			SPB = { fork_spb_crown_finnish_king = yes }
+		else_if = {
+			limit = { RSA = { has_character = RUS_pyotr_dolgorukov } }
+			RSA = { RUS_pyotr_dolgorukov = { set_nationality = SPB } }
+		}
+		SPB = {
+			# Start the first full term now, before choosing its leader.
+			hold_election = SPB
+			if = {
+				limit = { has_character = RUS_pyotr_dolgorukov }
+				promote_character = { character = RUS_pyotr_dolgorukov ideology = market_liberal_subtype }
+			}
+			if = {
+				limit = { fork_spb_finnish_kingdom_gone = yes }
+				fork_spb_crown_finnish_king = yes
+			}
 		}
 	}
 
@@ -106,7 +107,7 @@ fork_tom_release_states = {
 		limit = { country_exists = FER }
 		set_global_flag = fork_tom_far_east_protected
 		FER = {
-			set_cosmetic_tag = FER_fork_amur_ussuri
+			fork_tom_secure_far_east = yes
 			if = {
 				limit = { has_war_with = RUS }
 				white_peace = RUS
@@ -171,47 +172,103 @@ fork_tom_protect_far_east = {
 	}
 }
 
-# Decision 0022. SPB scope. Once the Kingdom of Finland is gone, the Finnish king leads
-# the Free City: Fredrik Kaarle I if alive, otherwise Vaino I (Wolfgang). The city is
-# then governed by authoritarian democrats (the king's KR ideology), elections kept.
-# Each king is crowned only once (flags), so a later election result is respected.
+# Decision 0030. FER scope. Also clean up a rival government formed before
+# the settlement. Keep completed domestic focuses and unrelated claims.
+fork_tom_secure_far_east = {
+	if = {
+		limit = { NOT = { has_cosmetic_tag = FER_fork_amur_ussuri } }
+		set_cosmetic_tag = FER_fork_amur_ussuri
+	}
+	if = {
+		limit = { has_active_mission = FER_last_crusade }
+		remove_mission = FER_last_crusade
+	}
+	if = {
+		limit = {
+			OR = {
+				has_completed_focus = FER_rival_government
+				has_idea = FER_rival_government_idea
+			}
+		}
+		every_state = {
+			limit = {
+				is_claimed_by = FER
+				OR = {
+					is_core_of = RUS
+					is_core_of = RSA
+				}
+			}
+			remove_claim_by = FER
+		}
+		if = {
+			limit = { has_idea = FER_rival_government_idea }
+			remove_ideas = FER_rival_government_idea
+		}
+		if = {
+			limit = { has_completed_focus = FER_rival_government }
+			uncomplete_national_focus = { focus = FER_rival_government uncomplete_children = no }
+		}
+	}
+}
+
+# Decisions 0022 and 0030. SPB scope. Only inspect living members of the
+# Finnish roster. A retired character no longer has a usable country scope.
 fork_spb_crown_finnish_king = {
 	if = {
 		limit = {
 			NOT = { has_country_flag = fork_spb_crowned_fredrik }
 			NOT = { has_country_flag = fork_spb_crowned_vaino }
-			FIN_friedrich_karl_von_hessen_kassel = { is_dead = no }
 		}
-		set_country_flag = fork_spb_crowned_fredrik
-		set_politics = { ruling_party = authoritarian_democrat elections_allowed = yes }
-		FIN_friedrich_karl_von_hessen_kassel = {
-			set_nationality = SPB
-			promote_character = authoritarian_democrat_subtype
-		}
-	}
-	else_if = {
-		limit = {
-			NOT = { has_country_flag = fork_spb_crowned_vaino }
-			FIN_wolfgang_von_hessen_kassel = { is_dead = no }
-			OR = {
-				# first king of the city
-				NOT = { has_country_flag = fork_spb_crowned_fredrik }
-				# succession after Fredrik Kaarle's death, while the king's party still rules
-				AND = {
-					FIN_friedrich_karl_von_hessen_kassel = { is_dead = yes }
-					has_government = authoritarian_democrat
+		FIN = {
+			if = {
+				limit = { has_character = FIN_friedrich_karl_von_hessen_kassel }
+				FIN_friedrich_karl_von_hessen_kassel = {
+					if = {
+						limit = { is_dead = no }
+						set_nationality = SPB
+					}
 				}
 			}
 		}
 		if = {
-			limit = { NOT = { has_country_flag = fork_spb_crowned_fredrik } }
+			limit = { has_character = FIN_friedrich_karl_von_hessen_kassel }
+			promote_character = { character = FIN_friedrich_karl_von_hessen_kassel ideology = authoritarian_democrat_subtype }
 			set_politics = { ruling_party = authoritarian_democrat elections_allowed = yes }
+			if = {
+				limit = { has_country_leader = { character = FIN_friedrich_karl_von_hessen_kassel } }
+				set_country_flag = fork_spb_crowned_fredrik
+			}
 		}
-		set_country_flag = fork_spb_crowned_vaino
-		FIN_wolfgang_von_hessen_kassel = {
-			set_nationality = SPB
-			set_character_name = FIN_wolfgang_von_hessen_kassel_regnal
-			promote_character = authoritarian_democrat_subtype
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = fork_spb_crowned_vaino }
+			NOT = { has_character = FIN_friedrich_karl_von_hessen_kassel }
+			OR = {
+				NOT = { has_country_flag = fork_spb_crowned_fredrik }
+				has_government = authoritarian_democrat
+			}
+		}
+		FIN = {
+			if = {
+				limit = { has_character = FIN_wolfgang_von_hessen_kassel }
+				FIN_wolfgang_von_hessen_kassel = {
+					if = {
+						limit = { is_dead = no }
+						set_character_name = FIN_wolfgang_von_hessen_kassel_regnal
+						set_nationality = SPB
+					}
+				}
+			}
+		}
+		if = {
+			limit = { has_character = FIN_wolfgang_von_hessen_kassel }
+			promote_character = { character = FIN_wolfgang_von_hessen_kassel ideology = authoritarian_democrat_subtype }
+			set_politics = { ruling_party = authoritarian_democrat elections_allowed = yes }
+			if = {
+				limit = { has_country_leader = { character = FIN_wolfgang_von_hessen_kassel } }
+				set_country_flag = fork_spb_crowned_vaino
+			}
 		}
 	}
 }

@@ -2240,13 +2240,21 @@ country_event = { #Death of Fredrik Kaarle (after they've been chased out of the
 	is_triggered_only = yes
 	hidden = yes
 
-	trigger = {
-		FIN_friedrich_karl_von_hessen_kassel = { is_dead = no }
-	}
+	trigger = { # fork 0030
+		OR = { # fork 0030
+			has_character = FIN_friedrich_karl_von_hessen_kassel # fork 0030
+			SPB = { has_character = FIN_friedrich_karl_von_hessen_kassel } # fork 0030
+		} # fork 0030
+	} # fork 0030
 
 	option = {
 		log = "[GetLogInfo]: event finland_events.129 option 1"
-		if = {
+		if = { # fork 0030
+			limit = { SPB = { has_character = FIN_friedrich_karl_von_hessen_kassel } } # fork 0030
+			SPB = { FIN_friedrich_karl_von_hessen_kassel = { kill_character = yes } } # fork 0030
+			FIN_wolfgang_von_hessen_kassel = { set_character_name = FIN_wolfgang_von_hessen_kassel_regnal } # fork 0030
+		} # fork 0030
+		else_if = { # fork 0030
 			limit = { has_country_leader = { character = FIN_friedrich_karl_von_hessen_kassel } }
 			country_event = finland_events.128
 		}

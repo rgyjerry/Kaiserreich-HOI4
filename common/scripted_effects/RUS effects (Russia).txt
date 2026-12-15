@@ -4833,7 +4833,15 @@ RUS_setup_demrus_postwar = {
 					}
 				}
 			}
-			RUS_create_postwar_monarchy = yes
+			if = { # fork 0030
+				limit = { # fork 0030
+					has_country_flag = fork_tom_setting_up_russia # fork 0030
+					RUS = { has_country_flag = RUS_savinkov_suicide } # fork 0030
+				} # fork 0030
+				RUS_remove_monarchy = yes # fork 0030
+				RUS_create_postwar_soccon = yes # fork 0030
+			} # fork 0030
+			else = { RUS_create_postwar_monarchy = yes } # fork 0030
 		}
 		else_if = {
 			limit = {
@@ -7622,6 +7630,7 @@ RUS_set_up_peace_conference_with_germany = {
 			}
 			transfer_navy = { target = RSA }
 		}
+		RSA = { set_country_flag = fork_tom_setting_up_russia } # fork 0030
 		if = {
 			limit = { has_variable = RUS_set_up_defeated_russia }
 			RUS = {
@@ -7718,6 +7727,7 @@ RUS_set_up_peace_conference_with_germany = {
 			}
 		}
 
+		RSA = { clr_country_flag = fork_tom_setting_up_russia } # fork 0030
 		fork_tom_protect_far_east = yes # fork 0015
 		fork_postwar_junta_apply = yes # fork 0021
 

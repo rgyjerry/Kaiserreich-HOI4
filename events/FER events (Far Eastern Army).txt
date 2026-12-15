@@ -1256,6 +1256,7 @@ country_event = { #Savinkov Dies, What Now?
 	is_triggered_only = yes
 	picture = GFX_report_event_RUS_savinkov2
 	trigger = {
+		NOT = { has_global_flag = fork_tom_far_east_protected } # fork 0030
 		RUS = { exists = yes }
 		OR = {
 			is_ai = yes
@@ -1296,6 +1297,7 @@ country_event = { #Savinkov Dies, What Now?
 
 country_event = { #Far Eastern Revolt Collapses
 	id = russia_far_east_events.37
+	trigger = { NOT = { has_global_flag = fork_tom_far_east_protected } } # fork 0030
 	title = russia_far_east_events.37.t
 	desc = russia_far_east_events.37.d
 	is_triggered_only = yes
@@ -2611,6 +2613,7 @@ country_event = { #Hidden AI event for choosing either Diterikhs or Semyonov
 
 country_event = { #The Siberian Rebellion
 	id = russia_far_east_events.200
+	trigger = { NOT = { has_global_flag = fork_tom_far_east_protected } } # fork 0030
 	title = russia_far_east_events.200.t
 	desc = {
 		trigger = { FER = { NOT = { has_country_flag = FER_diterikhs_coup } } }
